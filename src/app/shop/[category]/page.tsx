@@ -30,62 +30,62 @@ const SEO_META: Record<string, SeoMeta> = {
   laptops: {
     title: 'Trending Gadgets – Laptops & PCs',
     description:
-      'Trending laptops and PCs at GadgetErea — powerful machines for work and play. Shop genuine laptops with official warranty and fast US delivery.',
+      'Trending laptops and PCs at GadgetErea — powerful machines for work and play. Specs, buying advice and direct links to each Amazon listing.',
     intro: 'Trending laptops and PCs for work, study and gaming.',
   },
   smartphones: {
     title: 'Trending Gadgets & Amazon Finds – Smartphones',
     description:
-      'Amazon finds gadgets shoppers love — start with smartphones. Shop trending unlocked phones and bundles at GadgetErea with warranty and fast US delivery.',
-    intro: 'Unlocked smartphones and bundle deals with warranty.',
+      'Amazon finds shoppers love — start with smartphones. Compare trending unlocked phones and bundles at GadgetErea, with specs and Amazon links.',
+    intro: 'Unlocked smartphones and bundles, with specs and links to Amazon.',
   },
   'audio-wearables': {
     title: 'Trending Gadgets – Audio & Wearables',
     description:
-      'Trending gadgets for your ears — noise-canceling headphones, open-ear earbuds and wearable audio at GadgetErea. Genuine picks, official warranty, fast delivery.',
+      'Trending gadgets for your ears — noise-canceling headphones, open-ear earbuds and wearable audio at GadgetErea. Researched picks with specs and Amazon links.',
     intro:
       'Noise-canceling headphones and open-ear earbuds for daily listening.',
   },
   gaming: {
     title: 'Cool Tech Gadgets Under $50 – Gaming Gear',
     description:
-      'Cool tech gadgets under $50 for gamers — keyboards, controllers and console upgrades at GadgetErea. Genuine gaming gear with official warranty and fast delivery.',
+      'Cool tech gadgets under $50 for gamers — keyboards, controllers and console upgrades at GadgetErea. Researched gaming gear with specs and Amazon links.',
     intro: 'Cool tech gadgets under $50 that change how you play.',
   },
   accessories: {
     title: 'Cool Tech Gadgets Under $50 – Accessories',
     description:
-      'Cool tech gadgets under $50 — USB-C hubs, chargers, power banks and desk accessories at GadgetErea. Genuine, warranty-backed.',
+      'Cool tech gadgets under $50 — USB-C hubs, chargers, power banks and desk accessories at GadgetErea. Researched picks with specs and Amazon links.',
     intro: 'Cool tech gadgets under $50 — hubs and chargers.',
   },
   cameras: {
     title: 'Amazon Finds Gadgets – Cameras & Webcams',
     description:
-      'Amazon finds gadgets for creators — 4K webcams, vlogging cameras and AI-tracking camcorders at GadgetErea. Genuine cameras with official warranty and fast delivery.',
+      'Amazon finds for creators — 4K webcams, vlogging cameras and AI-tracking camcorders at GadgetErea. Researched picks with specs and Amazon links.',
     intro: '4K webcams and AI-tracking models.',
   },
   'smart-home': {
     title: 'Useful Gadgets for Home – Smart Home',
     description:
-      'Useful gadgets for home — smart speakers, lighting and home tech at GadgetErea. Genuine smart home devices with official warranty and fast US delivery.',
+      'Useful gadgets for home — smart speakers, lighting and home tech at GadgetErea. Researched smart home picks with specs and Amazon links.',
     intro: 'Useful gadgets for home — speakers and lighting.',
   },
   featured: {
     title: 'Trending Gadgets – Featured Picks',
     description:
-      'Our featured trending gadgets — hand-picked best-sellers, cool tech gadgets under $50 and Amazon finds at GadgetErea. Genuine products, fast US delivery.',
+      'Our featured trending gadgets — best-sellers, cool tech gadgets under $50 and Amazon finds at GadgetErea. Researched picks with specs and Amazon links.',
     intro: 'Trending gadgets picked by our team.',
   },
   'flash-sale': {
     title: 'Gadget Deals Online – Flash Sale',
     description:
-      'Gadget deals online with the deepest discounts — flash sale prices on trending gadgets at GadgetErea. Time-limited, verified and updated weekly.',
-    intro: 'Gadget deals online, verified weekly.',
+      'Gadget deals online with the deepest discounts — flash sale picks on trending gadgets at GadgetErea. Prices checked against the Amazon listing and updated weekly.',
+    intro: 'Gadget deals online, priced from the Amazon listing.',
   },
   'new-arrivals': {
     title: 'Trending Gadgets – New Arrivals',
     description:
-      'New trending gadgets just landed — the latest phones, headphones and smart home tech at GadgetErea. Be first with genuine products and fast US delivery.',
+      'New trending gadgets just landed — the latest phones, headphones and smart home tech at GadgetErea. Specs and current prices on the Amazon listing.',
     intro: 'New trending gadgets, from foldables to webcams.',
   },
 }
@@ -181,7 +181,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
             hideCategoriesMobile={
               view ? ['new-arrivals', 'flash-sale'].includes(view.slug) : false
             }
-            showCountdown={view?.slug === 'flash-sale'}
+            showPriceNote={view?.slug === 'flash-sale'}
           />
         </Suspense>
       </Reveal>

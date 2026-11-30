@@ -42,7 +42,7 @@ export default function DealsPage() {
       <div className="category-seo-head">
         <PageIntro
           title="Gadget Deals Online"
-          description="Gadget deals online — the best Amazon finds at the lowest verified prices."
+          description="Gadget deals online — the best Amazon finds at the lowest prices in our catalogue."
         />
       </div>
       <DealsCatalog />

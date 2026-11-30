@@ -3,14 +3,12 @@
 import { useMemo, useState } from 'react'
 import type { MouseEvent } from 'react'
 import Link from 'next/link'
-import { useSearchParams } from 'next/navigation'
 import type { Product } from '@/data/products'
 import { CATEGORIES } from '@/data/categories'
 import ProductCard from './ProductCard'
 import { useCart } from '@/context/useCart'
 import Collapsible from './ui/Collapsible'
 import CategoryScrollHint from './CategoryScrollHint'
-import CountdownTimer from './ui/CountdownTimer'
 import { useEffect } from 'react'
 import { track, pixelFor } from '@/lib/tracking'
 
@@ -18,7 +16,8 @@ interface ShopCatalogProps {
   products: Product[]
   activeSlug: string
   hideCategoriesMobile?: boolean
-  showCountdown?: boolean
+  /** Shows the honest price note bar above the grid (flash sale view). */
+  showPriceNote?: boolean
   onCategorySelect?: (slug: string) => void
   countProducts?: Product[]
 }
@@ -38,7 +37,7 @@ export default function ShopCatalog({
   products,
   activeSlug,
   hideCategoriesMobile = false,
-  showCountdown = false,
+  showPriceNote = false,
   onCategorySelect,
   countProducts,
 }: ShopCatalogProps) {
@@ -46,12 +45,17 @@ export default function ShopCatalog({
   const [query, setQuery] = useState('')
   const [sort, setSort] = useState<SortKey>('popular')
   const [page, setPage] = useState(1)
-  const searchParams = useSearchParams()
 
+  // Read `?q=` from the real URL instead of useSearchParams(). A
+  // useSearchParams() call in a client component makes Next prerender only the
+  // Suspense fallback for this whole subtree, which left the catalog out of the
+  // server HTML — crawlers saw ~80 words and one product link on /shop,
+  // /deals and every category page. Reading location.search in an effect keeps
+  // the same behaviour while the grid itself is server-rendered.
   useEffect(() => {
-    const q = searchParams.get('q')
-    if (typeof q === 'string' && q.trim()) setQuery(q.trim().slice(0, 100))
-  }, [searchParams])
+    const q = new URLSearchParams(window.location.search).get('q')
+    if (q && q.trim()) setQuery(q.trim().slice(0, 100))
+  }, [])
 
   const filtered = useMemo(() => {
     let list = products
@@ -187,11 +191,14 @@ export default function ShopCatalog({
 
   return (
     <section className="shop">
-      {showCountdown && (
+      {showPriceNote && (
         <div className="flash-countdown-bar">
           <div className="container flash-countdown-inner">
-            <span className="flash-countdown-label">⚡ Flash Sale ends in</span>
-            <CountdownTimer />
+            <span className="flash-countdown-label">⚡ Flash Sale</span>
+            <span className="flash-countdown-note">
+              Prices are checked against each Amazon listing and updated as
+              they change.
+            </span>
           </div>
         </div>
       )}
