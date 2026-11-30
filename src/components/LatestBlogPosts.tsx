@@ -1,5 +1,6 @@
 import { POSTS } from '@/data/posts'
 import BlogCard from './BlogCard'
+import { toBlogCardPost } from '@/lib/blogCardPost'
 
 export default function LatestBlogPosts() {
   const posts = [...POSTS]
@@ -22,7 +23,7 @@ export default function LatestBlogPosts() {
         </div>
         <div className="blog-grid home-blog-grid">
           {posts.map((post) => (
-            <BlogCard key={post.slug} post={post} />
+            <BlogCard key={post.slug} post={toBlogCardPost(post)} />
           ))}
         </div>
       </div>

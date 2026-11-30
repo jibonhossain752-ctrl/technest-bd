@@ -31,3 +31,12 @@ out
 *.sw?
 
 tsconfig.tsbuildinfo
+
+# Local agent scratch (verification scripts, screenshots, logs) and the editor
+# project marker — never part of the site build.
+.freebuff/
+
+# Local editor/agent tooling (opencode skills and their lockfile) — not site
+# source, never deployed.
+.opencode/
+skills-lock.json

@@ -1,4 +1,9 @@
 import type { Metadata } from 'next'
+
+// Unknown slugs must return a real 404: with dynamicParams disabled the route
+// only serves the posts generateStaticParams() lists.
+export const dynamicParams = false
+
 import { Fragment } from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
@@ -6,6 +11,7 @@ import { notFound } from 'next/navigation'
 import { POSTS, getPostBySlug } from '@/data/posts'
 import { PRODUCTS } from '@/data/products'
 import BlogCard from '@/components/BlogCard'
+import { toBlogCardPost } from '@/lib/blogCardPost'
 import { categoryBadgeClass } from '@/data/blogCategories'
 import ShareButtons from '@/components/ShareButtons'
 import NewsletterPopup from '@/components/NewsletterPopupLazy'
@@ -22,6 +28,7 @@ import {
 } from '@/lib/imageAlt'
 import AuthorBio from '@/components/AuthorBio'
 import Breadcrumb from '@/components/ui/Breadcrumb'
+import { SITE } from '@/lib/site'
 
 interface BlogPostPageProps {
   params: Promise<{ slug: string }>
@@ -471,8 +478,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
               <Fragment key={`deal-${i}`}>
                 {i === firstDealIdx && (
                   <p className="affiliate-disclosure">
-                    {post.affiliateDisclosure ??
-                      'As an Amazon Associate, I earn from qualifying purchases.'}
+                    {post.affiliateDisclosure ?? SITE.amazonDisclosure}
                   </p>
                 )}
                 <div className="deal-card-inline">
@@ -541,8 +547,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
           {deal && (
             <>
               <p className="affiliate-disclosure">
-                {post.affiliateDisclosure ??
-                  'As an Amazon Associate, I earn from qualifying purchases.'}
+                {post.affiliateDisclosure ?? SITE.amazonDisclosure}
               </p>
               <div className="deal-card-inline">
                 {product?.imageUrl ? (
@@ -628,7 +633,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             {related.map((p) => (
               <BlogCard
                 key={p.slug}
-                post={p}
+                post={toBlogCardPost(p)}
                 trackLocation="related"
                 fromSlug={post.slug}
               />

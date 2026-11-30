@@ -1,7 +1,7 @@
 'use client'
 
 import Link from 'next/link'
-import type { BlogPost } from '@/data/posts'
+import type { BlogCardPost } from '@/lib/blogCardPost'
 import { categoryBadgeClass } from '@/data/blogCategories'
 import { track } from '@/lib/tracking'
 import { responsiveSrcset } from '@/lib/images'
@@ -16,7 +16,7 @@ function formatDate(date: string) {
 }
 
 interface BlogCardProps {
-  post: BlogPost
+  post: BlogCardPost
   trackLocation?: string
   fromSlug?: string
 }

@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { POSTS } from '@/data/posts'
 import BlogCard from '@/components/BlogCard'
+import { toBlogCardPost } from '@/lib/blogCardPost'
 import NewsletterWidget from '@/components/NewsletterWidget'
 import NewsletterPopup from '@/components/NewsletterPopupLazy'
 import PageIntro from '@/components/ui/PageIntro'
@@ -156,7 +157,7 @@ export default function BlogPage() {
             ) : (
               <div className="blog-grid">
                 {visiblePosts.map((post) => (
-                  <BlogCard key={post.slug} post={post} />
+                  <BlogCard key={post.slug} post={toBlogCardPost(post)} />
                 ))}
               </div>
             )}
