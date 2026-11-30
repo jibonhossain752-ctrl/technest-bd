@@ -1,38 +1,67 @@
 /**
  * Meta Pixel client helpers.
- * The base code (fbq init + fbevents.js loader) is installed in the root
- * layout via next/script. These helpers only fire events; if the base
- * script has not loaded yet (e.g. on a slow network), they lazily load the
- * SDK and queue calls the same way the official snippet does.
+ *
+ * One loader only: src/components/MetaPixel.tsx creates `fbq`, injects
+ * fbevents.js (async) and calls `init`, gated on advertising consent. These
+ * helpers must never inject a second copy of fbevents.js — doing that made Meta
+ * report "Multiple pixels with conflicting versions" and produced "fbq is not
+ * defined" console errors. Instead, an event fired in the brief window before
+ * the loader runs is queued here and flushed as soon as `fbq` exists.
  */
 
 import { getProductBySlug } from '@/data/products'
+import { isPixelAllowed } from '@/lib/consent'
 
 export const META_PIXEL_ID = '2109685666607933'
 
 const DEDUP_MS = 2000
 const lastFired: Record<string, number> = {}
 
+/** How long to wait for the layout's bootstrap before dropping queued calls. */
+const FLUSH_INTERVAL_MS = 250
+const FLUSH_MAX_ATTEMPTS = 40
+
 type FbqArgs = unknown[]
+
+interface PixelWindow {
+  fbq?: (...a: FbqArgs) => void
+  __fbqDebt?: FbqArgs[]
+  __fbqFlushTimer?: number
+  __fbqFlushAttempts?: number
+}
 
 function callFbq(...args: FbqArgs) {
   try {
-    const w = window as unknown as {
-      fbq?: (...a: FbqArgs) => void
-      _fbq?: FbqArgs[]
+    // Consent gate: in EEA/UK/CH the pixel only receives events after an
+    // explicit grant. Dropping here means nothing is queued and replayed.
+    if (!isPixelAllowed()) return
+
+    const w = window as unknown as PixelWindow
+    if (typeof w.fbq === 'function') {
+      w.fbq(...args)
+      return
     }
-    let fbq = w.fbq
-    if (typeof fbq !== 'function') {
-      if (!w._fbq) {
-        w._fbq = []
-        const s = document.createElement('script')
-        s.src = 'https://connect.facebook.net/en_US/fbevents.js'
-        s.async = true
-        document.head.appendChild(s)
+
+    // Base code has not run yet: queue, and retry until it does.
+    const debt = (w.__fbqDebt ??= [])
+    debt.push(args)
+    if (w.__fbqFlushTimer) return
+
+    w.__fbqFlushAttempts = 0
+    w.__fbqFlushTimer = window.setInterval(() => {
+      const done = () => {
+        window.clearInterval(w.__fbqFlushTimer)
+        w.__fbqFlushTimer = 0
+        w.__fbqDebt = []
       }
-      fbq = (...a: FbqArgs) => w._fbq!.push(a)
-    }
-    fbq(...args)
+      w.__fbqFlushAttempts = (w.__fbqFlushAttempts ?? 0) + 1
+      if (typeof w.fbq === 'function') {
+        for (const queued of w.__fbqDebt ?? []) w.fbq(...queued)
+        done()
+        return
+      }
+      if (w.__fbqFlushAttempts >= FLUSH_MAX_ATTEMPTS) done()
+    }, FLUSH_INTERVAL_MS)
   } catch {
     /* pixel must never break the page */
   }

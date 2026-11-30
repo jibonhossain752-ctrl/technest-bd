@@ -1,6 +1,5 @@
 import type { Metadata } from 'next'
 import type { ReactNode } from 'react'
-import Script from 'next/script'
 import { Inter } from 'next/font/google'
 import './globals.css'
 import { CartProvider } from '@/context/CartProvider'
@@ -10,9 +9,8 @@ import Footer from '@/components/Footer'
 import MobileBottomNav from '@/components/MobileBottomNav'
 import Toast from '@/components/Toast'
 import ScrollToTop from '@/components/ScrollToTop'
-import { DECORATIVE_ALT } from '@/lib/imageAlt'
 import AnalyticsBootstrap from '@/components/AnalyticsBootstrap'
-import { META_PIXEL_ID } from '@/lib/meta-pixel'
+import MetaPixel from '@/components/MetaPixel'
 
 const inter = Inter({
   subsets: ['latin'],
@@ -23,11 +21,11 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.gadgeterea.com'),
   title: {
-    default: 'GadgetErea | Your Trusted Tech Store in the USA',
+    default: 'GadgetErea | Gadget Reviews, Amazon Finds & Buying Guides',
     template: '%s | GadgetErea',
   },
   description:
-    'GadgetErea - Shop the latest gadgets, laptops, and accessories in the USA. Genuine products, fast delivery, best prices.',
+    'GadgetErea researches trending gadgets and the best Amazon finds — independent buying guides, spec sheets and honest pricing. Purchases complete on Amazon.',
   icons: {
     icon: [
       { url: '/favicon.ico', sizes: 'any' },
@@ -43,9 +41,9 @@ export const metadata: Metadata = {
     siteName: 'GadgetErea',
     locale: 'en_US',
     url: 'https://www.gadgeterea.com',
-    title: 'GadgetErea | Your Trusted Tech Store in the USA',
+    title: 'GadgetErea | Gadget Reviews, Amazon Finds & Buying Guides',
     description:
-      'GadgetErea - Shop the latest gadgets, laptops, and accessories in the USA. Genuine products, fast delivery, best prices.',
+      'GadgetErea researches trending gadgets and the best Amazon finds — independent buying guides, spec sheets and honest pricing. Purchases complete on Amazon.',
     images: [
       {
         url: '/images/blog/best-tech-gifts-under-50.webp',
@@ -57,9 +55,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'GadgetErea | Your Trusted Tech Store in the USA',
+    title: 'GadgetErea | Gadget Reviews, Amazon Finds & Buying Guides',
     description:
-      'GadgetErea - Shop the latest gadgets, laptops, and accessories in the USA. Genuine products, fast delivery, best prices.',
+      'GadgetErea researches trending gadgets and the best Amazon finds — independent buying guides, spec sheets and honest pricing. Purchases complete on Amazon.',
     images: ['/images/blog/best-tech-gifts-under-50.webp'],
   },
 }
@@ -81,6 +79,10 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         />
         <link rel="preconnect" href="https://connect.facebook.net" crossOrigin="anonymous" />
         <link rel="dns-prefetch" href="//connect.facebook.net" />
+        {/* Warm the TLS connection to AdSense's script host. This only hints at
+            the connection; the async loader itself is unchanged, so ads load
+            exactly as before. */}
+        <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossOrigin="anonymous" />
         <AuthProvider>
           <CartProvider>
             <Navbar />
@@ -90,22 +92,12 @@ export default function RootLayout({ children }: { children: ReactNode }) {
             <MobileBottomNav />
             <Toast />
             <AnalyticsBootstrap />
-            <Script
-              id="meta-pixel"
-              strategy="lazyOnload"
-              dangerouslySetInnerHTML={{
-                __html: `!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','${META_PIXEL_ID}');`,
-              }}
-            />
-            <noscript>
-              <img
-                height="1"
-                width="1"
-                style={{ display: 'none' }}
-                alt={DECORATIVE_ALT}
-                src={`https://www.facebook.com/tr?id=${META_PIXEL_ID}&ev=PageView&noscript=1`}
-              />
-            </noscript>
+            {/* Loads with the page (still afterInteractive-equivalent: no
+                render-blocking script, appears nothing in the initial HTML) but
+                only initialises the pixel after a consent decision. For visitors
+                in the EEA, UK and Switzerland it stays silent until they accept
+                via Google's consent message (see src/components/MetaPixel.tsx). */}
+            <MetaPixel />
           </CartProvider>
         </AuthProvider>
       </body>
