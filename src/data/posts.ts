@@ -102,7 +102,7 @@ export const POSTS: BlogPost[] = [
     category: 'Gaming Gear',
     date: '2026-11-05',
     lastUpdated: '2026-11-05',
-    author: 'Gadgeterea Team',
+    author: 'GadgetErea Team',
     heroImage: '/images/blog/gaming-headset-under-100-ps5-switch-2-hero.webp',
     emoji: '🎧',
     readTime: '9 min read',
@@ -318,7 +318,7 @@ export const POSTS: BlogPost[] = [
     category: 'Gaming Gear',
     date: '2026-11-01',
     lastUpdated: '2026-11-01',
-    author: 'Gadgeterea Team',
+    author: 'GadgetErea Team',
     heroImage: '/images/blog/best-tv-for-gaming-ps5-switch-2-esports-hero.webp',
     emoji: '📺',
     readTime: '11 min read',
@@ -553,7 +553,7 @@ export const POSTS: BlogPost[] = [
     category: 'Gaming Gear',
     date: '2026-10-28',
     lastUpdated: '2026-10-28',
-    author: 'Gadgeterea Team',
+    author: 'GadgetErea Team',
     heroImage: '/images/blog/nintendo-switch-2-vs-ps5-hero.webp',
     emoji: '🎮',
     readTime: '9 min read',
@@ -770,7 +770,7 @@ export const POSTS: BlogPost[] = [
       'Apple\u2019s first smart home display: a 7-inch screen from $299, Siri AI, and availability listed from November 13 \u2014 plus what a wall mount adds to the cost.',
     category: 'Explainer',
     date: '2026-10-16',
-    author: 'Gadgeterea Team',
+    author: 'GadgetErea Team',
     heroImage: '/images/blog/apple-homeview-hero.webp',
     emoji: '🏠',
     readTime: '7 min read',
@@ -1086,7 +1086,7 @@ export const POSTS: BlogPost[] = [
       'Four smart displays, four ecosystems and a $199 gap: how Apple’s first screen compares with the Alexa and Google devices you can buy today.',
     category: 'Explainer',
     date: '2026-10-19',
-    author: 'Gadgeterea Team',
+    author: 'GadgetErea Team',
     heroImage: '/images/blog/apple-homeview-hero.webp',
     emoji: '🆚',
     readTime: '8 min read',
@@ -1189,7 +1189,7 @@ export const POSTS: BlogPost[] = [
       'A retro-styled grip, a 2.35x telephoto lens and real camera controls for the iPhone 17 Pro Max, explained part by part.',
     category: 'Roundup',
     date: '2026-10-09',
-    author: 'Gadgeterea Team',
+    author: 'GadgetErea Team',
     heroImage: '/images/blog/iphone-telephoto-grip-kit-hero.webp',
     emoji: '\uD83D\uDCF7',
     readTime: '6 min read',
@@ -1318,7 +1318,7 @@ export const POSTS: BlogPost[] = [
       'LiberNovo Omni Pro ergonomic chair: seat ventilation fan, motorized lumbar stretch, 5 recline positions from 105\u00b0 to 160\u00b0, and dynamic synced support.',
     category: 'Explainer',
     date: '2026-10-08',
-    author: 'Gadgeterea Team',
+    author: 'GadgetErea Team',
     heroImage: '/images/blog/libernovo-omni-pro-hero.webp',
     emoji: '\uD83E\uDE91',
     readTime: '8 min read',
@@ -1378,7 +1378,7 @@ export const POSTS: BlogPost[] = [
       {
         deal: {
           name: 'LiberNovo Omni Pro Dynamic Ergonomic Chair',
-          price: 'Check Current Price on Amazon',
+          price: 'Check Price on Amazon',
           image: '/images/blog/libernovo-omni-pro-hero.webp',
           imageAlt:
             'LiberNovo chairs on a dark background',
@@ -1462,7 +1462,7 @@ export const POSTS: BlogPost[] = [
       'This smart auto stop charging adapter cuts power once your device is fully charged, with USB-C support up to 140W for phones, tablets, laptops. Plug and play.',
     category: 'Explainer',
     date: '2026-10-08',
-    author: 'Gadgeterea Team',
+    author: 'GadgetErea Team',
     heroImage: '/images/blog/auto-stop-charging-adapter-hero.webp',
     emoji: '\uD83D\uDD0C',
     readTime: '6 min read',
@@ -1520,7 +1520,7 @@ export const POSTS: BlogPost[] = [
       {
         deal: {
           name: 'Smart Auto Stop Charging Adapter',
-          price: 'Check Current Price on Amazon',
+          price: 'Check Price on Amazon',
           image: '/images/blog/auto-stop-charging-adapter-hero.webp',
           imageAlt:
             'Silver adapter with a glowing blue ring',
@@ -1604,7 +1604,7 @@ export const POSTS: BlogPost[] = [
       'Spider-Man 2 on PS5 uses the DualSense\u2019s adaptive triggers for web-swinging and haptics for symbiote powers. See what the Spider-Man PS5 edition offers.',
     category: 'Explainer',
     date: '2026-10-08',
-    author: 'Gadgeterea Team',
+    author: 'GadgetErea Team',
     heroImage: '/images/blog/ps5-spider-man-edition-hero.webp',
     emoji: '\uD83D\uDD77',
     readTime: '7 min read',
@@ -1655,7 +1655,7 @@ export const POSTS: BlogPost[] = [
       {
         deal: {
           name: 'Spider-Man 2 for PS5',
-          price: 'Check Current Price on Amazon',
+          price: 'Check Price on Amazon',
           image: '/images/blog/ps5-spider-man-edition-hero.webp',
           imageAlt:
             'Spider-Man themed PlayStation 5 and controller',
@@ -1738,7 +1738,7 @@ export const POSTS: BlogPost[] = [
       'A steam iron that raises itself between passes instead of sitting flat on the fabric — 1800W, one-temperature ironing, ceramic soleplate and auto shutoff, according to the product listing.',
     category: 'Roundup',
     date: '2026-10-08',
-    author: 'Gadgeterea Team',
+    author: 'GadgetErea Team',
     heroImage: '/images/blog/eurosteam-step-up-hero.webp',
     emoji: '👕',
     readTime: '6 min read',
@@ -1794,7 +1794,7 @@ export const POSTS: BlogPost[] = [
       {
         deal: {
           name: 'Eurosteam Step Up Self-Lifting Steam Iron',
-          price: 'Check Current Price on Amazon',
+          price: 'Check Price on Amazon',
           image: '/images/blog/eurosteam-step-up-hero.webp',
           imageAlt:
             'Eurosteam Step Up self-lifting steam iron standing on its lift legs, angled view',
@@ -1877,7 +1877,7 @@ export const POSTS: BlogPost[] = [
       'Display smart glasses that put translation, notifications, and a teleprompter in your line of sight — no camera, 36 g frame, per the manufacturer. Here is what the Even G2 can do, and what to check before buying.',
     category: 'Explainer',
     date: '2026-10-08',
-    author: 'Gadgeterea Team',
+    author: 'GadgetErea Team',
     heroImage: '/images/blog/even-g2-smart-glasses-hero.webp',
     emoji: '👓',
     readTime: '7 min read',
@@ -1955,7 +1955,7 @@ export const POSTS: BlogPost[] = [
       {
         deal: {
           name: 'Even G2 Smart Glasses',
-          price: 'Check Current Price on Amazon',
+          price: 'Check Price on Amazon',
           affiliateUrl: 'https://amzn.to/4dtyy9D',
         },
       },
@@ -2022,7 +2022,7 @@ export const POSTS: BlogPost[] = [
       'A physical chessboard that recognizes every piece, plays like a human opponent at any skill level, and syncs straight to Chess.com and Lichess \u2014 no phone propped up required.',
     category: 'Roundup',
     date: '2026-10-05',
-    author: 'Gadgeterea Team',
+    author: 'GadgetErea Team',
     heroImage: '/images/blog/best-electronic-chess-board.webp',
     emoji: '\u265F\uFE0F',
     readTime: '7 min read',
@@ -2094,7 +2094,7 @@ export const POSTS: BlogPost[] = [
     ],
     metaTitle: 'Best Electronic Chess Board With a Built-In AI Engine (2026)',
     metaDescription:
-      'We tested the Chessnut Evo electronic chess board \u2014 built-in Maia AI engine, Stockfish analysis, full piece recognition. Here\u2019s how this chess computer performs.',
+      'Chessnut Evo electronic chess board explained — built-in Maia AI engine, Stockfish analysis and full piece recognition, checked against the maker’s own specs.',
     altText: 'Chessnut Evo electronic chess board with AI engine and physical chess pieces',
     faq: [
       {
@@ -2138,7 +2138,7 @@ export const POSTS: BlogPost[] = [
       'A Star Wars-licensed robot built around one job — carry your stuff and follow you wherever you go, from the living room to the campsite.',
     category: 'Explainer',
     date: '2026-09-30',
-    author: 'Gadgeterea Team',
+    author: 'GadgetErea Team',
     heroImage: '/images/blog/grogu-gitamini-hero.webp',
     emoji: '🤖',
     readTime: '6 min read',
@@ -2247,7 +2247,7 @@ export const POSTS: BlogPost[] = [
       'One compact charger with four built-in plug types, three charging ports, and enough safety features to trust it on every trip.',
     category: 'Roundup',
     date: '2026-09-30',
-    author: 'Gadgeterea Team',
+    author: 'GadgetErea Team',
     heroImage: '/images/blog/mukiya-travel-adapter-hero.webp',
     emoji: '🔌',
     readTime: '7 min read',
@@ -2319,7 +2319,7 @@ export const POSTS: BlogPost[] = [
     ],
     metaTitle: 'Universal Travel Adapter: 70W GaN Pick for Every Trip',
     metaDescription:
-      'We tested the Mukiya 70W GaN travel adapter — charges 3 devices via 2 USB-C + 1 USB-A ports in a compact body. Here’s if it’s the best universal pick.',
+      'Mukiya 70W GaN travel adapter breakdown — 3 devices via 2 USB-C and 1 USB-A port in a compact body, with specs taken from the manufacturer’s listing.',
     altText:
       'Mukiya 70W GaN universal travel adapter with global plug coverage list and five color options',
     faq: [
@@ -2375,7 +2375,7 @@ export const POSTS: BlogPost[] = [
       'No screen. No scrolling. Just a viewfinder, a shutter button, and whatever you were actually looking at when you pressed it.',
     category: 'Explainer',
     date: '2026-09-30',
-    author: 'Gadgeterea Team',
+    author: 'GadgetErea Team',
     heroImage: '/images/blog/camp-snap-110d-screenless-camera-hero.webp',
     emoji: '📷',
     readTime: '5 min read',
@@ -2469,7 +2469,7 @@ export const POSTS: BlogPost[] = [
       'Beats’ first new over-ear design in years swaps the usual formula for interchangeable cushions, stronger noise cancellation, and a price tag between the AirPods Max and the Studio Pro.',
     category: 'Explainer',
     date: '2026-09-24',
-    author: 'Gadgeterea Team',
+    author: 'GadgetErea Team',
     heroImage: '/images/blog/beats-360-headphones-hero.webp',
     emoji: '🎧',
     readTime: '7 min read',
@@ -2594,7 +2594,7 @@ export const POSTS: BlogPost[] = [
       'A small attachment that turns any kitchen or bathroom faucet into a 1080-degree swivel sprayer — here’s whether it’s worth installing.',
     category: 'Roundup',
     date: '2026-09-21',
-    author: 'Gadgeterea Team',
+    author: 'GadgetErea Team',
     heroImage: '/images/blog/best-faucet-extender-kitchen-sink-2026.webp',
     emoji: '🚰',
     readTime: '6 min read',
@@ -2640,7 +2640,7 @@ export const POSTS: BlogPost[] = [
     ],
     metaTitle: 'Faucet Extender for Kitchen Sink: Hibbent 1080° Review',
     metaDescription:
-      'We tested the Hibbent 1080° Faucet Extender — 3 rotating joints, 2 water modes, solid brass build. Here’s how it performs and if it’s the best pick for your sink.',
+      'Hibbent 1080° faucet extender explained — 3 rotating joints, 2 water modes and a brass build, with fitting notes from the listing and the maker’s specs.',
     altText:
       'Person washing their face using the Hibbent 1080° faucet extender at a kitchen sink',
     faq: [
@@ -2687,7 +2687,7 @@ export const POSTS: BlogPost[] = [
       'Three bladeless fans, three very different price points \u2014 here\u2019s which one actually fits your room, your budget, and your noise tolerance.',
     category: 'Roundup',
     date: '2026-09-14',
-    author: 'Gadgeterea Team',
+    author: 'GadgetErea Team',
     heroImage: '/images/blog/best-bladeless-tower-fan-2026.webp',
     emoji: '🌀',
     readTime: '8 min read',
@@ -2790,7 +2790,7 @@ export const POSTS: BlogPost[] = [
       'Dyson\u2019s newest gadget isn\u2019t a vacuum or a hairdryer \u2014 it\u2019s a toothbrush with a camera built into the brush head, and it costs as much as a budget laptop.',
     category: 'Explainer',
     date: '2026-09-13',
-    author: 'Gadgeterea Team',
+    author: 'GadgetErea Team',
     heroImage: '/images/blog/dyson-camerajet-toothbrush.webp',
     emoji: '\u{1FAA5}',
     readTime: '6 min read',
@@ -2857,7 +2857,7 @@ export const POSTS: BlogPost[] = [
       'Apple\u2019s first foldable is real \u2014 here\u2019s the design, the specs, the price, and when you can actually buy one.',
     category: 'Explainer',
     date: '2026-09-09',
-    author: 'Gadgeterea Team',
+    author: 'GadgetErea Team',
     heroImage: '/images/blog/iphone-duo.webp',
     emoji: '📱',
     readTime: '7 min read',
@@ -3936,7 +3936,7 @@ export const POSTS: BlogPost[] = [
     secondaryKeywords: ['echo dot 5th gen review', 'alexa smart speaker', 'kids echo dot', 'smart home speaker'],
     keepBrowsing: [
       { href: '/blog/kids-smart-speaker-guide', label: '4 safety checks for buying a smart speaker for kids' },
-      { href: '/blog/useful-gadgets-for-home', label: 'Useful gadgets for home that actually work' },
+      { href: '/blog/apple-homeview-vs-echo-show-nest-hub', label: 'Apple HomeView vs Echo Show vs Nest Hub' },
       { href: '/blog/best-gadgets-remote-workers', label: '8 best gadgets for remote workers' },
     ],
   },

@@ -4793,7 +4793,7 @@ export const QUICK_LOOK: Record<string, QuickLookEntry> = {
     },
     specSource:
       'Chevrolet’s own 2026 Silverado 1500 model, trim and destination-freight pages, read on November 24, 2026',
-    metaTitle: '2026 Chevrolet Silverado 1500 Trims, Engines and Towing',
+    metaTitle: '2026 Silverado 1500 Trims, Engines and Towing',
     metaDescription:
       '2026 Chevrolet Silverado 1500 specs by trim, from the WT work truck to the ZR2: engines, towing, payload, bed sizes and what each of the nine trims adds.',
     images: [

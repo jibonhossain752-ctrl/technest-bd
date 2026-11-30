@@ -19,6 +19,8 @@ const SUPPORT_LINKS = [
   { label: 'Blog', href: '/blog' },
   { label: 'About Us', href: '/about' },
   { label: 'Contact', href: '/contact' },
+  { label: 'Privacy Policy', href: '/privacy' },
+  { label: 'Terms & Conditions', href: '/terms' },
 ]
 
 const ACCOUNT_LINKS = [
@@ -47,8 +49,12 @@ export default function Footer() {
             />
           </Link>
           <p>
-            Your trusted tech destination in the USA. Genuine products, fair
-            prices, and service you can rely on.
+            Independent gadget research and Amazon finds. We publish buying
+            guides and link to the retailer — purchases, delivery and returns
+            are handled by the seller.
+          </p>
+          <p className="footer-disclosure">
+            As an Amazon Associate I earn from qualifying purchases.
           </p>
           <div className="socials">
             {FOOTER_SOCIALS.map((platform) => (
@@ -89,7 +95,12 @@ export default function Footer() {
       </div>
       <div className="footer-bottom">
         <div className="container">
-          <p>&copy; 2026 GadgetErea. All rights reserved.</p>
+          <p>
+            &copy; 2026 GadgetErea. All rights reserved. GadgetErea is an
+            independent publisher and does not sell products directly.{' '}
+            <Link href="/privacy">Privacy</Link> ·{' '}
+            <Link href="/terms">Terms</Link>
+          </p>
         </div>
       </div>
     </footer>

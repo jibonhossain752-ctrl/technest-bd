@@ -22,7 +22,7 @@ interface QuickLookDetailProps {
  * and its information is already carried elsewhere on the page.
  *
  * Adapted on purpose: the source row also carried an "Official Warranty" pill.
- * This store never publishes a warranty term taken from a listing (see
+ * This site never publishes a warranty term taken from a listing (see
  * memory.md), so the flagged row carries availability and the model version
  * only. Flip to true to restore the row.
  */
@@ -101,7 +101,7 @@ function optionBlocked(
  * - Two separate things live in the right-hand column: a PRICE BOX on every
  *   page, and (only where the page has an Amazon link) one full-width buy
  *   button below the key specifications. The cart, checkout and one-tap
- *   purchase paths of the source page are deliberately not ported: this store
+ *   purchase paths of the source page are deliberately not ported: this site
  *   sells nothing on site, so every purchase is the single outbound Amazon link.
  * - A price figure renders only through `entry.priceBox` (a manual figure from
  *   the manufacturer or its own store, with its source and date). Price and
@@ -165,7 +165,7 @@ export default function QuickLookDetail({
   const heroAlt = imageAlts[0] ?? product.name
   const priceBox = entry.priceBox
   // Who makes it, for the one caption that has to name the seller of a product
-  // this store does not sell. From the entry's own data, never hardcoded, so a
+  // this site does not sell. From the entry's own data, never hardcoded, so a
   // second manufacturer's page cannot inherit the wrong brand.
   const brand = entry.product?.brand ?? entry.displayName.split(' ')[0]
 
@@ -403,8 +403,8 @@ export default function QuickLookDetail({
                   {entry.informational && (
                     <p className="ql-price-caption">
                       {entry.officialBuy
-                        ? `Sold by ${brand}, not by this store — the button below opens ${brand}’s own store.`
-                        : `This store does not sell ${entry.displayName}, so this page has no buy button.`}
+                        ? `Sold by ${brand}, not by this site — the button below opens ${brand}’s own store.`
+                        : `This site does not sell ${entry.displayName}, so this page has no buy button.`}
                     </p>
                   )}
                 </>

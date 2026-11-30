@@ -4,26 +4,31 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import Breadcrumb from '@/components/ui/Breadcrumb'
 import PageIntro from '@/components/ui/PageIntro'
+import { PRODUCTS } from '@/data/products'
+import { POSTS } from '@/data/posts'
+import { QUICK_LOOK_SLUGS } from '@/data/quick-look'
+import { CATEGORIES } from '@/data/categories'
+import { SITE } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: 'About GadgetErea – Your Trusted Gadget Store',
+  title: 'About GadgetErea – Independent Gadget Research',
   description:
-    'GadgetErea finds and tests the best Amazon finds and trending gadgets — from cool tech under $50 to useful gadgets for home. Learn our story.',
+    'GadgetErea is an independent gadget research site, not a shop. Learn how we choose products, where our specifications and prices come from, and how affiliate links fund the work.',
   alternates: { canonical: '/about' },
   keywords: [
-    'gadget store usa',
-    'best amazon finds',
-    'trending gadgets',
-    'gadget deals online',
-    'useful gadgets for home',
+    'independent gadget reviews',
+    'amazon finds research',
+    'gadget buying guides',
+    'how we review gadgets',
+    'gadget review site usa',
   ],
   openGraph: {
-    siteName: 'GadgetErea',
+    siteName: SITE.brand,
     type: 'website',
-    url: 'https://www.gadgeterea.com/about',
-    title: 'About GadgetErea – Your Trusted Gadget Store',
+    url: `${SITE.url}/about`,
+    title: 'About GadgetErea – Independent Gadget Research',
     description:
-      'GadgetErea finds and tests the best Amazon finds and trending gadgets — from cool tech under $50 to useful gadgets for home.',
+      'An independent gadget research site: how we choose products, where our data comes from, and how affiliate links fund the work.',
     images: [
       {
         url: '/images/blog/best-tech-gifts-under-50.webp',
@@ -35,72 +40,84 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'About GadgetErea – Your Trusted Gadget Store',
+    title: 'About GadgetErea – Independent Gadget Research',
     description:
-      'GadgetErea finds and tests the best Amazon finds and trending gadgets — from cool tech under $50 to useful gadgets for home.',
+      'An independent gadget research site: how we choose products and how affiliate links fund the work.',
     images: ['/images/blog/best-tech-gifts-under-50.webp'],
   },
 }
 
 const VALUES = [
   {
-    icon: '🎯',
-    title: 'Our Mission',
-    desc: 'To make genuine, high-quality tech products accessible and affordable for everyone in the USA.',
+    icon: '🔬',
+    title: 'Research First',
+    desc: 'Specifications come from the manufacturer’s documentation and the retailer’s listing. Where we haven’t tested something ourselves, we say so instead of implying we have.',
   },
   {
-    icon: '🤝',
-    title: 'Trust First',
-    desc: 'We sell only 100% authentic products sourced from official distributors, backed by brand warranty.',
+    icon: '🧾',
+    title: 'Disclose Everything',
+    desc: 'Affiliate links are labelled on every page that carries one, and no brand pays for coverage, placement or a better verdict.',
   },
   {
-    icon: '🚀',
-    title: 'Fast & Reliable',
-    desc: 'With fast, reliable delivery across all 50 states, your orders reach you quickly and safely anywhere in the country.',
+    icon: '🛒',
+    title: 'No Illusions of a Shop',
+    desc: 'We don’t take payments, ship orders or run returns. Purchases finish on Amazon, and Amazon’s policies cover delivery, refunds and warranty.',
   },
   {
-    icon: '💡',
-    title: 'Honest Guidance',
-    desc: 'Our team helps you choose the right product for your needs and budget — no pressure, just honest advice.',
+    icon: '🛠️',
+    title: 'Correct and Update',
+    desc: 'Listings change and prices move. When we find something inaccurate we fix the page and update its date rather than leaving it to rot.',
   },
-]
-
-const STATS = [
-  { value: '50K+', label: 'Happy Customers' },
-  { value: '10K+', label: 'Products Sold' },
-  { value: '50', label: 'States Covered' },
-  { value: '4.8/5', label: 'Average Rating' },
 ]
 
 export default function AboutPage() {
+  // Counts are read from the same data the pages are built from, so they are
+  // always true and never need hand-editing as the site grows.
+  const stats = [
+    { value: String(PRODUCTS.length), label: 'Products listed' },
+    { value: String(POSTS.length), label: 'Articles published' },
+    { value: String(QUICK_LOOK_SLUGS.length), label: 'Spec sheets' },
+    { value: String(CATEGORIES.length), label: 'Categories covered' },
+  ]
+
   return (
     <>
       <div className="category-seo-head">
         <Breadcrumb crumbs={[{ label: 'About' }]} />
         <PageIntro
           title="About GadgetErea"
-          description="Where trending gadgets and the best Amazon finds come from."
+          description="An independent gadget research site — we read the specs, compare the listings, and tell you where to buy."
         />
       </div>
       <section className="about-intro container">
         <div className="about-text">
           <h2>Who We Are</h2>
           <p>
-            GadgetErea started with a simple idea: shopping for technology in
-            the United States should be easy, safe and affordable. Today, we are
-            one of the country&apos;s most trusted online tech stores, serving
-            thousands of customers across all 50 states.
+            GadgetErea is an independent technology publication. We research
+            consumer electronics and gadgets — laptops, phones, audio gear,
+            gaming hardware, cameras, smart home devices and accessories — and
+            publish the results as buying guides, comparisons, spec sheets and
+            news. We are not a retailer: we do not sell products, take payments
+            or ship orders.
           </p>
           <p>
-            From laptops and smartphones to gaming gear and smart home devices,
-            every product in our store is 100% genuine and sourced directly from
-            official brand distributors. We back everything with official
-            warranty and a 7-day return policy, so you can shop with complete
-            confidence.
+            The site is supported by affiliate links. When a product is worth
+            recommending, we link to its Amazon listing and earn a commission if
+            you buy through that link. You pay the same price either way, and the
+            commission never decides what we cover or what we conclude — every
+            page that carries a link says so in plain text.
+          </p>
+          <p>
+            Most of our articles are research-based rather than hands-on. We work
+            from manufacturer specifications, the retailer&apos;s listing details
+            and documented independent reporting, and our guides state that
+            openly. Where an article does involve first-hand use, it says so. We
+            would rather tell you what we verified and what we didn&apos;t than
+            invent a testing story.
           </p>
         </div>
         <div className="about-stats">
-          {STATS.map((stat) => (
+          {stats.map((stat) => (
             <div className="stat-card" key={stat.label}>
               <strong>{stat.value}</strong>
               <span>{stat.label}</span>
@@ -112,8 +129,8 @@ export default function AboutPage() {
       <section className="about-values">
         <div className="container">
           <div className="section-head">
-            <h2>What Drives Us</h2>
-            <p>The values behind everything we do</p>
+            <h2>How We Work</h2>
+            <p>The standards behind every page we publish</p>
           </div>
           <div className="values-grid">
             {VALUES.map((v) => (
@@ -128,10 +145,13 @@ export default function AboutPage() {
       </section>
 
       <section className="about-cta container">
-        <h2>Ready to upgrade your tech?</h2>
-        <p>Browse thousands of genuine products at the best prices in the USA.</p>
-        <Link href="/shop" className="btn btn-primary">
-          Shop Now
+        <h2>Start with the guides</h2>
+        <p>
+          Every recommendation links to the retailer where you actually buy, with
+          the current price confirmed on the listing.
+        </p>
+        <Link href="/blog" className="btn btn-primary">
+          Read the Latest Guides
         </Link>
       </section>
     </>

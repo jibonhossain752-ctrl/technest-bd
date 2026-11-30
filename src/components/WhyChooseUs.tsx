@@ -4,26 +4,31 @@ interface Feature {
   desc: string
 }
 
+/**
+ * Homepage trust block. These four claims must stay true of this site: it
+ * researches and publishes, it does not sell, ship or support orders. Do not
+ * put delivery, warranty or support promises back here.
+ */
 const FEATURES: Feature[] = [
   {
-    icon: '⭐',
-    title: 'Genuine Reviews',
-    desc: 'Clear guides that separate what manufacturers claim from what is proven.',
+    icon: '🔍',
+    title: 'Researched Picks',
+    desc: 'Every pick is checked against the manufacturer’s published specifications and the actual retailer listing.',
   },
   {
-    icon: '✅',
-    title: 'Verified Deals',
-    desc: 'Every price checked against the market before we publish it.',
+    icon: '🏷️',
+    title: 'Honest Pricing',
+    desc: 'We show the price we last saw on the listing — never a guess. When a price can’t be confirmed we say so, and you always confirm it on Amazon.',
   },
   {
-    icon: '🚚',
-    title: 'Fast Delivery',
-    desc: 'Fast delivery across all 50 states.',
+    icon: '🧾',
+    title: 'Clear Disclosures',
+    desc: 'Affiliate links are labelled on every page, and articles state plainly when a product has not been hands-on tested.',
   },
   {
-    icon: '💬',
-    title: '24/7 Support',
-    desc: 'Our team is always here to help you.',
+    icon: '🛒',
+    title: 'You Buy From the Retailer',
+    desc: 'We don’t sell or ship. The purchase, delivery, returns and warranty all run through Amazon’s own checkout and policies.',
   },
 ]
 
@@ -33,7 +38,7 @@ export default function WhyChooseUs() {
       <div className="container">
         <div className="section-head">
           <h2>Why Trust Us</h2>
-          <p>Honest reviews, real deals and support that never sleeps</p>
+          <p>How we research, what we disclose, and where your purchase happens</p>
         </div>
         <div className="feature-grid">
           {FEATURES.map((feature) => (

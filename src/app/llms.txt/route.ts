@@ -12,15 +12,15 @@ export function GET() {
   lines.push('# GadgetErea')
   lines.push('')
   lines.push(
-    '> GadgetErea is a US-focused tech affiliate publication that reviews and',
+    '> GadgetErea is a US-focused tech affiliate publication that researches and',
   )
   lines.push(
-    '> curates trending gadgets, laptops, smartphones, audio and smart-home gear,',
+    '> curates trending gadgets, laptops, smartphones, audio and smart-home gear.',
   )
   lines.push(
-    '> with every product linking out to its Amazon listing. Content is original,',
+    '> It does not sell products: every product links out to its Amazon listing,',
   )
-  lines.push('> human-written, fact-checked, and updated as specs change.')
+  lines.push('> where the purchase, delivery and returns are handled.')
   lines.push('')
 
   lines.push('## Core Pages')
@@ -30,8 +30,10 @@ export function GET() {
   lines.push(`- [Deals](${SITE}/deals): Hand-picked weekly discounts`)
   lines.push(`- [Blog](${SITE}/blog): Reviews, buying guides, tips and explainers`)
   lines.push(`- [About](${SITE}/about): What GadgetErea is and how we pick products`)
-  lines.push(`- [FAQ](${SITE}/faq): Common questions about the store and affiliate model`)
+  lines.push(`- [FAQ](${SITE}/faq): How our affiliate links, prices and research work`)
   lines.push(`- [Contact](${SITE}/contact): How to reach us`)
+  lines.push(`- [Privacy Policy](${SITE}/privacy): Cookies, ads and data practices`)
+  lines.push(`- [Terms](${SITE}/terms): The terms for using the site`)
   lines.push('')
 
   lines.push('## Product Categories')

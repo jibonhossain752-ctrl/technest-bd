@@ -3,17 +3,17 @@ export const revalidate = 21600
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'FAQ – Ordering, Shipping & Returns',
+  title: 'FAQ – How GadgetErea Works',
   description:
-    'Answers about ordering, shipping, returns and warranties at GadgetErea. Get fast support for your trending gadget and Amazon find orders.',
+    'How GadgetErea works: affiliate links, where prices come from, what the Amazon ratings mean, how we research products, and how returns are handled.',
   alternates: { canonical: '/faq' },
   openGraph: {
     siteName: 'GadgetErea',
     type: 'website',
     url: 'https://www.gadgeterea.com/faq',
-    title: 'FAQ – Ordering, Shipping & Returns | GadgetErea',
+    title: 'FAQ – How GadgetErea Works | GadgetErea',
     description:
-      'Answers about ordering, shipping, returns and warranties at GadgetErea.',
+      'Answers about our affiliate links, prices, ratings, product research and privacy.',
     images: [
       {
         url: '/images/blog/best-tech-gifts-under-50.webp',
@@ -25,9 +25,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'FAQ – Ordering, Shipping & Returns | GadgetErea',
+    title: 'FAQ – How GadgetErea Works | GadgetErea',
     description:
-      'Answers about ordering, shipping, returns and warranties at GadgetErea.',
+      'Answers about our affiliate links, prices, ratings, product research and privacy.',
     images: ['/images/blog/best-tech-gifts-under-50.webp'],
   },
 }

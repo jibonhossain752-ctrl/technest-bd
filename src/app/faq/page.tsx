@@ -18,8 +18,8 @@ export default function FaqPage() {
       <section className="faq container">
         <div className="blog-head">
           <PageIntro
-            title="FAQ – Gadget Deals, Delivery & Returns"
-            description="Quick answers on orders, shipping, warranty and gadget deals online"
+            title="Frequently Asked Questions"
+            description="How our affiliate links, prices, ratings and product research actually work"
           />
         </div>
         <div className="faq-filters">
@@ -74,7 +74,11 @@ export default function FaqPage() {
 
         <div className="empty-state faq-cta">
           <h3>Still have questions?</h3>
-          <p>Our support team is happy to help you.</p>
+          <p>
+            Send us a message. For questions about an Amazon order, contact
+            Amazon — delivery, returns and warranty are handled there. See also
+            our <Link href="/privacy">Privacy Policy</Link>.
+          </p>
           <Link href="/contact" className="btn btn-primary">
             Contact Us
           </Link>

@@ -8,26 +8,32 @@ export interface AuthorBioProps {
 
 const DEFAULT_HREF = '/about'
 
+/**
+ * Author bylines. Descriptions must stay factual about the work actually done
+ * here: research from manufacturer pages, retailer listings and documented
+ * independent reporting. Do not reintroduce "tests", "tries it for two weeks"
+ * or similar hands-on claims — the site does not test products.
+ */
 const STATIC_PROFILES: Record<string, Omit<AuthorBioProps, 'name'>> = {
   'Sam Carter': {
     credibility:
-      'Tests gadgets hands-on for GadgetErea before they get recommended — especially audio gear, PC peripherals, and phone accessories.',
+      'Researches and writes GadgetErea’s audio, PC-peripheral and phone-accessory guides, working from manufacturer specifications and retailer listings.',
   },
   'Alex Morgan': {
     credibility:
-      'Reviews home-office gear and creator tools for GadgetErea after running them through a typical workday or studio session.',
+      'Writes GadgetErea’s home-office and creator-tool guides, comparing published specifications, compatibility notes and documented buyer reports.',
   },
   'Casey Nguyen': {
     credibility:
-      'Covers everyday carry, smart home and travel gadgets for GadgetErea — focuses on what holds up after a month of real use.',
+      'Covers everyday carry, smart home and travel gadgets for GadgetErea — focused on published specs and what buyers report in reviews.',
   },
   'Jordan Lee': {
     credibility:
-      'Writes about flagship phones, foldables and gaming hardware for GadgetErea — buys the retail unit and uses it for two weeks before reviewing.',
+      'Writes about phones, foldables and gaming hardware for GadgetErea, drawing on manufacturer documentation and independent reporting.',
   },
   'Riley Thompson': {
     credibility:
-      'Tracks deal pricing and discount verification for GadgetErea — every "deal" in our catalog is checked against its 90-day average.',
+      'Tracks product pricing and deal changes for GadgetErea, noting that prices and availability are set by the merchant and can change at any time.',
   },
 }
 

@@ -5,62 +5,68 @@ export interface Faq {
   category: string
 }
 
+/**
+ * Site FAQ. Every answer must describe how this site actually works: it is an
+ * affiliate publisher, not a shop — no payments, delivery, returns or warranty
+ * service happen here. Do not reintroduce shop-style promises (cash on
+ * delivery, shipping times, own return windows) unless the business changes.
+ */
 export const FAQS: Faq[] = [
   {
     id: 'f1',
-    question: 'Is the cash on delivery option available?',
+    question: 'Does GadgetErea sell products directly?',
     answer:
-      'Yes, cash on delivery (COD) is available across the United States. You can pay in cash when your order arrives.',
-    category: 'Payment',
+      'No. GadgetErea is an independent research and review site, not an online shop. We publish buying guides, comparisons and gadget news, then link to the retailer — usually Amazon — where the product is actually sold. Every purchase is completed on the retailer’s own website.',
+    category: 'Buying on Amazon',
   },
   {
     id: 'f2',
-    question: 'How long does delivery take?',
+    question: 'How does buying through your links work?',
     answer:
-      'Deliveries typically arrive within 2-5 business days depending on your location. Orders to major cities like New York, Los Angeles and Chicago usually arrive within 2-3 business days.',
-    category: 'Delivery',
+      'Click a “Buy on Amazon” or “Check current price on Amazon” button and the product opens on Amazon in a new tab. You pay Amazon directly, using your own Amazon account and payment method. We never see or store your payment details.',
+    category: 'Buying on Amazon',
   },
   {
     id: 'f3',
-    question: 'Are your products 100% genuine?',
+    question: 'Who handles delivery, returns, refunds and warranty?',
     answer:
-      'Absolutely. Every product is sourced from official distributors and brands. All laptops, phones and gadgets come with official warranty.',
-    category: 'Products',
+      'The retailer does. Because your order is placed with Amazon (or another retailer we link to), shipping times, delivery, cancellations, returns, refunds and warranty service are all governed by that retailer’s policies. Any question about an order has to go to them, not to us.',
+    category: 'Buying on Amazon',
   },
   {
     id: 'f4',
-    question: 'What is your return and exchange policy?',
+    question: 'Are the prices on your site always current?',
     answer:
-      'You can request a return or exchange within 7 days of delivery for unused products in original packaging. Defective items are replaced free of cost.',
-    category: 'Returns',
+      'Prices and discounts change constantly on Amazon, so treat any figure here as the price we saw when the listing was last checked — not a live quote. When we could not confirm a price we show “Price unavailable” instead of guessing. Always confirm the current price on the Amazon listing before buying.',
+    category: 'Pricing',
   },
   {
     id: 'f5',
-    question: 'Which payment methods do you accept?',
+    question: 'Do you test every product yourself?',
     answer:
-      'We accept all major credit/debit cards (Visa, Mastercard, American Express), PayPal, Apple Pay, Google Pay, and cash on delivery. Online payments are processed securely.',
-    category: 'Payment',
+      'No, and we do not pretend to. Many of our guides are research-based: we work from the manufacturer’s published specifications, the retailer’s listing details and documented independent reporting. Where an article involves hands-on use we say so, and where we have not used a product the article states that clearly.',
+    category: 'Products & Reviews',
   },
   {
     id: 'f6',
-    question: 'How do I check my order status?',
+    question: 'What do the star ratings on product cards mean?',
     answer:
-      'After placing an order you will receive a confirmation call and SMS. You can also contact our support team or track your order from your account page.',
-    category: 'Orders',
+      'They are Amazon’s customer rating and review count for that listing, labelled as such — for example “4.7 (18,744 reviews in Amazon)”. They are not our own score. A rating only appears when Amazon publishes both a score and a review count for the product.',
+    category: 'Products & Reviews',
   },
   {
     id: 'f7',
-    question: 'Do you offer warranty service?',
+    question: 'Do brands pay you for coverage or higher rankings?',
     answer:
-      'Yes, all products come with official brand warranty. For any warranty issue, contact our support team and we will arrange service through the brand service center.',
-    category: 'Warranty',
+      'No. Products are selected on specifications, documented performance, review volume and value. Affiliate commission is the only commercial relationship, it never changes what we say about a product, and it is disclosed on every page that contains an affiliate link.',
+    category: 'Affiliate Links',
   },
   {
     id: 'f8',
-    question: 'Can I cancel my order after placing it?',
+    question: 'How do I unsubscribe or have my data deleted?',
     answer:
-      'Orders can be cancelled free of charge before they are shipped. Once shipped, you can refuse the parcel or request a return after delivery.',
-    category: 'Orders',
+      'Email info@gadgeterea.com from the address you signed up with, or use the contact form, and we will remove your newsletter subscription or account details. Our Privacy Policy explains exactly what we store and why.',
+    category: 'Privacy',
   },
 ]
 
