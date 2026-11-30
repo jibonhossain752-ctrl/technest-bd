@@ -52,6 +52,8 @@ export const STATIC_PAGES: {
   { path: '/about', changeFrequency: 'monthly', priority: 0.5 },
   { path: '/contact', changeFrequency: 'monthly', priority: 0.5 },
   { path: '/faq', changeFrequency: 'monthly', priority: 0.5 },
+  { path: '/privacy', changeFrequency: 'yearly', priority: 0.3 },
+  { path: '/terms', changeFrequency: 'yearly', priority: 0.3 },
 ]
 
 /**
@@ -63,9 +65,11 @@ const STATIC_CONTENT_DATES: Record<string, string> = {
   // Each date is the last real edit of that page's own file (git log), not the
   // date the copy was first written: a recorded date older than the file made
   // the sitemap understate the page's freshness. Bump on the next edit.
-  '/about': '2026-10-17',
-  '/contact': '2026-10-17',
-  '/faq': '2026-10-14',
+  '/about': '2026-11-29',
+  '/contact': '2026-11-29',
+  '/faq': '2026-11-29',
+  '/privacy': '2026-11-29',
+  '/terms': '2026-11-29',
 }
 
 /**
