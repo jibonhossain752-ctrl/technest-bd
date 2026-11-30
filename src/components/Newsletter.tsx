@@ -22,7 +22,7 @@ export default function Newsletter() {
   }
 
   return (
-    <section className="newsletter">
+    <section className="newsletter" id="newsletter">
       <div className="container newsletter-card">
         <h2>Get Weekly Gadget Deals 🔥</h2>
         <p>Subscribe for exclusive deals, new arrivals and tech tips.</p>

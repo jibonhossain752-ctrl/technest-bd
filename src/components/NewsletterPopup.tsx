@@ -2,61 +2,55 @@
 
 import { useCallback, useEffect, useRef, useState } from 'react'
 import type { FormEvent } from 'react'
-import { getSession } from '@/lib/auth'
+import Link from 'next/link'
 import { track, pixelFor } from '@/lib/tracking'
+import {
+  NEWSLETTER_DISMISS_LABEL,
+  markNewsletterPopupDismissed,
+  markNewsletterSubscribed,
+} from '@/lib/newsletter-preferences'
 
-const SUBSCRIBED_KEY = 'technest-newsletter-subscribed'
-
+/**
+ * Newsletter popup. Opened by NewsletterPopupLazy once per capped visit (see
+ * src/lib/newsletter-preferences.ts).
+ *
+ * Deliberately non-blocking: it does not lock page scroll, so a reader can keep
+ * scrolling or dismiss it with Escape, the ✕, the backdrop or the "no thanks"
+ * button. Every dismissal is remembered for the cap period.
+ */
 export default function NewsletterPopup() {
   const [open, setOpen] = useState(false)
   const [status, setStatus] = useState<'idle' | 'success' | 'error'>('idle')
-  const timerRef = useRef<ReturnType<typeof setTimeout> | null>(null)
   const shownRef = useRef(false)
   const interactedRef = useRef(false)
+  const closeRef = useRef<HTMLButtonElement | null>(null)
 
-  const dismiss = useCallback(
-    (method: string) => {
-      interactedRef.current = true
-      if (shownRef.current) {
-        track('newsletter_popup_dismissed', undefined, { method })
-      }
-      setOpen(false)
-    },
-    [],
-  )
-
-  useEffect(() => {
-    let suppress = false
-    try {
-      const subscribed = window.localStorage.getItem(SUBSCRIBED_KEY) === '1'
-      const user = getSession()
-      suppress = subscribed || user !== null
-    } catch {
-      suppress = true
+  const dismiss = useCallback((method: string) => {
+    interactedRef.current = true
+    if (shownRef.current) {
+      track('newsletter_popup_dismissed', undefined, { method })
     }
-    if (suppress) return
-
-    timerRef.current = setTimeout(() => {
-      shownRef.current = true
-      track('newsletter_popup_shown')
-      setOpen(true)
-    }, 0)
-    return () => {
-      if (timerRef.current) clearTimeout(timerRef.current)
-    }
+    markNewsletterPopupDismissed()
+    setOpen(false)
   }, [])
 
   useEffect(() => {
-    document.body.style.overflow = open ? 'hidden' : ''
+    shownRef.current = true
+    track('newsletter_popup_shown')
+    setOpen(true)
+    // Move focus into the dialog so keyboard and screen-reader users are not
+    // left behind the overlay. Scroll is never locked.
+    const focusTimer = window.setTimeout(() => closeRef.current?.focus(), 50)
+    return () => window.clearTimeout(focusTimer)
+  }, [])
+
+  useEffect(() => {
     if (!open) return
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') dismiss('escape')
     }
     window.addEventListener('keydown', onKey)
-    return () => {
-      window.removeEventListener('keydown', onKey)
-      document.body.style.overflow = ''
-    }
+    return () => window.removeEventListener('keydown', onKey)
   }, [open, dismiss])
 
   useEffect(() => {
@@ -81,11 +75,7 @@ export default function NewsletterPopup() {
     setStatus('success')
     track('newsletter_subscribe', undefined, { location: 'popup' })
     pixelFor('newsletter_subscribe', { email })
-    try {
-      window.localStorage.setItem(SUBSCRIBED_KEY, '1')
-    } catch {
-      /* storage unavailable */
-    }
+    markNewsletterSubscribed()
   }
 
   if (!open) return null
@@ -96,24 +86,25 @@ export default function NewsletterPopup() {
         className="newsletter-popup"
         role="dialog"
         aria-modal="true"
-        aria-label="Newsletter signup"
+        aria-labelledby="newsletter-popup-title"
         onClick={(e) => e.stopPropagation()}
       >
         <button
+          ref={closeRef}
           type="button"
           className="newsletter-popup-close"
           onClick={() => dismiss('close-btn')}
-          aria-label="Close"
+          aria-label="Close newsletter signup"
         >
           ✕
         </button>
         <span className="newsletter-popup-emoji" aria-hidden="true">
           📬
         </span>
-        <h2>Get Weekly Gadget Deals 🔥</h2>
+        <h2 id="newsletter-popup-title">Get Weekly Gadget Deals 🔥</h2>
         <p>
-          Join our newsletter for the best deals, new arrivals and buying
-          guides — straight to your inbox.
+          One email a week with the best deals, new arrivals and buying guides.
+          No spam.
         </p>
         {status === 'success' ? (
           <p className="newsletter-msg success">Subscribed! 🎉</p>
@@ -123,6 +114,7 @@ export default function NewsletterPopup() {
               type="email"
               name="email"
               placeholder="Enter your email"
+              aria-label="Your email address"
               required
             />
             <button
@@ -137,12 +129,16 @@ export default function NewsletterPopup() {
         {status === 'error' && (
           <p className="newsletter-msg error">Please enter a valid email.</p>
         )}
+        <p className="newsletter-popup-privacy">
+          We store your email only to send the newsletter. See our{' '}
+          <Link href="/privacy">Privacy Policy</Link>.
+        </p>
         <button
           type="button"
           className="newsletter-popup-later"
           onClick={() => dismiss('no-thanks')}
         >
-          No thanks — don&apos;t ask again this visit
+          No thanks — don&apos;t ask again for {NEWSLETTER_DISMISS_LABEL}
         </button>
       </div>
     </div>

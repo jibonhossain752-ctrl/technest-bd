@@ -3,23 +3,28 @@
 import { useEffect, useState } from 'react'
 import type { ComponentType } from 'react'
 import { getSession } from '@/lib/auth'
+import { shouldShowNewsletterPopup } from '@/lib/newsletter-preferences'
 
-const SUBSCRIBED_KEY = 'technest-newsletter-subscribed'
-const DELAY_MS = 30_000
+/**
+ * Loads the newsletter popup only when it is allowed to appear.
+ *
+ * The delay is intentionally long and the popup is capped by the helpers in
+ * src/lib/newsletter-preferences.ts (never for subscribers, and not again for a
+ * week after a dismissal). It must never be the first thing a reader meets.
+ */
+const DELAY_MS = 60_000
 
 export default function NewsletterPopupLazy() {
   const [Comp, setComp] = useState<ComponentType | null>(null)
 
   useEffect(() => {
-    let suppress = false
+    let signedIn = false
     try {
-      suppress =
-        window.localStorage.getItem(SUBSCRIBED_KEY) === '1' ||
-        getSession() !== null
+      signedIn = getSession() !== null
     } catch {
-      suppress = true
+      signedIn = true
     }
-    if (suppress) return
+    if (signedIn || !shouldShowNewsletterPopup()) return
 
     const timer = setTimeout(async () => {
       const mod = await import('./NewsletterPopup')
