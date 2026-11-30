@@ -271,6 +271,11 @@ button {
   transform: translateY(0) scale(0.98);
 }
 
+.btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
 .btn-primary {
   background: var(--primary);
   color: #fff;
@@ -712,44 +717,6 @@ button {
   transform: translateY(0) scale(0.98);
 }
 
-.countdown-timer {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  margin-top: 14px;
-}
-
-.cd-box {
-  background: var(--dark);
-  color: #fff;
-  border-radius: 12px;
-  padding: 10px 16px;
-  min-width: 64px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  box-shadow: var(--shadow);
-}
-
-.cd-box strong {
-  font-size: 1.4rem;
-  font-variant-numeric: tabular-nums;
-  line-height: 1.2;
-}
-
-.cd-box span {
-  font-size: 0.7rem;
-  text-transform: uppercase;
-  color: #94a3b8;
-}
-
-.cd-sep {
-  font-size: 1.6rem;
-  font-weight: 700;
-  color: var(--accent);
-}
-
 /* ---------- Why us ---------- */
 .why-us {
   padding: 70px 0;
@@ -783,44 +750,6 @@ button {
   color: var(--muted);
 }
 
-/* ---------- Testimonials ---------- */
-.testimonials {
-  padding: 70px 0;
-}
-
-.testi-track {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 24px;
-}
-
-.testi-card {
-  background: #fff;
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 28px;
-  box-shadow: var(--shadow);
-  animation: fadeSlide 0.5s ease;
-}
-
-.testi-card .rating {
-  color: var(--accent);
-  margin-bottom: 14px;
-  letter-spacing: 2px;
-}
-
-.testi-card > p {
-  color: var(--text);
-  font-size: 0.95rem;
-  margin-bottom: 20px;
-}
-
-.testi-user {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-
 .avatar {
   width: 44px;
   height: 44px;
@@ -837,23 +766,6 @@ button {
   width: 72px;
   height: 72px;
   font-size: 1.4rem;
-}
-
-.testi-user strong {
-  display: block;
-  color: var(--dark);
-  font-size: 0.95rem;
-}
-
-.testi-user small {
-  color: var(--muted);
-}
-
-.testi-dots {
-  display: flex;
-  justify-content: center;
-  gap: 8px;
-  margin-top: 28px;
 }
 
 /* ---------- Newsletter ---------- */
@@ -2786,9 +2698,6 @@ button {
   text-align: center;
   margin-top: 40px;
 }
-.testi-scroll {
-  display: none;
-}
 .category-chips-wrap {
   display: none;
 }
@@ -3164,29 +3073,6 @@ button {
     font-size: 0.8rem;
   }
 
-  .countdown-timer {
-    margin-top: 12px;
-    gap: 6px;
-  }
-
-  .cd-box {
-    min-width: 52px;
-    padding: 8px 10px;
-    border-radius: 10px;
-  }
-
-  .cd-box strong {
-    font-size: 1.05rem;
-  }
-
-  .cd-box span {
-    font-size: 0.6rem;
-  }
-
-  .cd-sep {
-    font-size: 1.2rem;
-  }
-
   .flash-sale .product-grid {
     display: flex;
     flex-wrap: nowrap;
@@ -3384,57 +3270,6 @@ button {
 
   .feature p {
     font-size: 0.74rem;
-  }
-
-  /* ---------- Testimonials: horizontal carousel ---------- */
-  .testimonials {
-    padding: 30px 0;
-  }
-
-  .testimonials .section-head {
-    margin-bottom: 16px;
-  }
-
-  .testimonials .section-head h2 {
-    font-size: 1.25rem;
-  }
-
-  .testimonials .section-head p {
-    font-size: 0.8rem;
-  }
-
-  .testi-track {
-    display: none;
-  }
-
-  .testi-dots {
-    display: none;
-  }
-
-  .testi-scroll {
-    display: flex;
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    gap: 14px;
-    padding: 4px 2px 14px;
-    scroll-snap-type: x proximity;
-    scrollbar-width: none;
-    -webkit-overflow-scrolling: touch;
-  }
-
-  .testi-scroll::-webkit-scrollbar {
-    display: none;
-  }
-
-  .testi-scroll .testi-card {
-    flex: 0 0 78%;
-    max-width: 280px;
-    scroll-snap-align: center;
-    padding: 20px 18px;
-  }
-
-  .testi-scroll .testi-card > p {
-    font-size: 0.88rem;
   }
 
   /* ---------- Newsletter ---------- */
@@ -3667,7 +3502,7 @@ button {
   background: var(--primary);
   backdrop-filter: none;
   z-index: 1020;
-  box-shadow: 0 0 20px rgba(11, 31, 58, 0.4), 0 4px 16px rgba(0, 0, 0, 0.2), 0 0 0 1px rgba(255, 255, 255, 0.06);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2), 0 0 0 1px rgba(255, 255, 255, 0.06);
 }
 
 .nav-container {
@@ -3840,11 +3675,12 @@ button {
   transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease, color 0.2s ease;
 }
 
+/* No halo on hover: the background shift and lift already read as feedback. */
 .nav-actions .icon-btn:hover {
   color: #fff;
   background: rgba(255, 107, 53, 0.3);
   transform: scale(1.12);
-  box-shadow: 0 0 16px rgba(255, 107, 53, 0.35);
+  box-shadow: none;
 }
 
 .nav-actions .icon-btn:active {
@@ -4126,24 +3962,10 @@ button {
   line-height: 1.6;
 }
 
-.hero-static-cta {
-  transition: transform 0.22s ease, box-shadow 0.22s ease;
-  box-shadow: var(--shadow-accent);
-}
-
-.hero-static-cta:hover {
-  transform: scale(1.05);
-  box-shadow: 0 12px 30px rgba(255, 107, 53, 0.5);
-}
-
 .hero-static-img {
   position: relative;
   display: grid;
   place-items: center;
-}
-
-.hero-static:hover .hero-static-emoji {
-  transform: scale(1.05) rotate(-2deg);
 }
 
 .hero-static-tag {
@@ -4156,16 +3978,6 @@ button {
   font-size: 0.8rem;
   padding: 9px 18px;
   border-radius: 999px;
-  animation: pulse-glow 2.4s ease-in-out infinite;
-}
-
-@keyframes pulse-glow {
-  0%, 100% {
-    box-shadow: 0 10px 24px rgba(255, 107, 53, 0.35);
-  }
-  50% {
-    box-shadow: 0 14px 40px rgba(255, 107, 53, 0.65);
-  }
 }
 
 /* ---------- Quick pills row ---------- */
@@ -4538,48 +4350,6 @@ button {
   margin-top: 6px;
 }
 
-/* ---------- Testimonials: navy quotes + orange stars ---------- */
-.testi-card {
-  position: relative;
-  background: #fff;
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  padding: 26px 22px 22px;
-  transition: transform 0.25s ease, box-shadow 0.25s ease;
-}
-
-.testi-card:hover {
-  transform: translateY(-4px);
-  box-shadow: var(--shadow-lg);
-}
-
-.testi-card::before {
-  content: "\201C";
-  position: absolute;
-  top: 2px;
-  left: 18px;
-  font-size: 3.6rem;
-  font-weight: 800;
-  line-height: 1;
-  color: rgba(15, 27, 46, 0.14);
-}
-
-.testi-card .rating {
-  color: var(--accent);
-  font-size: 0.95rem;
-  margin-bottom: 10px;
-}
-
-.testi-card > p {
-  color: var(--text);
-  font-size: 0.88rem;
-  line-height: 1.65;
-}
-
-.testi-user strong {
-  color: var(--primary);
-}
-
 /* ---------- Footer ---------- */
 .socials a:hover {
   background: var(--accent);
@@ -4699,40 +4469,6 @@ button {
 .flash-countdown-label {
   font-weight: 800;
   font-size: 0.95rem;
-}
-
-.flash-countdown-bar .countdown-timer {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.flash-countdown-bar .cd-box {
-  background: rgba(255, 255, 255, 0.12);
-  border-radius: 10px;
-  padding: 8px 12px;
-  text-align: center;
-  min-width: 58px;
-}
-
-.flash-countdown-bar .cd-box strong {
-  display: block;
-  font-size: 1.25rem;
-  color: #fff;
-  line-height: 1.2;
-}
-
-.flash-countdown-bar .cd-box span {
-  font-size: 0.6rem;
-  color: rgba(255, 255, 255, 0.7);
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-}
-
-.flash-countdown-bar .cd-sep {
-  color: var(--accent);
-  font-weight: 800;
-  font-size: 1.3rem;
 }
 
 /* ---------- Pagination ---------- */
@@ -6314,11 +6050,9 @@ button {
   .nav-actions .icon-btn:active {
     transform: scale(1.1);
     background: rgba(255, 107, 53, 0.25);
-    box-shadow: 0 0 14px rgba(255, 107, 53, 0.35);
   }
   .user-chip:active {
     transform: scale(1.08);
-    box-shadow: 0 0 14px rgba(255, 107, 53, 0.3);
   }
 }
 
@@ -6480,34 +6214,13 @@ button {
   visibility: visible;
 }
 
-/* --- Hero animated gradient + floating + pulse + staggered text + CTA glow --- */
-@keyframes heroGlow {
-  0%, 100% { background-position: 0% 50%; }
-  50% { background-position: 100% 50%; }
-}
-@keyframes heroFloatEmoji {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-10px); }
-}
-@keyframes heroBadgePulse {
-  0%, 100% { box-shadow: 0 0 0 0 rgba(255, 200, 69, 0.5); }
-  50% { box-shadow: 0 0 0 10px rgba(255, 200, 69, 0); }
-}
-@keyframes heroTextUp {
-  0% { opacity: 0; transform: translateY(20px); }
-  100% { opacity: 1; transform: translateY(0); }
-}
-@keyframes heroCtaGlow {
-  0%, 100% { box-shadow: 0 8px 20px rgba(255, 107, 53, 0.4); }
-  50% { box-shadow: 0 8px 34px rgba(255, 107, 53, 0.7), 0 0 0 6px rgba(255, 107, 53, 0.15); }
-}
-
+/* Hero surface: static by design. The gradient animation, image float, badge
+   pulse, staggered text fade-in and CTA glow that used to live here repainted a
+   full-width area on every frame for no content benefit, and none of them
+   honoured prefers-reduced-motion. */
 .hero-static {
-  background: linear-gradient(135deg, #0f1b2e, #1b3a63, #2a4a7a, #1b3a63, #0f1b2e);
-  background-size: 300% 300%;
-  animation: heroGlow 8s ease infinite;
+  background: linear-gradient(135deg, #0f1b2e 0%, #1b3a63 60%, #2a4a7a 100%);
   position: relative;
-  box-shadow: 0 0 44px rgba(11, 31, 58, 0.45), 0 8px 24px rgba(0, 0, 0, 0.18);
 }
 .hero-static::before {
   content: '';
@@ -6534,32 +6247,16 @@ button {
   position: relative;
   z-index: 1;
 }
-.hero-static-img {
-  animation: heroFloatEmoji 3.5s ease-in-out infinite;
-}
-.hero-static-tag {
-  animation: heroBadgePulse 2.5s ease-in-out infinite;
-}
-.hero-static-badge {
-  animation: heroBadgePulse 2.5s ease-in-out infinite;
-}
-.hero-static-cta {
-  animation: heroCtaGlow 2.8s ease-in-out infinite;
-}
-.hero-static-cta:hover {
-  transform: scale(1.06);
-  box-shadow: 0 12px 36px rgba(255, 107, 53, 0.6);
-}
-.hero-static-text h1 {
-  opacity: 0;
-  animation: heroTextUp 0.7s ease-out forwards;
-}
-.hero-static-text .hero-static-sub {
-  animation: heroTextUp 0.7s ease-out 0.15s forwards;
-}
 .hero-static-name {
   display: inline-block;
-  animation: heroTextUp 0.7s ease-out 0.1s forwards;
+}
+/* Flat CTA on the dark hero: no halo at rest and none on hover. Interaction
+   feedback comes from the standard background change and button lift; the
+   keyboard focus ring is defined once on .btn:focus-visible. */
+.hero-static-cta,
+.hero-static-cta:hover,
+.hero-static-cta:focus-visible {
+  box-shadow: none;
 }
 
 @media (max-width: 767px) {
@@ -6572,23 +6269,8 @@ button {
     text-align: left;
     align-items: center;
   }
-  .hero-static {
-    animation: none;
-  }
   .hero-static-img {
     justify-self: center;
-    animation: none;
-  }
-  .hero-static-tag,
-  .hero-static-badge,
-  .hero-static-cta {
-    animation: none;
-  }
-  .hero-static-text h1,
-  .hero-static-text .hero-static-sub,
-  .hero-static-name {
-    opacity: 1;
-    animation: none;
   }
   .hero-static-img-el {
     width: min(34vw, 130px);
@@ -6624,6 +6306,21 @@ button {
   }
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .btn:hover,
+  .btn:active {
+    transform: none;
+  }
+  .cat-scroll-hint.visible,
+  .an-live-dot,
+  .skeleton::after,
+  .cart-count,
+  .newsletter-popup-overlay,
+  .newsletter-popup {
+    animation: none;
+  }
+}
+
 /* --- Watch & Shop video strip --- */
 .watch-shop {
   padding: 14px 0 44px;
@@ -6648,7 +6345,7 @@ button {
   border-radius: 18px;
   background: linear-gradient(135deg, #0f1b2e, #1b3a63, #2a4a7a);
   color: #fff;
-  box-shadow: 0 0 44px rgba(11, 31, 58, 0.45), 0 8px 24px rgba(0, 0, 0, 0.18);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
 }
 .deals-cta-glow {
   position: absolute;
@@ -6687,19 +6384,18 @@ button {
   line-height: 1.55;
   max-width: 480px;
 }
-.deals-cta-text .countdown-timer {
-  justify-content: flex-start;
-  margin-top: 18px;
-}
 .deals-cta-btn {
   position: relative;
   z-index: 1;
   flex-shrink: 0;
-  box-shadow: 0 8px 24px rgba(255, 107, 53, 0.45);
+}
+/* Flat on the dark card, same as the hero CTA: no halo at rest or on hover. */
+.deals-cta-btn,
+.deals-cta-btn:hover {
+  box-shadow: none;
 }
 .deals-cta-btn:hover {
   transform: scale(1.05);
-  box-shadow: 0 12px 32px rgba(255, 107, 53, 0.6);
 }
 @media (max-width: 767px) {
   .deals-cta {
@@ -6713,21 +6409,6 @@ button {
   .deals-cta-btn {
     width: 100%;
     text-align: center;
-  }
-  .deals-cta-text .countdown-timer {
-    gap: 6px;
-    width: 100%;
-  }
-  .deals-cta-text .cd-box {
-    flex: 1;
-    min-width: 0;
-    padding: 8px 10px;
-  }
-  .deals-cta-text .cd-box strong {
-    font-size: 1.1rem;
-  }
-  .deals-cta-text .cd-sep {
-    font-size: 1.2rem;
   }
 }
 
@@ -9015,4 +8696,338 @@ button {
 .rating small {
   min-width: 0;
   overflow-wrap: anywhere;
+}
+
+/* ============================================================
+   Legal / policy pages (Privacy Policy, Terms & Conditions)
+   Plain readable prose inside the site's normal container so
+   the pages look like the rest of the site, not a bolt-on.
+   ============================================================ */
+
+.legal {
+  max-width: 860px;
+  padding-bottom: 72px;
+}
+
+.legal-body {
+  color: var(--text);
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+.legal-meta {
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin-bottom: 22px;
+}
+
+.legal-body h2 {
+  font-size: 1.18rem;
+  font-weight: 800;
+  color: var(--dark);
+  margin: 32px 0 10px;
+}
+
+.legal-body h2:first-of-type {
+  margin-top: 24px;
+}
+
+.legal-body p {
+  margin-bottom: 14px;
+}
+
+.legal-body ul {
+  margin: 0 0 16px 20px;
+  padding: 0;
+}
+
+.legal-body li {
+  margin-bottom: 8px;
+}
+
+.legal-body a {
+  color: var(--accent-dark);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.legal-body code {
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 1px 5px;
+  font-size: 0.85em;
+}
+
+/* Consent control on /privacy. */
+.consent-settings {
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 18px 20px 8px;
+  margin: 0 0 18px;
+}
+
+.consent-settings p {
+  font-size: 0.92rem;
+  margin-bottom: 12px;
+}
+
+.consent-settings .btn {
+  margin-bottom: 10px;
+}
+
+.consent-settings-status:empty {
+  display: none;
+}
+
+.consent-settings-status:not(:empty) {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+/* ============================================================
+   Product page detail sections (overview, features, notes, FAQ)
+   ============================================================ */
+
+.product-extra {
+  padding: 8px 0 56px;
+}
+
+.product-extra-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 18px;
+}
+
+.product-panel {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 22px 24px;
+  box-shadow: var(--shadow);
+  margin-bottom: 18px;
+}
+
+.product-panel h2 {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--dark);
+  margin-bottom: 10px;
+}
+
+.product-panel p {
+  color: var(--text);
+  line-height: 1.7;
+  margin-bottom: 10px;
+}
+
+.product-panel p:last-child {
+  margin-bottom: 0;
+}
+
+.product-panel .panel-note {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.spec-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.spec-list li {
+  position: relative;
+  padding-left: 22px;
+  margin-bottom: 9px;
+  line-height: 1.6;
+}
+
+.spec-list li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+  font-weight: 800;
+}
+
+.consider-list {
+  margin: 0 0 0 18px;
+  padding: 0;
+}
+
+.consider-list li {
+  margin-bottom: 8px;
+  line-height: 1.65;
+}
+
+.product-faq dt {
+  font-weight: 700;
+  color: var(--dark);
+  margin-top: 14px;
+}
+
+.product-faq dt:first-child {
+  margin-top: 0;
+}
+
+.product-faq dd {
+  margin: 4px 0 0;
+  line-height: 1.65;
+  color: var(--text);
+}
+
+.product-disclosure {
+  margin-top: 10px;
+  font-size: 0.82rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+@media (max-width: 820px) {
+  .product-extra-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .product-panel {
+    padding: 18px 18px;
+  }
+}
+
+.footer-disclosure {
+  margin-top: 6px;
+  font-size: 0.78rem;
+  opacity: 0.75;
+}
+
+.footer-bottom a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* Editorial-standards cards reuse the testimonial card shell, without the
+   invented reviewer, avatar or star strip. */
+.standard-card h3 {
+  color: var(--dark);
+  font-size: 1rem;
+  font-weight: 800;
+  margin: 4px 0 10px;
+}
+
+.standard-icon {
+  display: inline-block;
+  font-size: 1.25rem;
+  margin-bottom: 2px;
+}
+
+.form-privacy-note,
+.contact-note {
+  margin-top: 12px;
+  font-size: 0.82rem;
+  color: var(--muted);
+  line-height: 1.55;
+}
+
+.form-privacy-note a {
+  color: var(--accent-dark);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.newsletter-popup-privacy {
+  margin-top: 10px;
+  font-size: 0.78rem;
+  opacity: 0.8;
+}
+
+.newsletter-popup-privacy a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* ---------- What We Do (homepage) ---------- */
+.what-we-do {
+  padding: 70px 0;
+  background: var(--bg-soft);
+}
+
+/* Six cards, so a 320px minimum resolves to three columns on a desktop
+   container and keeps the rows even (3 + 3) instead of 4 + 2. */
+.what-we-do-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 24px;
+}
+
+/* Own card shell: the old testimonial cards added a decorative quotation mark
+   and were hidden on small screens, neither of which belongs here. */
+.what-we-do-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 26px 22px 22px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.what-we-do-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+.what-we-do-card h3 {
+  color: var(--dark);
+  font-size: 1.02rem;
+  font-weight: 800;
+  margin: 4px 0 6px;
+}
+
+.what-we-do-count {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--accent-dark);
+  background: rgba(255, 107, 53, 0.1);
+  border-radius: 999px;
+  padding: 3px 9px;
+  margin-bottom: 10px;
+}
+
+.what-we-do-card p {
+  color: var(--text);
+  font-size: 0.93rem;
+  line-height: 1.6;
+  margin-bottom: 14px;
+}
+
+.what-we-do-link {
+  margin-top: auto;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--accent-dark);
+}
+
+.what-we-do-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 768px) {
+  .what-we-do {
+    padding: 48px 0;
+  }
+
+  .what-we-do-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .what-we-do-card {
+    padding: 20px 18px;
+  }
 }
