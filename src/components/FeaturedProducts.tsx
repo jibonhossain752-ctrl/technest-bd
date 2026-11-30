@@ -10,7 +10,7 @@ export default function FeaturedProducts() {
       <div className="container">
         <div className="section-head">
           <h2>Best Amazon Finds This Week</h2>
-          <p>Top-rated trending gadgets our customers love</p>
+          <p>Top-rated trending gadgets, ranked by Amazon reviews</p>
         </div>
         <ProductGrid
           products={[...PRODUCTS]

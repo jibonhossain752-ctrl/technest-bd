@@ -1,11 +1,16 @@
 export const revalidate = 21600
 
+// Only slugs returned by generateStaticParams exist. Anything else is a real
+// 404 rather than a 200 that renders the not-found view.
+export const dynamicParams = false
+
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { getProductBySlug, getRelatedProducts, PRODUCTS } from '@/data/products'
 import Breadcrumb from '@/components/ui/Breadcrumb'
 import ProductGrid from '@/components/ProductGrid'
 import { ProductDetailHero } from '@/components/ProductDetail'
+import ProductInfo from '@/components/ProductInfo'
 import Reveal from '@/components/ui/Reveal'
 
 interface ProductPageProps {
@@ -126,6 +131,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
           <ProductDetailHero product={product} />
         </Reveal>
       </section>
+      <ProductInfo product={product} />
       <section className="related-products">
         <div className="container">
           <div className="section-head">

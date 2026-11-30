@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import type { Product } from '@/data/products'
 import { formatUSD } from '@/data/products'
+import { SITE } from '@/lib/site'
 import { productImageAlt } from '@/lib/imageAlt'
 import RatingStars from './RatingStars'
 import { useCart } from '@/context/useCart'
@@ -40,7 +41,7 @@ export default function AddToCartButton({ product }: { product: Product }) {
         pixelFor('affiliate_click', { product_slug: product.slug })
       }}
     >
-      Buy Now ↗
+      Buy on Amazon ↗
     </a>
   ) : (
     <button
@@ -48,7 +49,7 @@ export default function AddToCartButton({ product }: { product: Product }) {
       className="btn btn-accent buy-now"
       onClick={handleBuyNow}
     >
-      Buy Now
+      Add to list
     </button>
   )
 
@@ -81,6 +82,12 @@ export default function AddToCartButton({ product }: { product: Product }) {
       >
         Add to Cart
       </button>
+      {product.buyUrl ? (
+        <p className="product-disclosure">
+          {SITE.amazonDisclosure} The button above opens the Amazon listing,
+          where payment, delivery and returns are handled.
+        </p>
+      ) : null}
     </div>
   )
 }
@@ -147,9 +154,9 @@ export function ProductDetailHero({ product }: { product: Product }) {
         <p className="pd-desc">{product.description}</p>
         <AddToCartButton product={product} />
         <ul className="pd-perks">
-          <li>🚚 Fast delivery across the USA</li>
-          <li>✅ 100% genuine with official warranty</li>
-          <li>🔁 7-day easy returns</li>
+          <li>🛒 Purchase completes securely on Amazon</li>
+          <li>📦 Delivery and returns follow Amazon’s policies</li>
+          <li>🔎 Details summarised from the Amazon listing</li>
         </ul>
       </div>
     </div>

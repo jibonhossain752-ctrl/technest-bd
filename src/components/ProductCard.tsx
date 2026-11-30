@@ -66,7 +66,9 @@ export default function ProductCard({ product, onAddToCart }: ProductCardProps) 
     router.push('/checkout')
   }
 
-  const buyNowLabel = product.buyUrl ? 'Buy Now ↗' : 'Buy Now'
+  // The label must name the destination: these links leave the site for
+  // Amazon, so "Buy Now" alone would hide where the purchase happens.
+  const buyNowLabel = product.buyUrl ? 'Buy on Amazon ↗' : 'Add to list'
 
   const trackAffiliate = () => {
     track('affiliate_click', undefined, {
