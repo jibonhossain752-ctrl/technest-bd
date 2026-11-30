@@ -2,6 +2,7 @@
 
 import { useState } from 'react'
 import type { FormEvent } from 'react'
+import Link from 'next/link'
 import { track, pixelFor } from '@/lib/tracking'
 
 type Status = 'idle' | 'sending' | 'sent' | 'error'
@@ -74,6 +75,10 @@ export default function ContactForm() {
         >
           {status === 'sending' ? 'Sending…' : 'Send Message'}
         </button>
+        <p className="form-privacy-note">
+          We use your name, email and message only to reply. Read our{' '}
+          <Link href="/privacy">Privacy Policy</Link>.
+        </p>
       </form>
     </div>
   )

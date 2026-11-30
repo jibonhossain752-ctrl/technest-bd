@@ -8,17 +8,17 @@ import PageIntro from '@/components/ui/PageIntro'
 import type { PlatformKey } from '@/lib/socials'
 
 export const metadata: Metadata = {
-  title: 'Contact GadgetErea – Support & Inquiries',
+  title: 'Contact GadgetErea – Inquiries & Corrections',
   description:
-    'Contact GadgetErea for order support, warranty and partnership inquiries. Phone, WhatsApp, email and store in New York, USA. We reply within 24 hours.',
+    'Contact GadgetErea by email, phone or WhatsApp about our guides, a product we covered, a correction or a partnership. Every message reaches our inbox.',
   alternates: { canonical: '/contact' },
   openGraph: {
     siteName: 'GadgetErea',
     type: 'website',
     url: 'https://www.gadgeterea.com/contact',
-    title: 'Contact GadgetErea – Support & Inquiries',
+    title: 'Contact GadgetErea – Inquiries & Corrections',
     description:
-      'Contact GadgetErea for order support, warranty and partnership inquiries. We reply within 24 hours.',
+      'Contact GadgetErea about our guides, a product we covered, a correction or a partnership. Every message reaches our inbox.',
     images: [
       {
         url: '/images/blog/best-tech-gifts-under-50.webp',
@@ -30,9 +30,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Contact GadgetErea – Support & Inquiries',
+    title: 'Contact GadgetErea – Inquiries & Corrections',
     description:
-      'Contact GadgetErea for order support, warranty and partnership inquiries. We reply within 24 hours.',
+      'Contact GadgetErea about our guides, a product we covered, a correction or a partnership. Every message reaches our inbox.',
     images: ['/images/blog/best-tech-gifts-under-50.webp'],
   },
 }
@@ -45,24 +45,23 @@ const CHANNELS = [
     icon: '📞',
     title: 'Phone',
     detail: PHONE_DISPLAY,
-    note: 'Mon - Fri, 9AM - 9PM',
+    note: 'Call or text',
     href: `tel:${PHONE_DISPLAY}`,
   },
   {
     icon: '💬',
     title: 'WhatsApp',
     detail: `+${PHONE_E164}`,
-    note: 'Fastest response',
+    note: 'Chat on WhatsApp',
     href: `https://wa.me/${PHONE_E164}`,
   },
   {
     icon: '✉️',
     title: 'Email',
     detail: 'info@gadgeterea.com',
-    note: 'Replies within 24 hours',
+    note: 'Email us',
     href: 'mailto:info@gadgeterea.com',
   },
-  { icon: '📍', title: 'Store Address', detail: '1200 Tech Plaza, Suite 300, New York, NY 10001', note: 'Visit us in person' },
 ]
 
 const CONTACT_SOCIALS: PlatformKey[] = ['facebook', 'instagram', 'whatsapp', 'youtube', 'pinterest']
@@ -74,7 +73,7 @@ export default function ContactPage() {
         <Breadcrumb crumbs={[{ label: 'Contact' }]} />
         <PageIntro
           title="Contact GadgetErea"
-          description="Questions about an order, warranty or a gadget find? We reply within 24 hours."
+          description="A question about a guide, a product we covered, or something that needs correcting? Send it through the form below."
         />
       </div>
       <section className="contact container">
@@ -117,6 +116,11 @@ export default function ContactPage() {
                 <SocialIcon key={platform} platform={platform} />
               ))}
             </div>
+            <p className="contact-note">
+              Buying on Amazon? Order status, delivery, returns and warranty are
+              handled by Amazon — we can’t see or change an order. For anything
+              about this site, contact us above.
+            </p>
           </aside>
         </div>
       </section>
