@@ -21,22 +21,30 @@ export default function StaticHero() {
           </h1>
           <p className="hero-static-sub">{product.description}</p>
           <Link href="/blog" className="btn btn-accent hero-static-cta">
-            Read the Review
+            Browse Buying Guides
           </Link>
         </div>
         <div className="hero-static-img">
+          {/* sizes must match .hero-static-img-el in globals.css: 420px on
+              desktop, and the 140px that min(36vw,140px) caps out at on
+              phones. Keep to plain lengths: Chrome's image loader does not
+              honour a `min()` inside `sizes`, so it fell back to 100vw and
+              fetched a different candidate from the one React preloaded (which
+              parsed the function) — that is what made the preload unused. The
+              hero is the mobile LCP candidate, so it keeps
+              fetchPriority="high". */}
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src={product.imageUrl}
             srcSet={responsiveSrcset(product.imageUrl)}
-            sizes="(min-width: 768px) 420px, 130px"
+            sizes="(min-width: 768px) 420px, 140px"
             alt={productImageAlt(product)}
             className="hero-static-img-el"
             width={520}
             height={520}
             fetchPriority="high"
           />
-          <span className="hero-static-tag">Deal of the Week</span>
+          <span className="hero-static-tag">Featured Pick</span>
         </div>
       </div>
     </section>
