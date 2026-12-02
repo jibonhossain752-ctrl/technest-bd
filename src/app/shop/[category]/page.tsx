@@ -1,4 +1,4 @@
-export const revalidate = 21600
+export const revalidate = 43200
 
 // Only the category and shop-view slugs below are real pages: anything else is
 // a 404, not a 200 that happens to render the not-found view.

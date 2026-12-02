@@ -1,4 +1,4 @@
-export const revalidate = 21600
+export const revalidate = 43200
 
 import type { Metadata } from 'next'
 import { Suspense } from 'react'

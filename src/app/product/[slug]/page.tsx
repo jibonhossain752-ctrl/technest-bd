@@ -1,4 +1,4 @@
-export const revalidate = 21600
+export const revalidate = 43200
 
 // Only slugs returned by generateStaticParams exist. Anything else is a real
 // 404 rather than a 200 that renders the not-found view.

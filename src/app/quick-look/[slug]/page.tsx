@@ -1,4 +1,4 @@
-export const revalidate = 21600
+export const revalidate = 43200
 
 // Only slugs with a Quick Look entry are real pages: an unknown product slug is
 // a 404, not a 200 that happens to render a not-found view.
