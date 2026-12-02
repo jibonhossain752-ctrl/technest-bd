@@ -1,7 +1,7 @@
 'use client'
 
-import { useEffect, useState } from 'react'
-import { responsiveSrcset } from '@/lib/images'
+import { useCallback, useEffect, useRef, useState } from 'react'
+import { responsiveSrcset, thumbnailSrc } from '@/lib/images'
 import LightboxGallery from './LightboxGallery'
 
 interface QuickLookGalleryProps {
@@ -30,6 +30,10 @@ interface QuickLookGalleryProps {
 /** Thumbnails shown inline before the "+N" tile takes over. */
 const MAX_THUMBS = 3
 
+/** Matches the `sizes` the main image declares, so an intent preload requests
+ *  the same candidate file that showing it will. */
+const MAIN_SIZES = '(max-width: 900px) 90vw, 520px'
+
 /**
  * Gallery for a Quick Look page, ported from the source layout: ONE framed unit
  * holds the thumbnails and the main image, DOM order [thumbs, main], reversed on
@@ -44,6 +48,18 @@ const MAX_THUMBS = 3
  * - The Spec Score badge rides on the main image box.
  * - Prev/next arrows stay on the image box in both layouts.
  * - With no images the emoji stand-in renders alone, no controls.
+ *
+ * Loading rules (on-demand images):
+ * - The main image box is a stack of the images the visitor has reached. Only
+ *   the front (or the variant map's) image is mounted on first render, so a
+ *   page open downloads ONE gallery photo; each step (arrow, thumbnail, swipe,
+ *   keyboard) mounts exactly one more. Images are never prefetched in the
+ *   background.
+ * - An arrow or thumbnail that is hovered, pressed or focused preloads the
+ *   image it leads to, so intent starts the fetch before the click.
+ * - A mounted image stays mounted and stays painted underneath, so going back
+ *   is instant and no refetch, and the previous frame covers the box while the
+ *   next one decodes (the box has a fixed 1:1 ratio, so nothing shifts either).
  */
 export default function QuickLookGallery({
   images,
@@ -55,7 +71,33 @@ export default function QuickLookGallery({
   selectedImage,
 }: QuickLookGalleryProps) {
   const [openIndex, setOpenIndex] = useState<number | null>(null)
-  const [active, setActive] = useState(0)
+
+  // The image the page opens on: the variant map's pick when it names one, else
+  // the front image. Mounted on first render, so it is the only one fetched.
+  const initialIndex = Math.max(0, selectedImage ? images.indexOf(selectedImage) : 0)
+  const firstIndex = useRef(initialIndex)
+  const [active, setActive] = useState(initialIndex)
+  const [mounted, setMounted] = useState<number[]>([initialIndex])
+  // The front image is visible from the first server-rendered paint, exactly as
+  // before: it is the page's LCP candidate and must not wait for hydration. The
+  // opacity gate exists only for the images mounted later, so the previous
+  // frame stays visible while the next one decodes.
+  const [loaded, setLoaded] = useState<number[]>([initialIndex])
+
+  const total = images.length
+  const activeIdx = total ? active % total : 0
+
+  // Mounting an image is what fetches it, so this is the only place that ever
+  // adds one — from a step, a variant pick or an intent preload.
+  const remember = useCallback((position: number) => {
+    setMounted((prev) =>
+      prev.includes(position) ? prev : [...prev, position].sort((a, b) => a - b),
+    )
+  }, [])
+
+  const markLoaded = useCallback((position: number) => {
+    setLoaded((prev) => (prev.includes(position) ? prev : [...prev, position]))
+  }, [])
 
   // A variant choice moves the main image to its mapped render and lights the
   // matching thumbnail. Keyed on the selected image, so a visitor clicking a
@@ -63,10 +105,19 @@ export default function QuickLookGallery({
   useEffect(() => {
     if (!selectedImage) return
     const position = images.indexOf(selectedImage)
-    if (position >= 0) setActive(position)
-  }, [selectedImage, images])
+    if (position >= 0) {
+      setActive(position)
+      remember(position)
+    }
+  }, [selectedImage, images, remember])
 
-  if (images.length === 0) {
+  // Whatever is being shown is mounted; covers arrow, thumbnail and variant
+  // moves through one path.
+  useEffect(() => {
+    if (total) remember(activeIdx)
+  }, [activeIdx, total, remember])
+
+  if (total === 0) {
     return (
       <div className="ql-gallery">
         <span className="ql-gallery-emoji" role="img" aria-label={altFallback}>
@@ -81,11 +132,20 @@ export default function QuickLookGallery({
   const showSeeAll = images.length > MAX_THUMBS + 1
   const inlineThumbs = showSeeAll ? images.slice(0, MAX_THUMBS) : images
 
-  const activeIdx = active % images.length
-  const current = images[activeIdx] ?? images[0]
   const currentAlt = alts[activeIdx] ?? alts[0] ?? altFallback
 
-  const step = (delta: number) => setActive((value) => (value + delta + images.length) % images.length)
+  const show = (position: number) => {
+    setActive(((position % total) + total) % total)
+  }
+
+  const step = (delta: number) => show(activeIdx + delta)
+
+  // Intent: pressing, tapping or focusing the control starts loading the image
+  // it leads to, before the click that shows it. Hover is deliberately NOT a
+  // trigger — a pointer travelling across the gallery passes over the arrows
+  // and the thumbnail rail on its way somewhere else, and would quietly fetch
+  // photos the visitor never asked to see.
+  const peek = (position: number) => () => remember(((position % total) + total) % total)
 
   return (
     <div className="ql-gallery">
@@ -96,13 +156,21 @@ export default function QuickLookGallery({
               key={image}
               type="button"
               className={position === activeIdx ? 'ql-gallery-thumb active' : 'ql-gallery-thumb'}
-              onClick={() => setActive(position)}
+              onClick={() => show(position)}
+              // Press / tap / focus, not hover: a mouse sweeping across the rail
+              // is not intent to view a specific photo, and hovering would
+              // quietly mount images the visitor never asked for.
+              onPointerDown={peek(position)}
+              onTouchStart={peek(position)}
+              onFocus={peek(position)}
               aria-label={`Show image ${position + 1} of ${images.length}`}
               aria-current={position === activeIdx}
             >
-              {/* Decorative: the main image below carries the alt. */}
+              {/* Decorative: the main image below carries the alt. The 260w
+                  variant fills an 80px box, so a thumbnail never pulls a
+                  full-size gallery photo. */}
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={image} alt="" width={80} height={80} loading="lazy" />
+              <img src={thumbnailSrc(image)} alt="" width={80} height={80} loading="lazy" />
             </button>
           ))}
 
@@ -119,7 +187,7 @@ export default function QuickLookGallery({
             >
               {/* Decorative: the tile is a control, and the count is the label. */}
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={images[MAX_THUMBS]} alt="" width={80} height={80} loading="lazy" />
+              <img src={thumbnailSrc(images[MAX_THUMBS])} alt="" width={80} height={80} loading="lazy" />
               <span className="ql-gallery-seeall-count">+{images.length - MAX_THUMBS}</span>
             </button>
           )}
@@ -139,17 +207,35 @@ export default function QuickLookGallery({
             onClick={showSeeAll ? () => setOpenIndex(activeIdx) : undefined}
             aria-label={`${currentAlt}${showSeeAll ? ' — open larger view' : ''}`}
           >
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              key={current}
-              src={current}
-              srcSet={responsiveSrcset(current)}
-              sizes="(max-width: 900px) 90vw, 520px"
-              alt={currentAlt}
-              width={640}
-              height={640}
-              fetchPriority="high"
-            />
+            <span className="ql-gallery-figure">
+              {mounted.map((position) => (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img
+                  key={images[position]}
+                  src={images[position]}
+                  srcSet={responsiveSrcset(images[position])}
+                  sizes={MAIN_SIZES}
+                  alt={alts[position] ?? altFallback}
+                  width={640}
+                  height={640}
+                  className={
+                    position === activeIdx ? 'ql-gallery-img active' : 'ql-gallery-img'
+                  }
+                  data-loaded={loaded.includes(position) ? 'true' : undefined}
+                  // The page's front image is the LCP candidate; everything
+                  // mounted later is a navigation step, not a first paint.
+                  fetchPriority={position === firstIndex.current ? 'high' : undefined}
+                  aria-hidden={position === activeIdx ? undefined : true}
+                  ref={(element) => {
+                    // An image served from cache can finish before React
+                    // attaches onLoad; `complete` catches that case so the
+                    // first image is never left at opacity 0.
+                    if (element?.complete) markLoaded(position)
+                  }}
+                  onLoad={() => markLoaded(position)}
+                />
+              ))}
+            </span>
           </button>
 
           {images.length > 1 && (
@@ -158,6 +244,9 @@ export default function QuickLookGallery({
                 type="button"
                 className="ql-gallery-arrow left"
                 onClick={() => step(-1)}
+                onPointerDown={peek(activeIdx - 1)}
+                onTouchStart={peek(activeIdx - 1)}
+                onFocus={peek(activeIdx - 1)}
                 aria-label="Previous image"
               >
                 ‹
@@ -166,6 +255,9 @@ export default function QuickLookGallery({
                 type="button"
                 className="ql-gallery-arrow right"
                 onClick={() => step(1)}
+                onPointerDown={peek(activeIdx + 1)}
+                onTouchStart={peek(activeIdx + 1)}
+                onFocus={peek(activeIdx + 1)}
                 aria-label="Next image"
               >
                 ›

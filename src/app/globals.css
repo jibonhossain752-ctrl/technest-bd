@@ -7552,12 +7552,36 @@ button {
   cursor: zoom-in;
 }
 
-.ql-gallery-main img {
+/* The stage image is a stack of the images the visitor has reached: opening the
+   page mounts the front image alone, and each step mounts one more (see
+   QuickLookGallery.tsx). Every mounted image fills the same fixed 1:1 box, so a
+   swap never shifts layout. A loaded image stays painted underneath — the
+   previous frame covers the box while the next one decodes, and going back is
+   an instant swap instead of a refetch. */
+.ql-gallery-figure {
+  position: relative;
   display: block;
   width: 100%;
-  height: auto;
   aspect-ratio: 1 / 1;
+}
+
+.ql-gallery-main .ql-gallery-img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
   object-fit: contain;
+  opacity: 0;
+  transition: opacity 0.15s ease;
+}
+
+.ql-gallery-main .ql-gallery-img[data-loaded] {
+  opacity: 1;
+}
+
+.ql-gallery-main .ql-gallery-img.active {
+  z-index: 1;
 }
 
 .ql-gallery-emoji {

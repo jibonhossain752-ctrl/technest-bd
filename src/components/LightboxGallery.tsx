@@ -2,7 +2,11 @@
 
 import { useCallback, useEffect, useState } from 'react'
 import { createPortal } from 'react-dom'
-import { responsiveSrcset } from '@/lib/images'
+import { preloadImage, responsiveSrcset, thumbnailSrc } from '@/lib/images'
+
+/** Matches the `sizes` the enlarged image declares, so an intent preload asks
+ *  for the same candidate file that showing the image will. */
+const LIGHTBOX_SIZES = '(max-width: 1024px) 100vw, 900px'
 
 interface LightboxGalleryProps {
   images: string[]
@@ -41,6 +45,14 @@ export default function LightboxGallery({
   const total = images.length
   const prev = useCallback(() => setIndex((i) => (i + total - 1) % total), [total])
   const next = useCallback(() => setIndex((i) => (i + 1) % total), [total])
+
+  // Intent: pressing, tapping or focusing an arrow / thumbnail starts the fetch
+  // for the image it leads to (not hovering — a pointer crossing the strip
+  // would load photos nobody asked for). `preloadImage` keeps the decoded
+  // bitmap alive, so coming back to an image neither refetches nor re-decodes
+  // it.
+  const peek = (position: number) => () =>
+    preloadImage(images[((position % total) + total) % total], LIGHTBOX_SIZES)
 
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
@@ -93,10 +105,26 @@ export default function LightboxGallery({
           />
           {total > 1 && (
             <>
-              <button type="button" className="ql-lightbox-arrow left" onClick={prev} aria-label="Previous image">
+              <button
+                type="button"
+                className="ql-lightbox-arrow left"
+                onClick={prev}
+                onPointerDown={peek(index - 1)}
+                onTouchStart={peek(index - 1)}
+                onFocus={peek(index - 1)}
+                aria-label="Previous image"
+              >
                 ‹
               </button>
-              <button type="button" className="ql-lightbox-arrow right" onClick={next} aria-label="Next image">
+              <button
+                type="button"
+                className="ql-lightbox-arrow right"
+                onClick={next}
+                onPointerDown={peek(index + 1)}
+                onTouchStart={peek(index + 1)}
+                onFocus={peek(index + 1)}
+                aria-label="Next image"
+              >
                 ›
               </button>
             </>
@@ -114,12 +142,19 @@ export default function LightboxGallery({
                   setIndex(position)
                   setZoom(false)
                 }}
+                // Press / tap / focus, not hover: sweeping a pointer across the
+                // strip must not fetch full-size photos nobody asked for.
+                onPointerDown={peek(position)}
+                onTouchStart={peek(position)}
+                onFocus={peek(position)}
                 aria-label={`View image ${position + 1}`}
                 aria-current={position === index}
               >
-                {/* Thumbnails repeat the main image, so they stay decorative. */}
+                {/* Thumbnails repeat the main image, so they stay decorative.
+                    The 260w variant fills a 64px box, so the strip never pulls
+                    a full-size photo per tile. */}
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={image} alt="" width={64} height={64} loading="lazy" />
+                <img src={thumbnailSrc(image)} alt="" width={64} height={64} loading="lazy" />
               </button>
             ))}
           </div>
