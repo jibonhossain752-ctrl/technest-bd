@@ -26,6 +26,7 @@ import {
   dealImageAlt,
   productImageAlt,
 } from '@/lib/imageAlt'
+import { responsiveSrcset } from '@/lib/images'
 import AuthorBio from '@/components/AuthorBio'
 import Breadcrumb from '@/components/ui/Breadcrumb'
 import { SITE } from '@/lib/site'
@@ -165,6 +166,10 @@ function InlineDealImage({
       // eslint-disable-next-line @next/next/no-img-element
       <img
         src={src}
+        // A 58px tile: the small variants keep it from pulling a full-size
+        // photo on a phone, where nothing bigger is ever displayed.
+        srcSet={responsiveSrcset(src)}
+        sizes="58px"
         alt={alt}
         className="deal-card-inline-img-el"
         width={58}

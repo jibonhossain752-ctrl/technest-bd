@@ -6,6 +6,7 @@ import type { Product } from '@/data/products'
 import { formatUSD } from '@/data/products'
 import { SITE } from '@/lib/site'
 import { productImageAlt } from '@/lib/imageAlt'
+import { responsiveSrcset } from '@/lib/images'
 import RatingStars from './RatingStars'
 import { useCart } from '@/context/useCart'
 import { track, pixelFor } from '@/lib/tracking'
@@ -113,6 +114,10 @@ export function ProductDetailHero({ product }: { product: Product }) {
           // eslint-disable-next-line @next/next/no-img-element
           <img
             src={product.imageUrl}
+            // The generated 260/360/520/720 variants, so a phone and a desktop
+            // each pick a file near their own box instead of the 640px source.
+            srcSet={responsiveSrcset(product.imageUrl)}
+            sizes="(min-width: 900px) 520px, 92vw"
             alt={productImageAlt(product)}
             className="pd-image-el"
             width={640}
