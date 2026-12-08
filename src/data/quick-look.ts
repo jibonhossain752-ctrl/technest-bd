@@ -382,6 +382,1112 @@ export interface QuickLookEntry {
  * /quick-look/<slug> page.
  */
 export const QUICK_LOOK: Record<string, QuickLookEntry> = {
+  'nothing-ear-open': {
+    slug: 'nothing-ear-open',
+    displayName: 'Nothing Ear (open)',
+    status: 'available',
+    product: {
+      name: 'Nothing Ear (open)',
+      category: 'Audio & Wearables',
+      categorySlug: 'audio-wearables',
+      brand: 'Nothing',
+      buyUrl: 'https://link.amazon/A0chT8VIE',
+      addedAt: '2026-12-08',
+      description:
+        'Open-ear earbuds with a 14.2 mm titanium-coated driver, 8 hours per charge and 30 hours with the case, built to leave the ear canal clear.',
+      features: [
+        '14.2 mm dynamic driver with a titanium-coated PET diaphragm',
+        'Open-ear design with Nothing’s Sound Seal System',
+        'Up to 8 hours per charge and 30 hours with the case',
+        'IP54 on both the earbuds and the case',
+        'Two microphones per earbud with AI Clear Voice Technology',
+        'Bluetooth 5.3 with Dual Connection',
+      ],
+    },
+    specSource:
+      "Nothing's Ear (open) product page on the official Nothing storefront (checkout-us.nothing.tech/products/ear-open), read in December 2026",
+    metaDescription:
+      'Nothing Ear (open) specs: open-ear earbuds with a 14.2 mm driver, 8 hours per charge, 30 hours with the case, dual mics and IP54 on the buds and the case.',
+    images: [
+      '/product-images/nothing-ear-open-01.webp',
+      '/product-images/nothing-ear-open-02.webp',
+      '/product-images/nothing-ear-open-03.webp',
+      '/product-images/nothing-ear-open-04.webp',
+      '/product-images/nothing-ear-open-05.webp',
+      '/product-images/nothing-ear-open-06.webp',
+      '/product-images/nothing-ear-open-colour-blue.webp',
+      '/product-images/nothing-ear-open-colour-white.webp',
+    ],
+    highlights: [
+      { label: 'Driver', value: '14.2 mm' },
+      { label: 'Battery', value: '8 h, 30 h with case' },
+      { label: 'Design', value: 'Open-ear' },
+      { label: 'Rating', value: 'IP54 buds and case' },
+      { label: 'Bluetooth', value: 'Version 5.3' },
+    ],
+    variants: [
+      {
+        label: 'Colour',
+        options: [
+          { label: 'Default' },
+          { label: 'Blue' },
+          { label: 'White' },
+        ],
+        note: 'Nothing lists Blue and White for Ear (open).',
+      },
+    ],
+    variantImages: {
+      Default: '/product-images/nothing-ear-open-01.webp',
+      Blue: '/product-images/nothing-ear-open-colour-blue.webp',
+      White: '/product-images/nothing-ear-open-colour-white.webp',
+    },
+    keySpecs: [
+      { label: 'Driver', value: '14.2 mm dynamic, titanium-coated PET diaphragm' },
+      { label: 'Battery', value: '8 hours on the earbuds' },
+      { label: 'With the case', value: '30 hours' },
+      { label: 'Fast charge', value: '10 minutes for 2 hours' },
+      { label: 'Bluetooth', value: 'Version 5.3 and LE' },
+      { label: 'Codecs', value: 'AAC and SBC' },
+      { label: 'Water resistance', value: 'IP54 earbuds and case' },
+      { label: 'Weight', value: '8.1 g per earbud, 63.8 g case' },
+    ],
+    additionalInfo: [
+      { label: 'Brand', value: 'Nothing' },
+      { label: 'Model', value: 'Ear (open)' },
+      { label: 'Microphones', value: 'Two per earbud' },
+      { label: 'Case thickness', value: '19 mm' },
+      { label: 'In the box', value: 'Earbuds, charging case, USB-C cable and documentation' },
+      { label: 'Noise cancellation', value: 'None — the design is open-ear' },
+    ],
+    specs: [
+      {
+        group: 'Audio',
+        rows: [
+          { label: 'Driver', value: '14.2 mm dynamic, titanium-coated PET diaphragm' },
+          { label: 'Design', value: 'Open-ear, with Bass Enhance in the Nothing X app' },
+          { label: 'Frequency response', value: 'Not stated on the product page' },
+        ],
+      },
+      {
+        group: 'Battery and charging',
+        rows: [
+          { label: 'Earbuds', value: '8 hours of music' },
+          { label: 'With the case', value: '30 hours' },
+          { label: 'Talk time', value: '6 hours on the earbuds, 24 hours with the case' },
+          { label: 'Fast charge', value: '10 minutes for 2 hours of music' },
+        ],
+      },
+      {
+        group: 'Connectivity and build',
+        rows: [
+          { label: 'Bluetooth', value: 'Version 5.3 and LE' },
+          { label: 'Codecs', value: 'AAC and SBC' },
+          { label: 'Multipoint', value: 'Two devices at once' },
+          { label: 'Microphones', value: 'Two per earbud, with AI Clear Voice Technology' },
+          { label: 'Water resistance', value: 'IP54 on the earbuds and on the case' },
+          { label: 'Weight', value: '8.1 g per earbud, 63.8 g case' },
+        ],
+      },
+      {
+        group: 'Notable limitations',
+        items: [
+          'There is no noise cancellation: the earbuds sit outside the ear canal by design.',
+          'AAC and SBC only, so no LDAC and no aptX.',
+          'The product page does not state a frequency response, so this page does not either.',
+        ],
+      },
+    ],
+  },
+  'technics-eah-az100': {
+    slug: 'technics-eah-az100',
+    displayName: 'Technics EAH-AZ100',
+    status: 'available',
+    product: {
+      name: 'Technics EAH-AZ100',
+      category: 'Audio & Wearables',
+      categorySlug: 'audio-wearables',
+      brand: 'Technics',
+      buyUrl: 'https://link.amazon/A06Fy6ZAM',
+      addedAt: '2026-12-08',
+      description:
+        'Technics’ flagship earbuds, built around a 10 mm magnetic fluid driver, with LDAC, Dolby Atmos with head tracking, Qi charging and multipoint to three devices.',
+      features: [
+        '10 mm magnetic fluid driver with an aluminium diaphragm',
+        'LDAC, LC3 and Hi-Res Audio Wireless support',
+        'Dolby Atmos with Dolby Head Tracking',
+        'Multipoint to three devices, with 10 remembered',
+        'Six microphones with Voice Focus AI for calls',
+        'Qi wireless charging with 15 minutes giving 90 minutes',
+      ],
+    },
+    specSource:
+      "Technics' EAH-AZ100 product page on us.technics.com and the specification table on jp.technics.com, read in December 2026",
+    metaDescription:
+      'Technics EAH-AZ100 specs: a 10 mm magnetic fluid driver, LDAC and LC3, Dolby Atmos with head tracking, three-device multipoint, Qi charging and IPX4.',
+    images: [
+      '/product-images/technics-eah-az100-01.webp',
+      '/product-images/technics-eah-az100-02.webp',
+      '/product-images/technics-eah-az100-03.webp',
+      '/product-images/technics-eah-az100-04.webp',
+      '/product-images/technics-eah-az100-colour-silver.webp',
+      '/product-images/technics-eah-az100-colour-champagne-gold.webp',
+      '/product-images/technics-eah-az100-colour-midnight-blue.webp',
+    ],
+    highlights: [
+      { label: 'Driver', value: '10 mm magnetic fluid' },
+      { label: 'Battery', value: '10 h ANC on, 28 h total' },
+      { label: 'Codecs', value: 'SBC, AAC, LDAC, LC3' },
+      { label: 'Rating', value: 'IPX4 buds only' },
+      { label: 'Charging', value: 'USB-C and Qi' },
+    ],
+    variants: [
+      {
+        label: 'Colour',
+        options: [
+          { label: 'Default' },
+          { label: 'Silver' },
+          { label: 'Champagne Gold' },
+          { label: 'Midnight Blue' },
+        ],
+        note: 'Technics lists Silver, Black, Champagne Gold, Midnight Blue and Moonlight Lilac; the supplied photos cover Silver, Champagne Gold and Midnight Blue.',
+      },
+    ],
+    variantImages: {
+      Default: '/product-images/technics-eah-az100-01.webp',
+      Silver: '/product-images/technics-eah-az100-colour-silver.webp',
+      'Champagne Gold': '/product-images/technics-eah-az100-colour-champagne-gold.webp',
+      'Midnight Blue': '/product-images/technics-eah-az100-colour-midnight-blue.webp',
+    },
+    keySpecs: [
+      { label: 'Driver', value: '10 mm magnetic fluid driver with an aluminium diaphragm' },
+      { label: 'Frequency response', value: '20 Hz to 40 kHz' },
+      { label: 'Battery', value: '10 hours with noise cancelling on, 12 hours with it off' },
+      { label: 'With the case', value: '28 hours with noise cancelling on' },
+      { label: 'Quick charge', value: '15 minutes for 90 minutes' },
+      { label: 'Codecs', value: 'SBC, AAC, LDAC and LC3' },
+      { label: 'Water resistance', value: 'IPX4 on the earbuds' },
+      { label: 'Weight', value: '5.9 g per earbud, 42 g case' },
+    ],
+    additionalInfo: [
+      { label: 'Brand', value: 'Technics' },
+      { label: 'Model', value: 'EAH-AZ100' },
+      { label: 'Microphones', value: 'Six' },
+      { label: 'Charging', value: 'USB-C, or Qi wireless' },
+      { label: 'In the box', value: 'Earbuds, charging case, USB charging cable and five ear-piece sizes (XS to L)' },
+      { label: 'Colours the maker lists', value: 'Silver, Black, Champagne Gold, Midnight Blue and Moonlight Lilac' },
+    ],
+    specs: [
+      {
+        group: 'Audio',
+        rows: [
+          { label: 'Driver', value: '10 mm magnetic fluid driver with an aluminium diaphragm' },
+          { label: 'Frequency response', value: '20 Hz to 40 kHz' },
+          { label: 'Hi-Res', value: 'Hi-Res Audio Wireless over LDAC, up to 96 kHz / 990 kbps' },
+          { label: 'Spatial audio', value: 'Dolby Atmos with Dolby Head Tracking' },
+        ],
+      },
+      {
+        group: 'Noise cancellation and calls',
+        rows: [
+          { label: 'Noise cancellation', value: 'Adaptive Digital Hybrid Noise Cancelling' },
+          { label: 'Ambient modes', value: 'Ambient and Attention modes' },
+          { label: 'Microphones', value: 'Six, with Voice Focus AI for calls' },
+        ],
+      },
+      {
+        group: 'Battery and charging',
+        rows: [
+          { label: 'Earbuds (AAC)', value: '10 hours with noise cancelling on, 12 hours with it off' },
+          { label: 'With the case', value: '28 hours with noise cancelling on, 29 hours off' },
+          { label: 'With LDAC', value: '7 hours on the earbuds, 18 hours with the case' },
+          { label: 'Quick charge', value: '15 minutes for 90 minutes' },
+          { label: 'Charging', value: 'USB-C and Qi wireless' },
+        ],
+      },
+      {
+        group: 'Connectivity and build',
+        rows: [
+          { label: 'Bluetooth', value: 'Version 5.3' },
+          { label: 'Codecs', value: 'SBC, AAC, LDAC and LC3' },
+          { label: 'Multipoint', value: 'Up to three devices at once, with 10 remembered' },
+          { label: 'Water resistance', value: 'IPX4 earbuds; the case is not rated' },
+          { label: 'Weight', value: '5.9 g per earbud, 42 g case' },
+        ],
+      },
+      {
+        group: 'Notable limitations',
+        items: [
+          'LDAC is not available while three devices are connected.',
+          'IPX4 covers splashes and sweat on the earbuds, and Technics states no rating for the case.',
+          'Battery life with LDAC is shorter than the AAC figures: 7 hours on the earbuds instead of 10.',
+        ],
+      },
+    ],
+  },
+  'jbl-live-beam-3': {
+    slug: 'jbl-live-beam-3',
+    displayName: 'JBL Live Beam 3',
+    status: 'available',
+    product: {
+      name: 'JBL Live Beam 3',
+      category: 'Audio & Wearables',
+      categorySlug: 'audio-wearables',
+      brand: 'JBL',
+      buyUrl: 'https://link.amazon/B07DkgPBo',
+      addedAt: '2026-12-08',
+      description:
+        'JBL’s touchscreen-case earbuds: 10 mm drivers, True Adaptive Noise Cancelling, up to 12 hours per charge and 48 hours with the 1.45-inch Smart Charging Case.',
+      features: [
+        '10 mm dynamic drivers',
+        '1.45-inch touchscreen Smart Charging Case',
+        'True Adaptive Noise Cancelling with Ambient Aware and TalkThru',
+        'Up to 12 hours per charge, 48 hours with the case',
+        'IP55 earbuds and six beamforming microphones',
+        'JBL Spatial Sound and Personi-Fi 3.0',
+      ],
+    },
+    specSource:
+      "JBL's Live Beam 3 product page on mm.jbl.com (Harman's regional JBL site; jbl.com returned a 403 to the reader) and its quick-start and specification sheets, read in December 2026",
+    metaDescription:
+      'JBL Live Beam 3 specs: 10 mm drivers, True Adaptive Noise Cancelling, a 1.45-inch touchscreen case, 12 hours per charge and 48 hours in total.',
+    images: [
+      '/product-images/jbl-live-beam-3-01.webp',
+      '/product-images/jbl-live-beam-3-02.webp',
+      '/product-images/jbl-live-beam-3-03.webp',
+      '/product-images/jbl-live-beam-3-04.webp',
+      '/product-images/jbl-live-beam-3-colour-black.webp',
+      '/product-images/jbl-live-beam-3-colour-blue.webp',
+      '/product-images/jbl-live-beam-3-colour-silver.webp',
+      '/product-images/jbl-live-beam-3-colour-purple.webp',
+    ],
+    highlights: [
+      { label: 'Driver', value: '10 mm' },
+      { label: 'Battery', value: '12 h, 48 h total' },
+      { label: 'Case', value: '1.45-inch touchscreen' },
+      { label: 'Rating', value: 'IP55' },
+      { label: 'Bluetooth', value: 'Version 5.3' },
+    ],
+    variants: [
+      {
+        label: 'Colour',
+        options: [
+          { label: 'Default' },
+          { label: 'Black' },
+          { label: 'Blue' },
+          { label: 'Silver' },
+          { label: 'Purple' },
+        ],
+        note: 'JBL lists Black, Blue, Silver and Purple for the Live Beam 3.',
+      },
+    ],
+    variantImages: {
+      Default: '/product-images/jbl-live-beam-3-01.webp',
+      Black: '/product-images/jbl-live-beam-3-colour-black.webp',
+      Blue: '/product-images/jbl-live-beam-3-colour-blue.webp',
+      Silver: '/product-images/jbl-live-beam-3-colour-silver.webp',
+      Purple: '/product-images/jbl-live-beam-3-colour-purple.webp',
+    },
+    keySpecs: [
+      { label: 'Driver', value: '10 mm dynamic' },
+      { label: 'Frequency response', value: '20 Hz to 40 kHz' },
+      { label: 'Battery', value: '12 hours with ANC off, 10 hours with ANC on' },
+      { label: 'With the case', value: '48 hours total' },
+      { label: 'Fast charge', value: '10 minutes for 4 hours' },
+      { label: 'Bluetooth', value: 'Version 5.3, multipoint' },
+      { label: 'Microphones', value: 'Six beamforming' },
+      { label: 'Water resistance', value: 'IP55' },
+    ],
+    additionalInfo: [
+      { label: 'Brand', value: 'JBL' },
+      { label: 'Model', value: 'Live Beam 3' },
+      { label: 'Weight', value: '5 g per earbud, 72 g case' },
+      { label: 'Charge time', value: '2 hours' },
+      { label: 'In the box', value: 'Earbuds, charging case, three ear-tip sizes, USB-C cable and documentation' },
+      { label: 'Codecs', value: 'Not listed on the product page; JBL markets Hi-Res Audio Wireless' },
+    ],
+    specs: [
+      {
+        group: 'Audio',
+        rows: [
+          { label: 'Driver', value: '10 mm dynamic' },
+          { label: 'Frequency response', value: '20 Hz to 40 kHz' },
+          { label: 'Spatial audio', value: 'JBL Spatial Sound' },
+          { label: 'Personalisation', value: 'Personi-Fi 3.0 hearing profile' },
+        ],
+      },
+      {
+        group: 'Noise cancellation and calls',
+        rows: [
+          { label: 'Noise cancellation', value: 'True Adaptive Noise Cancelling, with four noise-sensing microphones' },
+          { label: 'Ambient modes', value: 'Ambient Aware and TalkThru' },
+          { label: 'Microphones', value: 'Six beamforming' },
+        ],
+      },
+      {
+        group: 'Battery and charging',
+        rows: [
+          { label: 'Earbuds', value: '12 hours with ANC off, 10 hours with ANC on' },
+          { label: 'With the case', value: '48 hours total' },
+          { label: 'Charge time', value: '2 hours' },
+          { label: 'Fast charge', value: '10 minutes for 4 hours' },
+        ],
+      },
+      {
+        group: 'Connectivity and build',
+        rows: [
+          { label: 'Bluetooth', value: 'Version 5.3 on the earbuds' },
+          { label: 'Multipoint', value: 'Yes' },
+          { label: 'Water resistance', value: 'IP55' },
+          { label: 'Weight', value: '5 g per earbud, 72 g case' },
+        ],
+      },
+      {
+        group: 'Notable limitations',
+        items: [
+          'The product page does not list codecs, so this page names none; JBL markets the pair as Hi-Res Audio Wireless capable.',
+          'The touchscreen and its controls live in the case, not in the earbuds.',
+          'The 48-hour figure is with noise cancellation off.',
+        ],
+      },
+    ],
+  },
+  'nothing-ear-2024': {
+    slug: 'nothing-ear-2024',
+    displayName: 'Nothing Ear (2024)',
+    status: 'available',
+    product: {
+      name: 'Nothing Ear (2024)',
+      category: 'Audio & Wearables',
+      categorySlug: 'audio-wearables',
+      brand: 'Nothing',
+      buyUrl: 'https://link.amazon/B0bk61mzi',
+      addedAt: '2026-12-08',
+      description:
+        'The second-generation Nothing Ear: an 11 mm ceramic-diaphragm driver, noise cancellation to 45 dB, LDAC and LHDC 5.0, and 40.5 hours of playback with the case.',
+      features: [
+        '11 mm dynamic driver with a ceramic diaphragm',
+        'Noise cancellation to 45 dB, with Smart ANC, Adaptive ANC and Transparency',
+        'LDAC and LHDC 5.0 for 24-bit Hi-Res audio',
+        'Up to 8.5 hours per charge and 40.5 hours with the case',
+        'IP54 earbuds with three microphones per bud',
+        'Dual Connection to two devices at once',
+      ],
+    },
+    specSource:
+      "Nothing's Ear product page on the official Nothing storefront (checkout-us.nothing.tech, the same specification block as nothing.tech/products/ear), read in December 2026",
+    metaDescription:
+      'Nothing Ear 2024 specs: an 11 mm ceramic-diaphragm driver, 45 dB noise cancellation, LDAC and LHDC 5.0, IP54 earbuds and 40.5 hours with the case.',
+    images: [
+      '/product-images/nothing-ear-2024-01.webp',
+      '/product-images/nothing-ear-2024-02.webp',
+      '/product-images/nothing-ear-2024-colour-black.webp',
+      '/product-images/nothing-ear-2024-colour-white.webp',
+    ],
+    highlights: [
+      { label: 'Driver', value: '11 mm ceramic' },
+      { label: 'ANC', value: 'Up to 45 dB' },
+      { label: 'Battery', value: '8.5 h, 40.5 h total' },
+      { label: 'Codecs', value: 'LDAC and LHDC 5.0' },
+      { label: 'Rating', value: 'IP54 buds' },
+    ],
+    variants: [
+      {
+        label: 'Colour',
+        options: [
+          { label: 'Default' },
+          { label: 'Black' },
+          { label: 'White' },
+        ],
+        note: 'Nothing lists Black and White.',
+      },
+    ],
+    variantImages: {
+      Default: '/product-images/nothing-ear-2024-01.webp',
+      Black: '/product-images/nothing-ear-2024-colour-black.webp',
+      White: '/product-images/nothing-ear-2024-colour-white.webp',
+    },
+    keySpecs: [
+      { label: 'Driver', value: '11 mm dynamic, ceramic diaphragm' },
+      { label: 'Noise cancellation', value: 'Up to 45 dB' },
+      { label: 'Battery', value: '8.5 hours with ANC off, 5.2 hours with ANC on' },
+      { label: 'With the case', value: '40.5 hours with ANC off, 24 hours with ANC on' },
+      { label: 'Fast charge', value: '10 minutes for 10 hours with the case' },
+      { label: 'Codecs', value: 'AAC, SBC, LDAC and LHDC 5.0' },
+      { label: 'Water resistance', value: 'IP54 earbuds, IP55 case' },
+      { label: 'Bluetooth', value: 'Version 5.3, two devices at once' },
+    ],
+    additionalInfo: [
+      { label: 'Brand', value: 'Nothing' },
+      { label: 'Model', value: 'Ear (2024)' },
+      { label: 'Weight', value: '4.62 g per earbud, 51.9 g case' },
+      { label: 'Microphones', value: 'Three per earbud' },
+      { label: 'Charge time', value: '80 minutes for the buds, 90 minutes for the case' },
+      { label: 'In the box', value: 'Earbuds, charging case, three ear-tip sizes, USB-C cable and documentation' },
+    ],
+    specs: [
+      {
+        group: 'Audio',
+        rows: [
+          { label: 'Driver', value: '11 mm dynamic with a ceramic diaphragm' },
+          { label: 'Hi-Res', value: '24-bit audio over LDAC and LHDC 5.0' },
+          { label: 'Equaliser', value: 'Advanced Equaliser with an 8-band EQ and a Personal Sound Profile' },
+        ],
+      },
+      {
+        group: 'Noise cancellation and calls',
+        rows: [
+          { label: 'Noise cancellation', value: 'Up to 45 dB, with Smart ANC and Adaptive ANC' },
+          { label: 'Transparency', value: 'Yes' },
+          { label: 'Microphones', value: 'Three per earbud' },
+        ],
+      },
+      {
+        group: 'Battery and charging',
+        rows: [
+          { label: 'Earbuds', value: '8.5 hours with ANC off, 5.2 hours with ANC on' },
+          { label: 'With the case', value: '40.5 hours with ANC off, 24 hours with ANC on' },
+          { label: 'Talk time', value: '5 hours on the earbuds, 23 hours with the case' },
+          { label: 'Fast charge', value: '10 minutes for 10 hours with the case' },
+        ],
+      },
+      {
+        group: 'Connectivity and build',
+        rows: [
+          { label: 'Bluetooth', value: 'Version 5.3' },
+          { label: 'Codecs', value: 'AAC, SBC, LDAC and LHDC 5.0' },
+          { label: 'Multipoint', value: 'Two devices at once' },
+          { label: 'Water resistance', value: 'IP54 earbuds, IP55 case' },
+          { label: 'Weight', value: '4.62 g per earbud, 51.9 g case' },
+        ],
+      },
+      {
+        group: 'Notable limitations',
+        items: [
+          'LDAC and LHDC need a compatible source; an iPhone uses AAC.',
+          'There is no aptX support.',
+          'The 40.5-hour figure is with noise cancellation off.',
+        ],
+      },
+    ],
+  },
+  'jabra-elite-10-gen-2': {
+    slug: 'jabra-elite-10-gen-2',
+    displayName: 'Jabra Elite 10 Gen 2',
+    status: 'available',
+    product: {
+      name: 'Jabra Elite 10 Gen 2',
+      category: 'Audio & Wearables',
+      categorySlug: 'audio-wearables',
+      brand: 'Jabra',
+      buyUrl: 'https://link.amazon/B0bpQ6O8X',
+      addedAt: '2026-12-08',
+      description:
+        'Semi-open earbuds with 10 mm speakers, Jabra Advanced ANC, Dolby Atmos with head tracking and a smart charging case that also works as a USB-C and 3.5 mm audio transmitter.',
+      features: [
+        '10 mm speakers in a semi-open design',
+        'Jabra Advanced ANC with Natural HearThrough',
+        'Dolby Atmos with Dolby Head Tracking',
+        'Up to 8 hours per charge and 36 hours with the case, or 6 and 27 hours with ANC on',
+        'IP57 earbuds and six microphones',
+        'Latest-generation LE Audio with LC3 through the smart case',
+      ],
+    },
+    specSource:
+      "Jabra's Elite 10 Gen 2 technical specification sheet on jabra.com (RevA, published May 2024), read in December 2026",
+    metaDescription:
+      'Jabra Elite 10 Gen 2 specs: 10 mm speakers, Advanced ANC, Dolby Atmos with head tracking, IP57, six microphones and up to 36 hours with the smart case.',
+    images: [
+      '/product-images/jabra-elite-10-gen-2-01.webp',
+      '/product-images/jabra-elite-10-gen-2-02.webp',
+      '/product-images/jabra-elite-10-gen-2-03.webp',
+      '/product-images/jabra-elite-10-gen-2-04.webp',
+      '/product-images/jabra-elite-10-gen-2-colour-titanium-black.webp',
+      '/product-images/jabra-elite-10-gen-2-colour-gloss-black.webp',
+      '/product-images/jabra-elite-10-gen-2-colour-cocoa.webp',
+      '/product-images/jabra-elite-10-gen-2-colour-soft-white.webp',
+      '/product-images/jabra-elite-10-gen-2-colour-denim.webp',
+    ],
+    highlights: [
+      { label: 'Driver', value: '10 mm' },
+      { label: 'Battery', value: '6 h ANC on, 27 h with case' },
+      { label: 'Rating', value: 'IP57' },
+      { label: 'Bluetooth', value: 'Version 5.3' },
+      { label: 'Weight', value: '5.5 g per bud' },
+    ],
+    variants: [
+      {
+        label: 'Colour',
+        options: [
+          { label: 'Default' },
+          { label: 'Titanium Black' },
+          { label: 'Gloss Black' },
+          { label: 'Cocoa' },
+          { label: 'Soft White' },
+          { label: 'Denim' },
+        ],
+        note: 'Jabra lists Titanium Black, Gloss Black, Cocoa, Soft White and Denim.',
+      },
+    ],
+    variantImages: {
+      Default: '/product-images/jabra-elite-10-gen-2-01.webp',
+      'Titanium Black': '/product-images/jabra-elite-10-gen-2-colour-titanium-black.webp',
+      'Gloss Black': '/product-images/jabra-elite-10-gen-2-colour-gloss-black.webp',
+      Cocoa: '/product-images/jabra-elite-10-gen-2-colour-cocoa.webp',
+      'Soft White': '/product-images/jabra-elite-10-gen-2-colour-soft-white.webp',
+      Denim: '/product-images/jabra-elite-10-gen-2-colour-denim.webp',
+    },
+    keySpecs: [
+      { label: 'Speakers', value: '10 mm' },
+      { label: 'Frequency response', value: '20 Hz to 20 kHz' },
+      { label: 'Battery', value: '8 hours (ANC off), 6 hours (ANC on)' },
+      { label: 'With the case', value: '36 hours (ANC off), 27 hours (ANC on)' },
+      { label: 'Fast charge', value: '5 minutes for 1 hour' },
+      { label: 'Bluetooth', value: 'Version 5.3, AAC and SBC, LE Audio and LC3 via the case' },
+      { label: 'Microphones', value: 'Six' },
+      { label: 'Water resistance', value: 'IP57 on the earbuds' },
+    ],
+    additionalInfo: [
+      { label: 'Brand', value: 'Jabra' },
+      { label: 'Model', value: 'Elite 10 Gen 2' },
+      { label: 'Weight', value: '5.5 g per earbud, 46.6 g case' },
+      { label: 'Charge time', value: 'Up to 3 hours' },
+      { label: 'Pairing', value: 'Up to 10 devices remembered, two connected at once' },
+      { label: 'In the box', value: 'Earbuds, charging case, USB-C to USB-C and 3.5 mm cable, four EarGel sizes and a warranty leaflet' },
+    ],
+    specs: [
+      {
+        group: 'Audio',
+        rows: [
+          { label: 'Speakers', value: '10 mm' },
+          { label: 'Frequency response', value: '20 Hz to 20 kHz' },
+          { label: 'Spatial audio', value: 'Dolby Atmos with Dolby Head Tracking' },
+          { label: 'Fit', value: 'Semi-open design' },
+        ],
+      },
+      {
+        group: 'Noise cancellation and calls',
+        rows: [
+          { label: 'Noise cancellation', value: 'Jabra Advanced ANC' },
+          { label: 'Hear-through', value: 'Natural HearThrough' },
+          { label: 'Microphones', value: 'Six' },
+        ],
+      },
+      {
+        group: 'Battery and charging',
+        rows: [
+          { label: 'Earbuds', value: '8 hours with ANC off, 6 hours with ANC on' },
+          { label: 'With the case', value: '36 hours with ANC off, 27 hours with ANC on' },
+          { label: 'Charge time', value: 'Up to 3 hours' },
+          { label: 'Fast charge', value: '5 minutes for 1 hour' },
+        ],
+      },
+      {
+        group: 'Connectivity and build',
+        rows: [
+          { label: 'Bluetooth', value: 'Version 5.3' },
+          { label: 'Codecs', value: 'AAC and SBC; LE Audio and LC3 through the smart case' },
+          { label: 'Multipoint', value: 'Yes, with up to 10 paired devices' },
+          { label: 'Water resistance', value: 'IP57 earbuds; Jabra does not state a rating for the case' },
+          { label: 'Weight', value: '5.5 g per earbud, 46.6 g case' },
+        ],
+      },
+      {
+        group: 'Notable limitations',
+        items: [
+          'There is no LDAC or aptX: the codec list is AAC and SBC, with LC3 available only through the smart case.',
+          'Dolby Atmos audio from any source depends on the smart case acting as a transmitter, not on the earbuds alone.',
+          'Jabra states no water-resistance rating for the charging case.',
+        ],
+      },
+    ],
+  },
+  'jabra-elite-8-active-gen-2': {
+    slug: 'jabra-elite-8-active-gen-2',
+    displayName: 'Jabra Elite 8 Active Gen 2',
+    status: 'available',
+    product: {
+      name: 'Jabra Elite 8 Active Gen 2',
+      category: 'Audio & Wearables',
+      categorySlug: 'audio-wearables',
+      brand: 'Jabra',
+      buyUrl: 'https://link.amazon/B044Cg3Ll',
+      addedAt: '2026-12-08',
+      description:
+        'Rugged workout earbuds with 6 mm speakers, adaptive hybrid noise cancellation, an IP68 rating on the buds and a MIL-STD-810H claim, plus up to 32 hours of playback with the case and ANC on.',
+      features: [
+        '6 mm speakers with Adaptive Hybrid ANC and HearThrough',
+        'IP68 earbuds and a MIL-STD-810H durability claim',
+        'Up to 14 hours per charge, or 56 hours with the case and ANC off',
+        'ShakeGrip coating to keep the buds in during exercise',
+        'Six microphones and multipoint pairing',
+      ],
+    },
+    specSource:
+      "Jabra's Elite 8 Active Gen 2 technical specification sheet on jabra.com (RevA, published May 2024), read in December 2026",
+    metaDescription:
+      'Jabra Elite 8 Active Gen 2 specs: 6 mm speakers, adaptive hybrid ANC, IP68 buds, MIL-STD-810H, 14 hours per charge and 56 hours with the case.',
+    images: [
+      '/product-images/jabra-elite-8-active-gen-2-01.webp',
+      '/product-images/jabra-elite-8-active-gen-2-02.webp',
+      '/product-images/jabra-elite-8-active-gen-2-03.webp',
+      '/product-images/jabra-elite-8-active-gen-2-04.webp',
+      '/product-images/jabra-elite-8-active-gen-2-colour-black.webp',
+      '/product-images/jabra-elite-8-active-gen-2-colour-navy.webp',
+      '/product-images/jabra-elite-8-active-gen-2-colour-coral.webp',
+      '/product-images/jabra-elite-8-active-gen-2-colour-olive.webp',
+    ],
+    highlights: [
+      { label: 'Driver', value: '6 mm' },
+      { label: 'Battery', value: '14 h, 56 h with case' },
+      { label: 'Rating', value: 'IP68 buds, IP54 case' },
+      { label: 'Durability', value: 'MIL-STD-810H' },
+      { label: 'Bluetooth', value: 'Version 5.3' },
+    ],
+    variants: [
+      {
+        label: 'Colour',
+        options: [
+          { label: 'Default' },
+          { label: 'Black' },
+          { label: 'Navy' },
+          { label: 'Coral' },
+          { label: 'Olive' },
+        ],
+        note: 'Jabra lists Black, Navy, Coral and Olive.',
+      },
+    ],
+    variantImages: {
+      Default: '/product-images/jabra-elite-8-active-gen-2-01.webp',
+      Black: '/product-images/jabra-elite-8-active-gen-2-colour-black.webp',
+      Navy: '/product-images/jabra-elite-8-active-gen-2-colour-navy.webp',
+      Coral: '/product-images/jabra-elite-8-active-gen-2-colour-coral.webp',
+      Olive: '/product-images/jabra-elite-8-active-gen-2-colour-olive.webp',
+    },
+    keySpecs: [
+      { label: 'Speakers', value: '6 mm' },
+      { label: 'Frequency response', value: '20 Hz to 20 kHz' },
+      { label: 'Battery', value: '14 hours (ANC off), 8 hours (ANC on)' },
+      { label: 'With the case', value: '56 hours (ANC off), 32 hours (ANC on)' },
+      { label: 'Fast charge', value: '5 minutes for 1 hour' },
+      { label: 'Bluetooth', value: 'Version 5.3, AAC and SBC' },
+      { label: 'Water resistance', value: 'IP68 earbuds, IP54 case' },
+      { label: 'Durability', value: 'MIL-STD-810H' },
+    ],
+    additionalInfo: [
+      { label: 'Brand', value: 'Jabra' },
+      { label: 'Model', value: 'Elite 8 Active Gen 2' },
+      { label: 'Weight', value: '5 g per earbud, 47.5 g case' },
+      { label: 'Charge time', value: '3 hours' },
+      { label: 'Microphones', value: 'Six' },
+      { label: 'In the box', value: 'Earbuds, charging case, USB-C and 3.5 mm cable, three EarGel sizes and a warranty leaflet' },
+    ],
+    specs: [
+      {
+        group: 'Audio',
+        rows: [
+          { label: 'Speakers', value: '6 mm' },
+          { label: 'Frequency response', value: '20 Hz to 20 kHz' },
+        ],
+      },
+      {
+        group: 'Noise cancellation and calls',
+        rows: [
+          { label: 'Noise cancellation', value: 'Adaptive Hybrid ANC' },
+          { label: 'Hear-through', value: 'HearThrough' },
+          { label: 'Microphones', value: 'Six' },
+        ],
+      },
+      {
+        group: 'Battery and charging',
+        rows: [
+          { label: 'Earbuds', value: '14 hours with ANC off, 8 hours with ANC on' },
+          { label: 'With the case', value: '56 hours with ANC off, 32 hours with ANC on' },
+          { label: 'Charge time', value: '3 hours' },
+          { label: 'Fast charge', value: '5 minutes for 1 hour' },
+        ],
+      },
+      {
+        group: 'Connectivity and build',
+        rows: [
+          { label: 'Bluetooth', value: 'Version 5.3' },
+          { label: 'Codecs', value: 'AAC and SBC; LC3 through the smart case' },
+          { label: 'Multipoint', value: 'Yes' },
+          { label: 'Water resistance', value: 'IP68 earbuds, IP54 case' },
+          { label: 'Durability', value: 'MIL-STD-810H' },
+          { label: 'Weight', value: '5 g per earbud, 47.5 g case' },
+        ],
+      },
+      {
+        group: 'Notable limitations',
+        items: [
+          'The case is IP54, so it is splash-resistant rather than safe to submerge.',
+          'There is no LDAC or aptX; the earbud codecs are AAC and SBC.',
+          'The 6 mm speakers are smaller than the 10 mm units in the Elite 10 Gen 2.',
+        ],
+      },
+    ],
+  },
+  'jbl-tour-pro-3': {
+    slug: 'jbl-tour-pro-3',
+    displayName: 'JBL Tour Pro 3',
+    status: 'available',
+    product: {
+      name: 'JBL Tour Pro 3',
+      category: 'Audio & Wearables',
+      categorySlug: 'audio-wearables',
+      brand: 'JBL',
+      buyUrl: 'https://link.amazon/A09kJ3enA',
+      addedAt: '2026-12-08',
+      description:
+        'JBL’s flagship earbuds pair a 10.2 mm dynamic driver with a balanced armature, put a 1.57-inch touchscreen on the case, and support LDAC and Auracast through that case.',
+      features: [
+        '10.2 mm dynamic driver plus a balanced armature',
+        '1.57-inch touchscreen Smart Charging Case that also works as a USB-C and 3.5 mm transmitter',
+        'True Adaptive Noise Cancelling 2.0 with Smart Ambient',
+        'LDAC and Hi-Res Audio Wireless support',
+        'Up to 44 hours of total playback, or 8 hours with ANC on',
+        'Auracast support through the case',
+      ],
+    },
+    specSource:
+      "JBL's Tour Pro 3 product page on jbl.com.tw (Harman's regional JBL site; jbl.com returned a 403 to the reader), read in December 2026",
+    metaDescription:
+      'JBL Tour Pro 3 specs: a 10.2 mm dynamic driver plus balanced armature, LDAC, Auracast, a touchscreen case and 44 hours of total playback with 6 microphones.',
+    images: [
+      '/product-images/jbl-tour-pro-3-01.webp',
+      '/product-images/jbl-tour-pro-3-02.webp',
+      '/product-images/jbl-tour-pro-3-03.webp',
+      '/product-images/jbl-tour-pro-3-04.webp',
+      '/product-images/jbl-tour-pro-3-05.webp',
+      '/product-images/jbl-tour-pro-3-colour-black.webp',
+      '/product-images/jbl-tour-pro-3-colour-latte.webp',
+    ],
+    highlights: [
+      { label: 'Drivers', value: '10.2 mm + armature' },
+      { label: 'Battery', value: '8 h ANC on, 44 h total' },
+      { label: 'Codec', value: 'LDAC and SBC/AAC' },
+      { label: 'Case', value: '1.57-inch touchscreen' },
+      { label: 'Rating', value: 'IP55' },
+    ],
+    variants: [
+      {
+        label: 'Colour',
+        options: [
+          { label: 'Default' },
+          { label: 'Black' },
+          { label: 'Latte' },
+        ],
+        note: 'JBL lists Black and Latte for the Tour Pro 3.',
+      },
+    ],
+    variantImages: {
+      Default: '/product-images/jbl-tour-pro-3-01.webp',
+      Black: '/product-images/jbl-tour-pro-3-colour-black.webp',
+      Latte: '/product-images/jbl-tour-pro-3-colour-latte.webp',
+    },
+    keySpecs: [
+      { label: 'Drivers', value: '10.2 mm dynamic driver plus a 5.1 by 2.8 mm balanced armature' },
+      { label: 'Frequency response', value: '20 Hz to 40 kHz' },
+      { label: 'Battery', value: '11 hours with ANC off, 8 hours with ANC on' },
+      { label: 'Total playback', value: '44 hours with the case' },
+      { label: 'Fast charge', value: '10 minutes for 3 hours' },
+      { label: 'Codecs', value: 'LDAC, AAC and SBC; LE Audio' },
+      { label: 'Water resistance', value: 'IP55' },
+      { label: 'Weight', value: '5.6 g per earbud, 71.8 g case' },
+    ],
+    additionalInfo: [
+      { label: 'Brand', value: 'JBL' },
+      { label: 'Model', value: 'Tour Pro 3' },
+      { label: 'Microphones', value: 'Six' },
+      { label: 'Charge time', value: '2 hours' },
+      { label: 'In the box', value: 'Earbuds, Smart Charging Case, USB-C to USB-C cable, USB-C to 3.5 mm cable, five ear-tip sizes and foam tips' },
+      { label: 'Spatial audio', value: 'JBL Spatial 360 with head tracking' },
+    ],
+    specs: [
+      {
+        group: 'Audio',
+        rows: [
+          { label: 'Drivers', value: '10.2 mm dynamic driver plus a 5.1 by 2.8 mm balanced armature' },
+          { label: 'Frequency response', value: '20 Hz to 40 kHz' },
+          { label: 'Spatial audio', value: 'JBL Spatial 360 with head tracking' },
+          { label: 'Hi-Res', value: 'Hi-Res Audio Wireless over LDAC' },
+        ],
+      },
+      {
+        group: 'Noise cancellation and calls',
+        rows: [
+          { label: 'Noise cancellation', value: 'True Adaptive Noise Cancelling 2.0' },
+          { label: 'Ambient modes', value: 'Smart Ambient with TalkThru' },
+          { label: 'Microphones', value: 'Six' },
+        ],
+      },
+      {
+        group: 'Battery and charging',
+        rows: [
+          { label: 'Earbuds', value: '11 hours with ANC off, 8 hours with ANC on' },
+          { label: 'With the case', value: '44 hours total' },
+          { label: 'Charge time', value: '2 hours' },
+          { label: 'Fast charge', value: '10 minutes for 3 hours' },
+        ],
+      },
+      {
+        group: 'Connectivity and build',
+        rows: [
+          { label: 'Bluetooth', value: 'Version 5.3, with LE Audio' },
+          { label: 'Codecs', value: 'LDAC, AAC and SBC' },
+          { label: 'Multipoint', value: 'Yes' },
+          { label: 'Auracast', value: 'Through the Smart Charging Case' },
+          { label: 'Water resistance', value: 'IP55' },
+        ],
+      },
+      {
+        group: 'Notable limitations',
+        items: [
+          'The touchscreen, the Auracast transmitter and the USB-C to 3.5 mm audio input all live in the case, not the earbuds.',
+          'IP55 covers dust and splashes rather than immersion.',
+          'LDAC needs a compatible source; an iPhone falls back to AAC.',
+        ],
+      },
+    ],
+  },
+  'shokz-openrun-pro-2': {
+    slug: 'shokz-openrun-pro-2',
+    displayName: 'Shokz OpenRun Pro 2',
+    status: 'available',
+    product: {
+      name: 'Shokz OpenRun Pro 2',
+      category: 'Audio & Wearables',
+      categorySlug: 'audio-wearables',
+      brand: 'Shokz',
+      buyUrl: 'https://link.amazon/B0aGdJsPl',
+      addedAt: '2026-12-08',
+      description:
+        'A bone-conduction sports headphone that adds a second, air-conduction driver — Shokz calls the pair DualPitch — and runs for up to 12 hours on a charge at 30.3 g.',
+      features: [
+        'DualPitch design: a bone-conduction driver plus a decoupled air-conduction driver',
+        'Up to 12 hours of playback, with 5 minutes of charging giving 2.5 hours',
+        '20 Hz to 20 kHz frequency response',
+        'Bluetooth 5.3 with multipoint to two devices',
+        'IP55 rated, with two wind-resistant microphones for calls',
+        'A Classic EQ mode that uses the bone-conduction driver alone',
+      ],
+    },
+    specSource:
+      "Shokz's OpenRun Pro 2 product page on shokz.com and its published specification sheet, read in December 2026",
+    metaDescription:
+      'Shokz OpenRun Pro 2 specs: DualPitch bone-conduction and air-conduction drivers, 12 hours of playback, 30.3 g, IP55, Bluetooth 5.3 and no noise cancellation.',
+    images: [
+      '/product-images/shokz-openrun-pro-2-01.webp',
+      '/product-images/shokz-openrun-pro-2-02.webp',
+      '/product-images/shokz-openrun-pro-2-03.webp',
+      '/product-images/shokz-openrun-pro-2-04.webp',
+      '/product-images/shokz-openrun-pro-2-05.webp',
+      '/product-images/shokz-openrun-pro-2-colour-black.webp',
+      '/product-images/shokz-openrun-pro-2-colour-lunar-white.webp',
+      '/product-images/shokz-openrun-pro-2-colour-orange.webp',
+      '/product-images/shokz-openrun-pro-2-colour-silver.webp',
+      '/product-images/shokz-openrun-pro-2-colour-sky-blue.webp',
+    ],
+    highlights: [
+      { label: 'Design', value: 'Bone + air conduction' },
+      { label: 'Playback', value: 'Up to 12 h' },
+      { label: 'Weight', value: '30.3 g' },
+      { label: 'Rating', value: 'IP55' },
+      { label: 'Bluetooth', value: 'Version 5.3' },
+    ],
+    variants: [
+      {
+        label: 'Colour',
+        options: [
+          { label: 'Default' },
+          { label: 'Black' },
+          { label: 'Lunar White' },
+          { label: 'Orange' },
+          { label: 'Silver' },
+          { label: 'Sky Blue' },
+        ],
+        note: 'Shokz lists Black, Silver, Orange, Blue and Lunar White; the supplied photos also include a sky-blue finish.',
+      },
+    ],
+    variantImages: {
+      Default: '/product-images/shokz-openrun-pro-2-01.webp',
+      Black: '/product-images/shokz-openrun-pro-2-colour-black.webp',
+      'Lunar White': '/product-images/shokz-openrun-pro-2-colour-lunar-white.webp',
+      Orange: '/product-images/shokz-openrun-pro-2-colour-orange.webp',
+      Silver: '/product-images/shokz-openrun-pro-2-colour-silver.webp',
+      'Sky Blue': '/product-images/shokz-openrun-pro-2-colour-sky-blue.webp',
+    },
+    keySpecs: [
+      { label: 'Design', value: 'Open-ear, bone conduction with an air-conduction driver' },
+      { label: 'Frequency response', value: '20 Hz to 20 kHz' },
+      { label: 'Weight', value: '30.3 g, plus or minus 0.5 g' },
+      { label: 'Playback', value: 'Up to 12 hours' },
+      { label: 'Charge time', value: '60 minutes, or 5 minutes for 2.5 hours' },
+      { label: 'Bluetooth', value: 'Version 5.3, multipoint to two devices' },
+      { label: 'Codec', value: 'SBC' },
+      { label: 'Water resistance', value: 'IP55' },
+    ],
+    additionalInfo: [
+      { label: 'Brand', value: 'Shokz' },
+      { label: 'Model', value: 'OpenRun Pro 2 (S820, with an S821 Mini version)' },
+      { label: 'Microphones', value: 'Two wind-resistant, noise-cancelling microphones' },
+      { label: 'In the box', value: 'Headphone, carrying case, USB-C cable, user guide and warranty card' },
+      { label: 'Noise cancellation', value: 'None — open-ear by design' },
+      { label: 'Colours the maker lists', value: 'Black, Silver, Orange, Blue and Lunar White' },
+    ],
+    specs: [
+      {
+        group: 'Audio',
+        rows: [
+          { label: 'Design', value: 'Open-ear, worn over the ear bone' },
+          { label: 'Drivers', value: 'Bone-conduction driver plus a decoupled air-conduction driver (DualPitch)' },
+          { label: 'Frequency response', value: '20 Hz to 20 kHz' },
+          { label: 'EQ modes', value: 'Includes a Classic mode that uses the bone-conduction driver alone' },
+        ],
+      },
+      {
+        group: 'Battery and charging',
+        rows: [
+          { label: 'Playback', value: 'Up to 12 hours' },
+          { label: 'Charge time', value: '60 minutes' },
+          { label: 'Quick charge', value: '5 minutes for 2.5 hours of music' },
+          { label: 'Charging port', value: 'USB-C' },
+        ],
+      },
+      {
+        group: 'Connectivity and build',
+        rows: [
+          { label: 'Bluetooth', value: 'Version 5.3' },
+          { label: 'Codec', value: 'SBC' },
+          { label: 'Multipoint', value: 'Two devices at once' },
+          { label: 'Microphones', value: 'Two, wind-resistant' },
+          { label: 'Water resistance', value: 'IP55' },
+          { label: 'Weight', value: '30.3 g, plus or minus 0.5 g' },
+        ],
+      },
+      {
+        group: 'Notable limitations',
+        items: [
+          'There is no active noise cancellation and no transparency mode: the open design leaves the ears uncovered.',
+          'IP55 covers sweat and rain, not swimming or showering.',
+          'The codec list is SBC only, so there is no aptX or LDAC.',
+        ],
+      },
+    ],
+  },
+  'shokz-openfit-2': {
+    slug: 'shokz-openfit-2',
+    displayName: 'Shokz OpenFit 2',
+    status: 'available',
+    product: {
+      name: 'Shokz OpenFit 2',
+      category: 'Audio & Wearables',
+      categorySlug: 'audio-wearables',
+      brand: 'Shokz',
+      buyUrl: 'https://link.amazon/B09ySmCZ3',
+      addedAt: '2026-12-08',
+      description:
+        'Open-ear true wireless earbuds that hook over the ear instead of sitting in the canal, with an 11 by 21 mm low-frequency driver, a separate high-frequency unit and 48 hours of total playback with the case.',
+      features: [
+        'DualBoost design: an 11 by 21 mm dynamic low-frequency driver plus an independent high-frequency unit',
+        'Up to 11 hours per charge and 48 hours with the charging case',
+        'IP55 earbuds with physical buttons on each bud',
+        'Bluetooth 5.4 with multipoint',
+        '9.4 g per earbud, so nothing sits in the ear canal',
+      ],
+    },
+    specSource:
+      "Shokz's OpenFit 2 product page on shokz.com and its published specification sheet, read in December 2026",
+    metaDescription:
+      'Shokz OpenFit 2 specs: open-ear earbuds with an 11 by 21 mm driver, 11 hours per charge, 48 hours with the case, IP55 and Bluetooth 5.4 multipoint.',
+    images: [
+      '/product-images/shokz-openfit-2-01.webp',
+      '/product-images/shokz-openfit-2-02.webp',
+      '/product-images/shokz-openfit-2-03.webp',
+      '/product-images/shokz-openfit-2-04.webp',
+      '/product-images/shokz-openfit-2-colour-black.webp',
+      '/product-images/shokz-openfit-2-colour-beige.webp',
+    ],
+    highlights: [
+      { label: 'Design', value: 'Open-ear' },
+      { label: 'Battery', value: '11 h, 48 h with case' },
+      { label: 'Weight', value: '9.4 g per bud' },
+      { label: 'Rating', value: 'IP55' },
+      { label: 'Bluetooth', value: 'Version 5.4' },
+    ],
+    variants: [
+      {
+        label: 'Colour',
+        options: [
+          { label: 'Default' },
+          { label: 'Black' },
+          { label: 'Beige' },
+        ],
+        note: 'Shokz lists Black and Beige for OpenFit 2.',
+      },
+    ],
+    variantImages: {
+      Default: '/product-images/shokz-openfit-2-01.webp',
+      Black: '/product-images/shokz-openfit-2-colour-black.webp',
+      Beige: '/product-images/shokz-openfit-2-colour-beige.webp',
+    },
+    keySpecs: [
+      { label: 'Design', value: 'Open-ear true wireless, hook over the ear' },
+      { label: 'Driver', value: '11 by 21 mm dynamic low-frequency driver plus an independent high-frequency unit' },
+      { label: 'Battery', value: 'Up to 11 hours, 48 hours with the case' },
+      { label: 'Charge time', value: '60 minutes with the buds in the case' },
+      { label: 'Quick charge', value: '10 minutes for 2 hours' },
+      { label: 'Bluetooth', value: 'Version 5.4, multipoint' },
+      { label: 'Weight', value: '9.4 g per earbud, 53 g case' },
+      { label: 'Water resistance', value: 'IP55 earbuds' },
+    ],
+    additionalInfo: [
+      { label: 'Brand', value: 'Shokz' },
+      { label: 'Model', value: 'OpenFit 2 (T920)' },
+      { label: 'Microphones', value: 'Two per earbud' },
+      { label: 'Controls', value: 'Physical multifunction buttons on each earbud' },
+      { label: 'In the box', value: 'Earbuds, charging case, USB-C cable, user guide and warranty card' },
+      { label: 'Noise cancellation', value: 'None — the open design is meant to leave the canal clear' },
+    ],
+    specs: [
+      {
+        group: 'Audio',
+        rows: [
+          { label: 'Design', value: 'Open-ear, hook over the ear' },
+          { label: 'Driver', value: '11 by 21 mm dynamic low-frequency driver plus an independent high-frequency unit (DualBoost)' },
+          { label: 'Frequency response', value: 'Not stated on the product page' },
+        ],
+      },
+      {
+        group: 'Battery and charging',
+        rows: [
+          { label: 'Playback', value: 'Up to 11 hours on the earbuds' },
+          { label: 'With the case', value: 'Up to 48 hours' },
+          { label: 'Charge time', value: '60 minutes with the buds in the case; 100 minutes for the empty case' },
+          { label: 'Quick charge', value: '10 minutes for 2 hours' },
+        ],
+      },
+      {
+        group: 'Connectivity and build',
+        rows: [
+          { label: 'Bluetooth', value: 'Version 5.4' },
+          { label: 'Codecs', value: 'SBC and AAC per Shokz’s regional spec sheet' },
+          { label: 'Multipoint', value: 'Yes' },
+          { label: 'Weight', value: '9.4 g per earbud, 53 g case' },
+          { label: 'Water resistance', value: 'IP55 earbuds; the case is not rated waterproof' },
+        ],
+      },
+      {
+        group: 'Notable limitations',
+        items: [
+          'There is no active noise cancellation and no transparency mode.',
+          'The charging case is not waterproof, even though the earbuds are IP55.',
+          'The US product page does not list codecs, so the SBC and AAC line comes from Shokz’s regional spec sheet.',
+          'Dolby Audio and wireless charging belong to the OpenFit 2+, not this model.',
+        ],
+      },
+    ],
+  },
   'sennheiser-momentum-4-wireless': {
     slug: 'sennheiser-momentum-4-wireless',
     displayName: 'Sennheiser MOMENTUM 4 Wireless',
@@ -404,6 +1510,9 @@ export const QUICK_LOOK: Record<string, QuickLookEntry> = {
         'Wired listening with the included 3.5 mm and 2.5 mm audio cable',
       ],
     },
+    // The generated "{displayName} Specs & Buying Guide" pattern runs past 60
+    // characters on this model's long name, so the title is written by hand.
+    metaTitle: 'Sennheiser MOMENTUM 4 Wireless: Specs, Features & Guide',
     specSource:
       "Sennheiser's MOMENTUM 4 Wireless product page on global.sennheiser-hearing.com, read in December 2026",
     metaDescription:

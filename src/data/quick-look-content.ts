@@ -97,6 +97,970 @@ export interface QuickLookGuide {
 }
 
 export const QUICK_LOOK_GUIDES: Record<string, QuickLookGuide> = {
+  'jbl-live-beam-3': {
+    productName: 'JBL Live Beam 3',
+    heading: 'JBL Live Beam 3 specs, features and buying guide',
+    lead: 'The JBL Live Beam 3 are 10 mm earbuds with True Adaptive Noise Cancelling and a 1.45-inch touchscreen on the charging case, rated for 12 hours per charge and 48 hours in total. They suit commuters who want controls on the case and a week between plug-ins.',
+    overview: [
+      'JBL’s pitch here is convenience with a decent hardware base. The earbuds use 10 mm dynamic drivers with a published 20 Hz to 40 kHz response, six beamforming microphones for calls, and cancellation that adapts to the surroundings, with Ambient Aware and TalkThru for quick conversations.',
+      'The case is the differentiator: a 1.45-inch touchscreen that handles controls and messages without opening the app. It also carries the battery that makes the 48-hour total possible, and the earbuds alone manage 12 hours with cancellation off or 10 with it on.',
+      'The earbuds are IP55 and each weighs 5 g, with the case at 72 g. The specifications come from JBL’s own product and specification pages; the product page does not list codecs, so this page does not either.',
+    ],
+    priceSection: {
+      heading: 'What to check before you buy the Live Beam 3',
+      paragraphs: [
+        'Check what you expect from the case. The screen is genuinely useful for changing tracks and settings, but it is the heaviest part of the package and it is not what makes the sound.',
+        'Check the codec question against your phone. JBL markets the pair as Hi-Res Audio Wireless but does not publish a codec list on the product page, so do not assume LDAC from the marketing line alone.',
+      ],
+    },
+    keyFacts: [
+      { term: 'Driver', detail: '10 mm dynamic' },
+      { term: 'Battery', detail: '12 hours ANC off, 10 hours ANC on' },
+      { term: 'With the case', detail: '48 hours total' },
+      { term: 'Fast charge', detail: '10 minutes for 4 hours' },
+      { term: 'Rating', detail: 'IP55' },
+      { term: 'Case', detail: '1.45-inch touchscreen' },
+    ],
+    features: [
+      {
+        heading: 'What the Live Beam 3 is built around',
+        title: 'A touchscreen case',
+        body: 'A 1.45-inch screen on the case handles playback, settings and messages, and the case carries enough charge for 48 hours of playback in total.',
+      },
+      {
+        heading: 'What the Live Beam 3 is built around',
+        title: 'Adaptive cancellation and ambient modes',
+        body: 'True Adaptive Noise Cancelling adjusts to the room, and Ambient Aware and TalkThru let you hear a platform announcement or a barista without removing a bud.',
+      },
+      {
+        heading: 'What the Live Beam 3 is built around',
+        title: 'Long per-charge battery',
+        body: 'Twelve hours with cancellation off and ten with it on is high for an earbud, and a ten-minute charge adds four hours.',
+      },
+    ],
+    buyers: {
+      heading: 'Who should buy the Live Beam 3, and who should skip it',
+      should: [
+        'You want to control playback from the case rather than your phone.',
+        'You want long battery life between charges.',
+        'You want adaptive cancellation and ambient modes at a mid-range price point.',
+      ],
+      skip: [
+        'You need a published high-bitrate codec list before buying.',
+        'You want the smallest possible case.',
+        'You swim or shower with your earbuds; IP55 is not an immersion rating.',
+      ],
+    },
+    pros: {
+      heading: 'Pros and cons of the Live Beam 3',
+      pros: [
+        'Twelve hours per charge and 48 hours with the case.',
+        'A 1.45-inch touchscreen for controls.',
+        'Adaptive cancellation with Ambient Aware and TalkThru.',
+        'IP55 and six beamforming microphones.',
+      ],
+      cons: [
+        'The product page does not list codecs.',
+        'The case adds weight and bulk for the screen.',
+        'The 48-hour figure is with cancellation off.',
+      ],
+    },
+    buyingTips: {
+      heading: 'Buying tips for the Live Beam 3',
+      paragraphs: [
+        'Decide whether the screen earns its place. If you mostly control playback from a phone or a watch, you are paying for a case feature you will not use, and a simpler JBL pair with the same drivers is the better buy.',
+        'If you do travel, the long per-charge figure is the stronger argument: ten hours with cancellation on covers most long-haul legs before the case is needed at all.',
+      ],
+    },
+    faqs: [
+      {
+        question: 'How long do the JBL Live Beam 3 last on a charge?',
+        answer: 'Twelve hours with noise cancellation off and ten with it on, for 48 hours in total with the case, according to JBL.',
+      },
+      {
+        question: 'Do the Live Beam 3 support LDAC?',
+        answer: 'JBL markets the pair as Hi-Res Audio Wireless capable, but the product page does not list codecs, so this page does not claim one.',
+      },
+      {
+        question: 'What does the touchscreen on the case do?',
+        answer: 'It handles playback and settings, displays messages and wallpapers, and lets you change modes without opening the app.',
+      },
+      {
+        question: 'Are the Live Beam 3 waterproof?',
+        answer: 'The earbuds are IP55, which covers dust and splashes rather than immersion.',
+      },
+    ],
+    links: [
+      {
+        label: 'JBL Tour Pro 3',
+        description: 'The flagship JBL pair with two drivers, LDAC and Auracast.',
+        href: '/quick-look/jbl-tour-pro-3',
+      },
+      {
+        label: 'Audio and wearables',
+        description: 'Every headphone, earbud and wearable in the shop.',
+        href: '/shop/audio-wearables',
+      },
+      { label: 'All Quick Look pages', description: 'Spec sheets for the rest of the catalogue.', href: '/quick-look' },
+    ],
+  },
+  'technics-eah-az100': {
+    productName: 'Technics EAH-AZ100',
+    heading: 'Technics EAH-AZ100 specs, features and buying guide',
+    lead: 'The Technics EAH-AZ100 are flagship earbuds built around a 10 mm magnetic fluid driver, with LDAC and LC3 support, Dolby Atmos with head tracking, Qi charging and multipoint to three devices. They suit listeners who change sources often and want the best codec each one can carry.',
+    overview: [
+      'The magnetic fluid driver is the piece Technics leads with: a 10 mm unit with an aluminium diaphragm and magnetic fluid in the gap, paired with a published 20 Hz to 40 kHz response and Hi-Res Audio Wireless over LDAC at up to 96 kHz and 990 kbps.',
+      'The connectivity is unusually flexible. Bluetooth 5.3 covers SBC, AAC, LDAC and LC3, multipoint holds three devices at once with ten remembered, and the case charges over USB-C or Qi. The catch is that LDAC is not available while three devices are connected.',
+      'Battery life depends on both the codec and the cancellation: 10 hours per charge with noise cancelling on and AAC, 28 hours with the case, but 7 and 18 hours on LDAC. The earbuds are IPX4; Technics states no rating for the case.',
+    ],
+    priceSection: {
+      heading: 'What to check before you buy the EAH-AZ100',
+      paragraphs: [
+        'Check which codec your phone actually uses. The 10-hour figure assumes AAC; on LDAC it drops to 7 hours per charge, which is the number to plan a flight around.',
+        'Check the ear pieces. Technics ships five sizes from XS to L, with M fitted, which is more choice than most rivals and matters for both comfort and cancellation.',
+      ],
+    },
+    keyFacts: [
+      { term: 'Driver', detail: '10 mm magnetic fluid driver' },
+      { term: 'Battery', detail: '10 hours ANC on with AAC, 28 hours with the case' },
+      { term: 'On LDAC', detail: '7 hours per charge, 18 hours with the case' },
+      { term: 'Codecs', detail: 'SBC, AAC, LDAC and LC3' },
+      { term: 'Charging', detail: 'USB-C or Qi, 15 minutes for 90 minutes' },
+      { term: 'Rating', detail: 'IPX4 earbuds only' },
+    ],
+    features: [
+      {
+        heading: 'What the EAH-AZ100 is built around',
+        title: 'A magnetic fluid driver',
+        body: 'Technics builds its flagship earbud around a 10 mm magnetic fluid driver with an aluminium diaphragm, and publishes a 20 Hz to 40 kHz response.',
+      },
+      {
+        heading: 'What the EAH-AZ100 is built around',
+        title: 'Three-device multipoint',
+        body: 'Three devices can stay connected at once, with ten remembered, and the codec list covers SBC, AAC, LDAC and LC3. LDAC is not available in three-device mode.',
+      },
+      {
+        heading: 'What the EAH-AZ100 is built around',
+        title: 'Qi charging and Dolby Atmos',
+        body: 'The case charges over USB-C or a Qi pad, and the earbuds support Dolby Atmos with Dolby Head Tracking for spatial audio from supported sources.',
+      },
+    ],
+    buyers: {
+      heading: 'Who should buy the EAH-AZ100, and who should skip it',
+      should: [
+        'You switch between a laptop, a tablet and a phone and want all three connected.',
+        'You want LDAC and spatial audio from a sealed earbud.',
+        'You want Qi charging and a quick top-up before a commute.',
+      ],
+      skip: [
+        'You want a rating for workouts in the rain: IPX4 is splash resistance and the case has no rating.',
+        'You want maximum battery life on a high-bitrate codec; LDAC cuts it to 7 hours.',
+        'You need aptX.',
+      ],
+    },
+    pros: {
+      heading: 'Pros and cons of the EAH-AZ100',
+      pros: [
+        'Three-device multipoint with ten remembered.',
+        'LDAC, LC3 and Hi-Res Audio Wireless support.',
+        'Qi charging alongside USB-C.',
+        'Five ear-piece sizes in the box.',
+      ],
+      cons: [
+        'LDAC is unavailable with three devices connected.',
+        'Battery life on LDAC drops to 7 hours per charge.',
+        'IPX4 applies to the earbuds only, and the case is not rated.',
+      ],
+    },
+    buyingTips: {
+      heading: 'Buying tips for the EAH-AZ100',
+      paragraphs: [
+        'Think about the codec you will actually use. On AAC the earbuds last 10 hours per charge; on LDAC that falls to 7. A commuter who values the sound of LDAC and a traveller who needs the hours are two different buyers for the same pair.',
+        'Then check the case rating against your habits. IPX4 on the buds covers sweat and a light splash, and the case has no stated rating at all, so a gym bag in the rain is not covered by anything Technics publishes.',
+      ],
+    },
+    faqs: [
+      {
+        question: 'Do the Technics EAH-AZ100 support LDAC?',
+        answer: 'Yes. Technics lists SBC, AAC, LDAC and LC3, with LDAC supporting up to 96 kHz and 990 kbps. LDAC is not available while three devices are connected.',
+      },
+      {
+        question: 'How long is the EAH-AZ100 battery life?',
+        answer: 'Ten hours per charge with noise cancelling on and AAC, or 28 hours with the case. On LDAC those figures fall to 7 and 18 hours.',
+      },
+      {
+        question: 'Are the EAH-AZ100 waterproof?',
+        answer: 'The earbuds are IPX4, which is splash resistance. Technics states no water-resistance rating for the charging case.',
+      },
+      {
+        question: 'Can the EAH-AZ100 charge wirelessly?',
+        answer: 'Yes. The case charges over USB-C or a Qi pad, and 15 minutes gives about 90 minutes of playback.',
+      },
+    ],
+    links: [
+      {
+        label: 'JBL Tour Pro 3',
+        description: 'Another LDAC pair, with a touchscreen case instead of three-device multipoint.',
+        href: '/quick-look/jbl-tour-pro-3',
+      },
+      {
+        label: 'Audio and wearables',
+        description: 'Every headphone, earbud and wearable in the shop.',
+        href: '/shop/audio-wearables',
+      },
+      { label: 'All Quick Look pages', description: 'Spec sheets for the rest of the catalogue.', href: '/quick-look' },
+    ],
+  },
+  'nothing-ear-2024': {
+    productName: 'Nothing Ear (2024)',
+    heading: 'Nothing Ear (2024) specs, features and buying guide',
+    lead: 'The Nothing Ear (2024) is the second-generation model of Nothing’s flagship earbud, with an 11 mm ceramic-diaphragm driver, noise cancellation rated to 45 dB and support for LDAC and LHDC 5.0. It suits Android listeners who want high-bitrate codecs in a sealed earbud.',
+    overview: [
+      'Nothing’s upgrade path for this model is inside the bud: a redesigned 11 mm driver with a ceramic diaphragm, cancellation quoted up to 45 dB, and codec support that reaches LDAC and LHDC 5.0 for 24-bit audio. On a phone that supports either codec, that is the part of the specification that matters most.',
+      'The rest is a normal flagship set: 8.5 hours per charge with ANC off and 5.2 with it on, 40.5 and 24 hours with the case, IP54 on the buds and IP55 on the case, three microphones per earbud and dual connection to two devices.',
+      'Every figure here comes from Nothing’s own product page, read in December 2026. We have not measured the earbuds, so the notes on noise cancellation and sound describe the published design rather than a test result.',
+    ],
+    priceSection: {
+      heading: 'What to check before you buy the Nothing Ear (2024)',
+      paragraphs: [
+        'Check the phone you will pair it with. LDAC and LHDC 5.0 are the headline codecs, and neither is available on an iPhone, which falls back to AAC. The earbuds still work, but the reason to choose this model is weaker.',
+        'Check that the listing is the 2024 model and not the original Nothing Ear (1) or Ear (2). They share the transparent design language, and the generation in the title is the reliable difference.',
+      ],
+    },
+    keyFacts: [
+      { term: 'Driver', detail: '11 mm dynamic with a ceramic diaphragm' },
+      { term: 'Noise cancellation', detail: 'Up to 45 dB' },
+      { term: 'Battery', detail: '8.5 hours ANC off, 5.2 hours ANC on' },
+      { term: 'With the case', detail: '40.5 hours ANC off, 24 hours ANC on' },
+      { term: 'Codecs', detail: 'AAC, SBC, LDAC and LHDC 5.0' },
+      { term: 'Rating', detail: 'IP54 earbuds, IP55 case' },
+    ],
+    features: [
+      {
+        heading: 'What the Nothing Ear (2024) is built around',
+        title: 'An 11 mm ceramic-diaphragm driver',
+        body: 'Nothing fits a larger driver than its earlier buds and pairs it with a ceramic diaphragm, and supports 24-bit audio over LDAC and LHDC 5.0.',
+      },
+      {
+        heading: 'What the Nothing Ear (2024) is built around',
+        title: 'Cancellation up to 45 dB',
+        body: 'Smart ANC and Adaptive ANC adjust the cancellation to the surroundings, and Transparency lets the room back in. Each earbud carries three microphones.',
+      },
+      {
+        heading: 'What the Nothing Ear (2024) is built around',
+        title: 'A full week of commuting in the case',
+        body: '8.5 hours per charge and 40.5 hours with the case, or 5.2 and 24 with cancellation on. Ten minutes in the case adds ten hours.',
+      },
+    ],
+    buyers: {
+      heading: 'Who should buy the Nothing Ear (2024), and who should skip it',
+      should: [
+        'You use an Android phone that supports LDAC or LHDC and want 24-bit audio.',
+        'You want strong cancellation in a sealed earbud with a case that lasts a week.',
+        'You like the transparent design and want the equaliser and hearing profile in the app.',
+      ],
+      skip: [
+        'You use an iPhone, where the high-bitrate codecs go unused.',
+        'You want aptX.',
+        'You want an open-ear design where you can hear the room; this model seals the canal.',
+      ],
+    },
+    pros: {
+      heading: 'Pros and cons of the Nothing Ear (2024)',
+      pros: [
+        'LDAC and LHDC 5.0 support for 24-bit audio on compatible Android phones.',
+        'Cancellation quoted up to 45 dB.',
+        '40.5 hours of playback with the case, and a 10-minute charge for 10 hours.',
+        'IP54 buds and an IP55 case, plus dual connection.',
+      ],
+      cons: [
+        '5.2 hours per charge with cancellation on is short for a long flight.',
+        'No aptX support.',
+        'The high-bitrate codecs need the right phone to be worth having.',
+      ],
+    },
+    buyingTips: {
+      heading: 'Buying tips for the Nothing Ear (2024)',
+      paragraphs: [
+        'Check the codec support on your phone before you buy. On an Android phone with LDAC or LHDC the earbuds have a real edge on paper; on an iPhone the case, the cancellation and the battery are the whole story.',
+        'Then decide how much cancellation-on battery you need. The 5.2-hour figure is the one that applies on a flight, and the case is what covers the rest of the journey.',
+      ],
+    },
+    faqs: [
+      {
+        question: 'Do the Nothing Ear (2024) support LDAC?',
+        answer: 'Yes. Nothing lists AAC, SBC, LDAC and LHDC 5.0, and describes the pair as 24-bit Hi-Res capable over LDAC and LHDC.',
+      },
+      {
+        question: 'How long does the Nothing Ear (2024) last with ANC on?',
+        answer: '5.2 hours on the earbuds and 24 hours with the case, against 8.5 and 40.5 hours with noise cancellation off.',
+      },
+      {
+        question: 'Are the Nothing Ear (2024) waterproof?',
+        answer: 'The earbuds are IP54 and the charging case is IP55, which covers dust and splashes rather than swimming.',
+      },
+      {
+        question: 'Can the Nothing Ear (2024) connect to two devices?',
+        answer: 'Yes. Nothing lists Dual Connection, which keeps two devices connected at once.',
+      },
+    ],
+    links: [
+      {
+        label: 'Nothing Ear (open)',
+        description: 'The open-ear alternative from the same maker.',
+        href: '/quick-look/nothing-ear-open',
+      },
+      {
+        label: 'Audio and wearables',
+        description: 'Every headphone, earbud and wearable in the shop.',
+        href: '/shop/audio-wearables',
+      },
+      { label: 'All Quick Look pages', description: 'Spec sheets for the rest of the catalogue.', href: '/quick-look' },
+    ],
+  },
+  'nothing-ear-open': {
+    productName: 'Nothing Ear (open)',
+    heading: 'Nothing Ear (open) specs, features and buying guide',
+    lead: 'The Nothing Ear (open) is an open-ear earbud that rests outside the ear canal and uses a 14.2 mm titanium-coated driver to make up for the seal it does not have. It is for people who want music and awareness at the same time, not for anyone trying to block out a plane.',
+    overview: [
+      'The design is the point. Nothing uses a larger 14.2 mm driver than its sealed earbuds, with a titanium-coated PET diaphragm, and a stepped driver layout with the company’s Sound Seal System to direct sound towards the ear without sealing it. There is no noise cancellation, because there is nothing to cancel around.',
+      'What you get instead is lightness and awareness. Each earbud weighs 8.1 g, the case is 19 mm thick and carries 30 hours on top of the buds’ 8, and both the buds and the case are IP54. Two microphones per earbud with AI Clear Voice Technology handle calls.',
+      'The figures come from Nothing’s own product page. Where the page is silent — the frequency response, for example — this page stays silent too.',
+    ],
+    priceSection: {
+      heading: 'What to check before you buy the Nothing Ear (open)',
+      paragraphs: [
+        'Check the fit style. These sit outside the canal rather than inside it, which is comfortable for hours and lets the room in; if you need isolation, this is the wrong product and a sealed earbud is the right one.',
+        'Check the codec question as well. Nothing lists AAC and SBC only, so there is no LDAC here even though the same company sells earbuds that support it.',
+      ],
+    },
+    keyFacts: [
+      { term: 'Driver', detail: '14.2 mm titanium-coated PET diaphragm' },
+      { term: 'Design', detail: 'Open-ear, sits outside the canal' },
+      { term: 'Battery', detail: '8 hours, 30 hours with the case' },
+      { term: 'Weight', detail: '8.1 g per earbud' },
+      { term: 'Rating', detail: 'IP54 earbuds and case' },
+      { term: 'Codecs', detail: 'AAC and SBC' },
+    ],
+    features: [
+      {
+        heading: 'What the Nothing Ear (open) is built around',
+        title: 'A large driver for an open fit',
+        body: 'A 14.2 mm titanium-coated driver does the work that a sealed ear canal normally does, with Bass Enhance in the app for the low end.',
+      },
+      {
+        heading: 'What the Nothing Ear (open) is built around',
+        title: 'Awareness by design',
+        body: 'The earbuds leave the canal clear, so traffic and conversation come through. There is no ANC and no transparency mode, because the ear is never closed.',
+      },
+      {
+        heading: 'What the Nothing Ear (open) is built around',
+        title: 'A thin case with a week of charge',
+        body: 'The case is 19 mm thick and adds 30 hours to the buds’ 8, and both parts are IP54. Ten minutes gives two hours of music.',
+      },
+    ],
+    buyers: {
+      heading: 'Who should buy the Nothing Ear (open), and who should skip it',
+      should: [
+        'You want earbuds you can wear for hours without pressure in the canal.',
+        'You want to hear traffic, a doorbell or a colleague while listening.',
+        'You want a case that is thin enough for a pocket and still adds 30 hours.',
+      ],
+      skip: [
+        'You want noise cancellation on a flight, a train or in an open office.',
+        'You want LDAC or aptX; this model is AAC and SBC only.',
+        'You want deep bass at high volume — an open fit cannot pressurise the ear.',
+      ],
+    },
+    pros: {
+      heading: 'Pros and cons of the Nothing Ear (open)',
+      pros: [
+        'Comfortable for long wear, with nothing pressing into the ear canal.',
+        'The ears stay open, which suits running, cycling and an office.',
+        'IP54 on the earbuds and on the case, which is unusual for an open design.',
+        'A 19 mm case with 30 hours of extra playback.',
+      ],
+      cons: [
+        'No noise cancellation and no transparency mode.',
+        'AAC and SBC only.',
+        'Nothing’s page does not state a frequency response.',
+      ],
+    },
+    buyingTips: {
+      heading: 'Buying tips for the Nothing Ear (open)',
+      paragraphs: [
+        'Decide what the open fit is for before you buy. For running, cycling and desk work where you need to hear what is happening, the design is the feature; for a flight, it is a limitation and a sealed pair will serve you better.',
+        'Then try the Bass Enhance setting early. An open earbud depends more on the fit and the EQ than a sealed one, and the app is where the difference between thin and full lives.',
+      ],
+    },
+    faqs: [
+      {
+        question: 'Do the Nothing Ear (open) have noise cancellation?',
+        answer: 'No. They are open-ear earbuds that leave the ear canal clear, and Nothing lists no ANC or transparency mode.',
+      },
+      {
+        question: 'How long do the Nothing Ear (open) last on a charge?',
+        answer: '8 hours of music on the earbuds and 30 hours with the case, or 6 and 24 hours of talk time.',
+      },
+      {
+        question: 'Do the Nothing Ear (open) support LDAC?',
+        answer: 'No. Nothing lists AAC and SBC for this model.',
+      },
+      {
+        question: 'Is the Nothing Ear (open) case waterproof?',
+        answer: 'The case is IP54, the same rating as the earbuds, so it handles dust and splashes rather than immersion.',
+      },
+    ],
+    links: [
+      {
+        label: 'Nothing Ear (2024)',
+        description: 'The sealed, noise-cancelling model with LDAC and LHDC.',
+        href: '/quick-look/nothing-ear-2024',
+      },
+      {
+        label: 'Audio and wearables',
+        description: 'Every headphone, earbud and wearable in the shop.',
+        href: '/shop/audio-wearables',
+      },
+      { label: 'All Quick Look pages', description: 'Spec sheets for the rest of the catalogue.', href: '/quick-look' },
+    ],
+  },
+  'jbl-tour-pro-3': {
+    productName: 'JBL Tour Pro 3',
+    heading: 'JBL Tour Pro 3 specs, features and buying guide',
+    lead: 'The JBL Tour Pro 3 are flagship earbuds that pair a 10.2 mm dynamic driver with a balanced armature, support LDAC and Auracast, and ship in a charging case with a 1.57-inch touchscreen. They are for travellers who want control on the case and a codec list that goes beyond AAC.',
+    overview: [
+      'Two drivers per earbud is the unusual part of the hardware: a 10.2 mm dynamic unit for the low end and a balanced armature for the rest, with a published response of 20 Hz to 40 kHz. Add LDAC and Hi-Res Audio Wireless and this is a pair aimed at listeners who care about the source file.',
+      'The case is where JBL has spent the money. It has a 1.57-inch touchscreen for controls, a USB-C connection and a 3.5 mm input so it can take audio from a laptop or a plane seat, and Auracast support for broadcast audio. Those features belong to the case, not to the earbuds on their own.',
+      'Battery life is 11 hours with ANC off and 8 with it on, for 44 hours total with the case, and IP55 covers dust and splashes rather than immersion. The figures here come from JBL’s own product page, read in December 2026.',
+    ],
+    priceSection: {
+      heading: 'What to check before you buy the Tour Pro 3',
+      paragraphs: [
+        'Check which accessories come with the case. JBL ships a USB-C to USB-C cable and a USB-C to 3.5 mm cable, along with five ear-tip sizes and a set of foam tips, and the cables are what let the case accept audio from a source.',
+        'Check whether your phone supports LDAC. If it does not, the codec advantage is not there and the case, the spatial audio and the battery life become the reasons to choose these earbuds.',
+      ],
+    },
+    keyFacts: [
+      { term: 'Drivers', detail: '10.2 mm dynamic plus a balanced armature' },
+      { term: 'Battery', detail: '11 hours ANC off, 8 hours ANC on' },
+      { term: 'Total', detail: '44 hours with the case' },
+      { term: 'Codecs', detail: 'LDAC, AAC, SBC and LE Audio' },
+      { term: 'Rating', detail: 'IP55' },
+      { term: 'Case', detail: '1.57-inch touchscreen, USB-C and 3.5 mm input' },
+    ],
+    features: [
+      {
+        heading: 'What the Tour Pro 3 is built around',
+        title: 'A dynamic driver and a balanced armature',
+        body: 'JBL pairs a 10.2 mm dynamic driver with a balanced armature, which is how it reaches a published 20 Hz to 40 kHz response and a Hi-Res Audio Wireless claim over LDAC.',
+      },
+      {
+        heading: 'What the Tour Pro 3 is built around',
+        title: 'A touchscreen case with an audio input',
+        body: 'The Smart Charging Case has a 1.57-inch screen, takes USB-C or 3.5 mm audio, and supports Auracast. It is the part that adds features the earbuds cannot provide alone.',
+      },
+      {
+        heading: 'What the Tour Pro 3 is built around',
+        title: 'Battery for a long trip',
+        body: 'Eleven hours with ANC off and eight with it on, 44 hours total with the case, and three hours from a ten-minute charge.',
+      },
+    ],
+    buyers: {
+      heading: 'Who should buy the Tour Pro 3, and who should skip it',
+      should: [
+        'You want LDAC and a Hi-Res wireless claim from an earbud.',
+        'You travel and want a case that can take a 3.5 mm seat output.',
+        'You want on-case controls rather than reaching for a phone.',
+      ],
+      skip: [
+        'You use an iPhone, where the LDAC advantage does not apply.',
+        'You want a small, light case — the touchscreen adds bulk.',
+        'You plan to swim or shower in them; IP55 is not an immersion rating.',
+      ],
+    },
+    pros: {
+      heading: 'Pros and cons of the Tour Pro 3',
+      pros: [
+        'A two-driver design with a published 20 Hz to 40 kHz response.',
+        'LDAC, LE Audio and Auracast support.',
+        'A case with a touchscreen and both USB-C and 3.5 mm inputs.',
+        '44 hours of total playback.',
+      ],
+      cons: [
+        'Eight hours with ANC on is average for a flagship pair.',
+        'The case is the heaviest part of the package at 71.8 g.',
+        'IP55 rather than an immersion rating.',
+      ],
+    },
+    buyingTips: {
+      heading: 'Buying tips for the Tour Pro 3',
+      paragraphs: [
+        'Decide whether you want the case features or just the sound. The touchscreen, the Auracast transmitter and the audio input are the reasons this pair costs more than a simpler LDAC earbud, and they are all in the case.',
+        'Then check your phone’s codec support. Without LDAC the earbuds still work well, but the Hi-Res claim is not in play, and the money is being spent on the case and the spatial audio.',
+      ],
+    },
+    faqs: [
+      {
+        question: 'Do the JBL Tour Pro 3 support LDAC?',
+        answer: 'Yes. JBL lists LDAC alongside AAC, SBC and LE Audio, and describes the pair as Hi-Res Audio Wireless capable over LDAC.',
+      },
+      {
+        question: 'How long is the Tour Pro 3 battery life with ANC on?',
+        answer: 'Eight hours on the earbuds and 44 hours in total with the case, against 11 hours per charge with ANC off.',
+      },
+      {
+        question: 'What is the touchscreen on the case for?',
+        answer: 'The 1.57-inch Smart Charging Case screen handles controls and settings, and the case also takes USB-C or 3.5 mm audio and supports Auracast.',
+      },
+      {
+        question: 'Are the Tour Pro 3 waterproof?',
+        answer: 'They are IP55, which covers dust and splashes. That is not a rating for swimming or showering.',
+      },
+    ],
+    links: [
+      {
+        label: 'JBL Live Beam 3',
+        description: 'The cheaper JBL pair with a touchscreen case and longer per-charge battery.',
+        href: '/quick-look/jbl-live-beam-3',
+      },
+      {
+        label: 'Audio and wearables',
+        description: 'Every headphone, earbud and wearable in the shop.',
+        href: '/shop/audio-wearables',
+      },
+      { label: 'All Quick Look pages', description: 'Spec sheets for the rest of the catalogue.', href: '/quick-look' },
+    ],
+  },
+  'jabra-elite-10-gen-2': {
+    productName: 'Jabra Elite 10 Gen 2',
+    heading: 'Jabra Elite 10 Gen 2 specs, features and buying guide',
+    lead: 'The Jabra Elite 10 Gen 2 are semi-open earbuds with 10 mm speakers, six microphones and Jabra Advanced ANC, sold with a smart charging case that doubles as a USB-C and 3.5 mm audio transmitter. They suit commuters and call-heavy days rather than workouts.',
+    overview: [
+      'The 10 mm speakers are the largest in Jabra’s current line, and the semi-open fit aims at comfort over a long day rather than maximum isolation. Cancellation is Jabra Advanced ANC, and Natural HearThrough lets the room back in without removing a bud.',
+      'The case is the unusual part. It carries a USB-C connection and a 3.5 mm input, so it can take audio from a plane seat or a laptop and feed it to the earbuds in LE Audio with LC3, which is also how Dolby Atmos from any source reaches them. The earbuds themselves list AAC and SBC.',
+      'Battery figures depend on cancellation: 8 hours with ANC off and 36 with the case, or 6 and 27 hours with ANC on. Jabra’s technical sheet is the source for every number here, and the durable build is IP57 on the earbuds.',
+    ],
+    priceSection: {
+      heading: 'What to check before you buy the Elite 10 Gen 2',
+      paragraphs: [
+        'Check the bundle against Jabra’s list: earbuds, charging case, a USB-C to USB-C and 3.5 mm cable, four EarGel sizes and the warranty leaflet. The cable matters because it is how the case acts as a transmitter.',
+        'Check that the listing is the Gen 2. Jabra sells an original Elite 10 with different case electronics, and the two look similar in a photo; the generation is in the title.',
+      ],
+    },
+    keyFacts: [
+      { term: 'Speakers', detail: '10 mm, semi-open fit' },
+      { term: 'Battery', detail: '8 hours ANC off, 6 hours ANC on' },
+      { term: 'With the case', detail: '36 hours ANC off, 27 hours ANC on' },
+      { term: 'Rating', detail: 'IP57 earbuds' },
+      { term: 'Microphones', detail: 'Six' },
+      { term: 'Codecs', detail: 'AAC and SBC; LC3 via the smart case' },
+    ],
+    features: [
+      {
+        heading: 'What the Elite 10 Gen 2 is built around',
+        title: 'A case that is also an audio transmitter',
+        body: 'The smart case takes USB-C or 3.5 mm audio and sends it to the earbuds over LE Audio and LC3, which is also how Dolby Atmos with head tracking works from sources that do not support it natively.',
+      },
+      {
+        heading: 'What the Elite 10 Gen 2 is built around',
+        title: 'Semi-open 10 mm speakers',
+        body: 'The largest speakers in Jabra’s line sit in a semi-open housing: comfortable for long wear, less isolating than a sealed design, and paired with Advanced ANC to fill the gap.',
+      },
+      {
+        heading: 'What the Elite 10 Gen 2 is built around',
+        title: 'Call hardware and a rugged rating',
+        body: 'Six microphones handle calls, and the earbuds are IP57, so sweat and rain are within the stated spec.',
+      },
+    ],
+    buyers: {
+      heading: 'Who should buy the Elite 10 Gen 2, and who should skip it',
+      should: [
+        'You take a lot of calls and want six microphones and multipoint across up to 10 paired devices.',
+        'You fly and want a case that can take a 3.5 mm seat output.',
+        'You want a semi-open fit that stays comfortable for hours.',
+      ],
+      skip: [
+        'You want LDAC or aptX: the earbud codecs are AAC and SBC.',
+        'You want maximum isolation from a sealed design.',
+        'You train hard in the rain and want a case that is built for it — Jabra states no case rating.',
+      ],
+    },
+    pros: {
+      heading: 'Pros and cons of the Elite 10 Gen 2',
+      pros: [
+        'The case works as a USB-C and 3.5 mm transmitter, which is rare.',
+        'Ten paired devices and two connected at once.',
+        'IP57 earbuds and Dolby Atmos with head tracking.',
+        'Semi-open 10 mm speakers stay comfortable for long sessions.',
+      ],
+      cons: [
+        'Six hours with ANC on is modest for a long flight.',
+        'No LDAC or aptX.',
+        'Dolby Atmos from any source depends on the case, not the earbuds.',
+      ],
+    },
+    buyingTips: {
+      heading: 'Buying tips for the Elite 10 Gen 2',
+      paragraphs: [
+        'Work out whether you need the case’s transmitter. If your phone already supports Dolby Atmos and LE Audio, the case is a convenience; if you fly and want to use the seat’s 3.5 mm socket, it is the main reason to pick this model over its rivals.',
+        'Then look honestly at the battery figure with cancellation on. Six hours per charge is a normal day, not a long-haul flight, and the case is what carries you through the second half of a trip.',
+      ],
+    },
+    faqs: [
+      {
+        question: 'Do the Jabra Elite 10 Gen 2 support LDAC?',
+        answer: 'No. Jabra lists AAC and SBC for the earbuds, with LE Audio and LC3 available through the smart case.',
+      },
+      {
+        question: 'How long is the Elite 10 Gen 2 battery with ANC on?',
+        answer: 'Six hours on the earbuds and 27 hours with the case, according to Jabra’s technical specification sheet.',
+      },
+      {
+        question: 'Are the Elite 10 Gen 2 waterproof?',
+        answer: 'The earbuds are IP57, which covers dust and temporary immersion. Jabra does not state a rating for the charging case.',
+      },
+      {
+        question: 'Can the Elite 10 Gen 2 plug into a plane seat?',
+        answer: 'The smart case has a 3.5 mm input and a USB-C connection, and passes that audio to the earbuds over LE Audio, so a seat socket can feed them through the case.',
+      },
+    ],
+    links: [
+      {
+        label: 'Jabra Elite 8 Active Gen 2',
+        description: 'The rugged, IP68 alternative for training.',
+        href: '/quick-look/jabra-elite-8-active-gen-2',
+      },
+      {
+        label: 'Audio and wearables',
+        description: 'Every headphone, earbud and wearable in the shop.',
+        href: '/shop/audio-wearables',
+      },
+      { label: 'All Quick Look pages', description: 'Spec sheets for the rest of the catalogue.', href: '/quick-look' },
+    ],
+  },
+  'jabra-elite-8-active-gen-2': {
+    productName: 'Jabra Elite 8 Active Gen 2',
+    heading: 'Jabra Elite 8 Active Gen 2 specs, features and buying guide',
+    lead: 'The Jabra Elite 8 Active Gen 2 are workout earbuds with 6 mm speakers, adaptive hybrid noise cancellation and an IP68 rating on the buds, backed by a MIL-STD-810H durability claim. They are the pair to buy if sweat, rain and a dropped case are part of your week.',
+    overview: [
+      'Durability is the design brief. The earbuds are IP68 and the case is IP54, and Jabra claims MIL-STD-810H testing, which is the standard used for military equipment rather than a marketing label. The ShakeGrip coating is there to keep the buds seated when the ears are wet.',
+      'The audio hardware is smaller than the Elite 10: 6 mm speakers rather than 10 mm, in a sealed design with Adaptive Hybrid ANC and HearThrough. Six microphones handle calls, and multipoint is supported.',
+      'Battery life is the other reason to choose them: 14 hours with ANC off, 8 with it on, and 56 or 32 hours with the case. Every figure comes from Jabra’s own technical specification sheet, read in December 2026.',
+    ],
+    priceSection: {
+      heading: 'What to check before you buy the Elite 8 Active Gen 2',
+      paragraphs: [
+        'Check the rating you actually need. IP68 on the earbuds is a genuine step above splash resistance, but the case is only IP54, so it is the part that needs looking after in a gym bag.',
+        'Check the tip sizes in the box: Jabra ships three EarGel sizes with this model and four with the Elite 10, so a buyer who needs the largest or smallest seal has less choice here.',
+      ],
+    },
+    keyFacts: [
+      { term: 'Speakers', detail: '6 mm' },
+      { term: 'Battery', detail: '14 hours ANC off, 8 hours ANC on' },
+      { term: 'With the case', detail: '56 hours ANC off, 32 hours ANC on' },
+      { term: 'Rating', detail: 'IP68 buds, IP54 case' },
+      { term: 'Durability', detail: 'MIL-STD-810H' },
+      { term: 'Microphones', detail: 'Six' },
+    ],
+    features: [
+      {
+        heading: 'What the Elite 8 Active Gen 2 is built around',
+        title: 'An IP68 rating and MIL-STD-810H testing',
+        body: 'The earbuds are rated IP68 and Jabra states MIL-STD-810H durability, while the case stays at IP54, which is splash resistance rather than immersion protection.',
+      },
+      {
+        heading: 'What the Elite 8 Active Gen 2 is built around',
+        title: 'Battery life for a week of training',
+        body: 'Fourteen hours per charge with ANC off, eight with it on, and 56 or 32 hours with the case. Five minutes gives an hour of playback.',
+      },
+      {
+        heading: 'What the Elite 8 Active Gen 2 is built around',
+        title: 'Adaptive hybrid ANC in a sealed fit',
+        body: 'A 6 mm sealed design with Adaptive Hybrid ANC and HearThrough, which seals better than a semi-open bud and gives up some of its comfort over long sessions.',
+      },
+    ],
+    buyers: {
+      heading: 'Who should buy the Elite 8 Active Gen 2, and who should skip it',
+      should: [
+        'You train hard, sweat heavily and want buds rated for immersion.',
+        'You want long battery life between charges.',
+        'You want ANC from a sealed fit rather than a semi-open one.',
+      ],
+      skip: [
+        'You want the biggest drivers and the smart case — that is the Elite 10 Gen 2.',
+        'You want LDAC or aptX; the codecs here are AAC and SBC.',
+        'You need the charging case to be waterproof as well.',
+      ],
+    },
+    pros: {
+      heading: 'Pros and cons of the Elite 8 Active Gen 2',
+      pros: [
+        'IP68 earbuds and a MIL-STD-810H claim behind the build.',
+        '14 hours per charge with ANC off.',
+        'Up to 32 hours of ANC listening with the case.',
+        'Six microphones and multipoint.',
+      ],
+      cons: [
+        'The case is only IP54.',
+        '6 mm speakers are smaller than the Elite 10 Gen 2’s 10 mm units.',
+        'Sealed tips can feel tight over a long day.',
+      ],
+    },
+    buyingTips: {
+      heading: 'Buying tips for the Elite 8 Active Gen 2',
+      paragraphs: [
+        'Pick these for the rating, not the numbers. If your headphones live in a gym bag and end up wet, IP68 on the buds is the specification that matters most in this class.',
+        'If instead you mostly sit on calls and flights, the Elite 10 Gen 2 is the better fit: larger speakers, a smarter case and a semi-open shape that is easier to wear for hours.',
+      ],
+    },
+    faqs: [
+      {
+        question: 'Are the Jabra Elite 8 Active Gen 2 waterproof?',
+        answer: 'The earbuds are IP68, which covers dust and immersion in water. The charging case is IP54, so it is splash-resistant only.',
+      },
+      {
+        question: 'How long do the Elite 8 Active Gen 2 last with ANC on?',
+        answer: 'Eight hours on the earbuds and 32 hours with the case, according to Jabra’s technical specification sheet.',
+      },
+      {
+        question: 'Do the Elite 8 Active Gen 2 support LDAC?',
+        answer: 'No. Jabra lists AAC and SBC for the earbuds, with LC3 available through the smart case.',
+      },
+      {
+        question: 'What is MIL-STD-810H?',
+        answer: 'It is a US military test standard for environmental durability, and Jabra states that this model has been tested to it. It is not a warranty against damage.',
+      },
+    ],
+    links: [
+      {
+        label: 'Jabra Elite 10 Gen 2',
+        description: 'Larger speakers and a case that works as an audio transmitter.',
+        href: '/quick-look/jabra-elite-10-gen-2',
+      },
+      {
+        label: 'Audio and wearables',
+        description: 'Every headphone, earbud and wearable in the shop.',
+        href: '/shop/audio-wearables',
+      },
+      { label: 'All Quick Look pages', description: 'Spec sheets for the rest of the catalogue.', href: '/quick-look' },
+    ],
+  },
+  'shokz-openrun-pro-2': {
+    productName: 'Shokz OpenRun Pro 2',
+    heading: 'Shokz OpenRun Pro 2 specs, features and buying guide',
+    lead: 'The Shokz OpenRun Pro 2 is an open-ear sports headphone that sits on the bone in front of the ear instead of inside it, and this version adds a second driver that moves air as well. It is for runners and cyclists who need to hear traffic, not for anyone who wants a quiet plane.',
+    overview: [
+      'The change in this model is the DualPitch arrangement: a bone-conduction driver carries the detail, and a decoupled air-conduction driver adds the low end that bone conduction alone struggles with. Shokz also keeps a Classic mode that switches back to the bone-conduction driver by itself, which is useful when you want the older, more private sound.',
+      'The rest is built for sport. It weighs 30.3 g, is rated IP55 for sweat and rain, runs up to 12 hours and gets 2.5 hours of music from a five-minute charge. The ears stay open, so there is no noise cancellation and no transparency mode, because nothing is blocking them in the first place.',
+      'Every figure here comes from Shokz’s own product page and specification sheet. We have not tested the headphone, so the notes on sound describe the design rather than a measurement.',
+    ],
+    priceSection: {
+      heading: 'What to check before you buy the OpenRun Pro 2',
+      paragraphs: [
+        'Check whether you are looking at the standard model or the Mini: Shokz sells an S821 Mini with a smaller band for narrower heads, and the listings look almost identical apart from the size in the name.',
+        'Check the rating against how you train. IP55 covers sweat and rain, not swimming and not a shower, so a pool session is outside what Shokz states for this headphone.',
+      ],
+    },
+    keyFacts: [
+      { term: 'Design', detail: 'Open-ear, bone conduction plus air conduction' },
+      { term: 'Playback', detail: 'Up to 12 hours' },
+      { term: 'Weight', detail: '30.3 g, plus or minus 0.5 g' },
+      { term: 'Rating', detail: 'IP55' },
+      { term: 'Bluetooth', detail: 'Version 5.3 with multipoint' },
+      { term: 'Codec', detail: 'SBC' },
+    ],
+    features: [
+      {
+        heading: 'What the OpenRun Pro 2 is built around',
+        title: 'Two drivers instead of one',
+        body: 'The DualPitch design pairs a bone-conduction driver with a decoupled air-conduction driver, and Shokz keeps a Classic mode that falls back to the bone-conduction driver alone.',
+      },
+      {
+        heading: 'What the OpenRun Pro 2 is built around',
+        title: 'An open ear by design',
+        body: 'Nothing enters the ear canal, so traffic, a coach and a running partner stay audible. The trade is that there is no noise cancellation and no transparency mode, because the ears are never closed.',
+      },
+      {
+        heading: 'What the OpenRun Pro 2 is built around',
+        title: 'Sport-length battery and a fast top-up',
+        body: 'Up to 12 hours on a charge, 60 minutes for a full one and 2.5 hours of music from five minutes on USB-C.',
+      },
+    ],
+    buyers: {
+      heading: 'Who should buy the OpenRun Pro 2, and who should skip it',
+      should: [
+        'You run, ride or walk on roads and want your ears open.',
+        'You want a headphone that stays put without pressing into the ear canal.',
+        'You need sweat and rain resistance rather than full waterproofing.',
+      ],
+      skip: [
+        'You want noise cancellation for a flight, a train or a noisy office.',
+        'You swim or shower with your headphones.',
+        'You want aptX or LDAC — the codec is SBC only.',
+      ],
+    },
+    pros: {
+      heading: 'Pros and cons of the OpenRun Pro 2',
+      pros: [
+        'The ears stay open, which is the whole point outdoors.',
+        'DualPitch adds low end that bone conduction alone does not deliver.',
+        'Up to 12 hours, with 2.5 hours from a five-minute charge.',
+        '30.3 g, and IP55 for sweat and rain.',
+      ],
+      cons: [
+        'No noise cancellation and no transparency mode.',
+        'IP55 is not a swimming or showering rating.',
+        'SBC is the only codec listed.',
+        'Bone conduction leaks some sound to people standing close by, which the maker acknowledges by offering the Classic mode.',
+      ],
+    },
+    buyingTips: {
+      heading: 'Buying tips for the OpenRun Pro 2',
+      paragraphs: [
+        'Measure the fit before you order. The band sits behind the head and around the ears, and Shokz publishes a Mini version for a reason: the wrong size is the difference between a headphone you forget and one that bounces.',
+        'Try the Classic mode before deciding the headphone is too quiet outdoors. The air-conduction driver is the part that adds weight to the sound, and switching it off is also the way to keep the audio more private on a quiet street.',
+      ],
+    },
+    faqs: [
+      {
+        question: 'Does the OpenRun Pro 2 have noise cancellation?',
+        answer: 'No. The design leaves the ear canal open and Shokz lists no noise cancellation and no transparency mode.',
+      },
+      {
+        question: 'Can you swim in the OpenRun Pro 2?',
+        answer: 'Shokz rates it IP55, which covers sweat and rain. That is not a swimming or showering rating.',
+      },
+      {
+        question: 'How long does the OpenRun Pro 2 take to charge?',
+        answer: 'About 60 minutes for a full charge, or five minutes for 2.5 hours of music.',
+      },
+      {
+        question: 'Does bone conduction leak sound to other people?',
+        answer: 'Some sound is audible to anyone standing very close. The Classic mode, which uses the bone-conduction driver alone, is the mode that reduces how much of the music escapes.',
+      },
+    ],
+    links: [
+      {
+        label: 'Shokz OpenFit 2',
+        description: 'The same open-ear idea as true wireless earbuds with a charging case.',
+        href: '/quick-look/shokz-openfit-2',
+      },
+      {
+        label: 'Audio and wearables',
+        description: 'Every headphone, earbud and wearable in the shop.',
+        href: '/shop/audio-wearables',
+      },
+      { label: 'All Quick Look pages', description: 'Spec sheets for the rest of the catalogue.', href: '/quick-look' },
+    ],
+  },
+  'shokz-openfit-2': {
+    productName: 'Shokz OpenFit 2',
+    heading: 'Shokz OpenFit 2 specs, features and buying guide',
+    lead: 'The Shokz OpenFit 2 is a pair of open-ear true wireless earbuds that hook over the ear and rest outside the canal instead of sealing inside it. With 11 hours per charge, 48 hours with the case and an IP55 rating, they suit all-day wear and training where you still want to hear the room.',
+    overview: [
+      'OpenFit 2 uses Shokz’s DualBoost arrangement: an 11 by 21 mm dynamic driver for the low end, plus a separate high-frequency unit, both aimed at an ear that is not sealed. That is a different acoustic problem from a sealed earbud, and it is why the buds are shaped as hooks rather than plugs.',
+      'The practical side is generous. Each earbud weighs 9.4 g, runs 11 hours, and the case takes the total to 48 hours. Ten minutes in the case gives two hours of playback. The buds are IP55 and the case is not rated waterproof, so the case stays out of the rain even when the buds do not have to.',
+      'The specifications here come from Shokz’s own pages. The US product page does not list codecs, so the SBC and AAC line comes from Shokz’s regional specification sheet, and this page says so rather than guessing.',
+    ],
+    priceSection: {
+      heading: 'What to check before you buy the OpenFit 2',
+      paragraphs: [
+        'Check which model the listing sells. Shokz also sells an OpenFit 2+, and Dolby Audio and wireless charging belong to that model rather than this one, so a listing that advertises either is describing a different product.',
+        'Check what you expect from the fit. These hook over the ear and sit outside the canal, which is comfortable for long wear and useless for blocking noise: there is no ANC here.',
+      ],
+    },
+    keyFacts: [
+      { term: 'Design', detail: 'Open-ear true wireless, hooks over the ear' },
+      { term: 'Driver', detail: '11 by 21 mm dynamic driver plus a high-frequency unit' },
+      { term: 'Battery', detail: '11 hours, 48 hours with the case' },
+      { term: 'Weight', detail: '9.4 g per earbud' },
+      { term: 'Rating', detail: 'IP55 earbuds; case not waterproof' },
+      { term: 'Bluetooth', detail: 'Version 5.4 with multipoint' },
+    ],
+    features: [
+      {
+        heading: 'What the OpenFit 2 is built around',
+        title: 'A dual-driver open-ear design',
+        body: 'An 11 by 21 mm dynamic driver handles the low end while a separate high-frequency unit covers the rest, and neither seals the ear canal.',
+      },
+      {
+        heading: 'What the OpenFit 2 is built around',
+        title: 'Battery that covers a week of commutes',
+        body: 'Eleven hours in the buds and 48 hours with the case, with a ten-minute top-up giving two hours. The earbuds charge inside the case over USB-C.',
+      },
+      {
+        heading: 'What the OpenFit 2 is built around',
+        title: 'Buttons, not touch panels',
+        body: 'Each earbud carries a physical multifunction button, which is easier to use with wet or gloved fingers than a touch surface.',
+      },
+    ],
+    buyers: {
+      heading: 'Who should buy the OpenFit 2, and who should skip it',
+      should: [
+        'You want open-ear earbuds for long wear without something in the canal.',
+        'You want a case that carries days of playback.',
+        'You want physical buttons rather than touch controls.',
+      ],
+      skip: [
+        'You want noise cancellation for flights or an open office.',
+        'You need the case to survive rain as well as the buds.',
+        'You want Dolby Audio or wireless charging — those are OpenFit 2+ features.',
+      ],
+    },
+    pros: {
+      heading: 'Pros and cons of the OpenFit 2',
+      pros: [
+        '11 hours per charge and 48 hours with the case.',
+        'IP55 earbuds with physical buttons.',
+        'Bluetooth 5.4 with multipoint.',
+        'The canal stays clear, so ambient sound is never blocked.',
+      ],
+      cons: [
+        'No ANC and no transparency mode.',
+        'The case carries no waterproof rating.',
+        'The US page states no codecs or frequency response, so those rows lean on the regional sheet or stay empty.',
+      ],
+    },
+    buyingTips: {
+      heading: 'Buying tips for the OpenFit 2',
+      paragraphs: [
+        'Decide what the open ear is for. If it is for running and cycling, the hook shape and the physical buttons matter more than any spec; if it is for a quiet office, an open-ear bud deliberately lets the office in and a sealed earbud is the better tool.',
+        'Check the model name against the feature you want. The OpenFit 2+ adds Dolby Audio and wireless charging, and it is easy to buy the wrong one when both listings sit on the same page.',
+      ],
+    },
+    faqs: [
+      {
+        question: 'Do the Shokz OpenFit 2 have noise cancellation?',
+        answer: 'No. They are open-ear earbuds that leave the canal clear, and Shokz lists no ANC or transparency mode for them.',
+      },
+      {
+        question: 'How long do the OpenFit 2 last on a charge?',
+        answer: 'Up to 11 hours on the earbuds and up to 48 hours with the charging case. Ten minutes in the case gives about two hours of playback.',
+      },
+      {
+        question: 'Are the OpenFit 2 waterproof?',
+        answer: 'The earbuds are IP55, which covers sweat and rain. Shokz states that the charging case is not waterproof.',
+      },
+      {
+        question: 'Do the OpenFit 2 charge wirelessly?',
+        answer: 'Not on this model: wireless charging and Dolby Audio are features of the OpenFit 2+.',
+      },
+    ],
+    links: [
+      {
+        label: 'Shokz OpenRun Pro 2',
+        description: 'A bone-conduction sports headphone for running and cycling.',
+        href: '/quick-look/shokz-openrun-pro-2',
+      },
+      {
+        label: 'Audio and wearables',
+        description: 'Every headphone, earbud and wearable in the shop.',
+        href: '/shop/audio-wearables',
+      },
+      { label: 'All Quick Look pages', description: 'Spec sheets for the rest of the catalogue.', href: '/quick-look' },
+    ],
+  },
   'sennheiser-hd-560s': {
     productName: 'Sennheiser HD 560S',
     heading: 'Sennheiser HD 560S specs, features and buying guide',
