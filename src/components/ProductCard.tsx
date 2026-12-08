@@ -7,6 +7,8 @@ import type { Product } from '@/data/products'
 import { formatUSD } from '@/data/products'
 import { productImageAlt } from '@/lib/imageAlt'
 import RatingStars from './RatingStars'
+import AffiliateButton from './AffiliateButton'
+import { affiliateDisclosure, getAffiliateLink } from '@/data/affiliate-links'
 import { useCart } from '@/context/useCart'
 import { track, pixelFor } from '@/lib/tracking'
 import { responsiveSrcset } from '@/lib/images'
@@ -69,6 +71,11 @@ export default function ProductCard({ product, onAddToCart }: ProductCardProps) 
   // The label must name the destination: these links leave the site for
   // Amazon, so "Buy Now" alone would hide where the purchase happens.
   const buyNowLabel = product.buyUrl ? 'Buy on Amazon ↗' : 'Add to list'
+
+  // The card's buy slot follows the same order as the detail page: a link from
+  // src/data/affiliate-links.ts first, then the product's own buyUrl, then the
+  // existing cart fallback. With no entry nothing changes at all.
+  const affiliate = getAffiliateLink(product.slug)
 
   const trackAffiliate = () => {
     track('affiliate_click', undefined, {
@@ -152,7 +159,9 @@ export default function ProductCard({ product, onAddToCart }: ProductCardProps) 
           >
             Add to Cart
           </button>
-          {product.buyUrl ? (
+          {affiliate ? (
+            <AffiliateButton slug={product.slug} className="buy-now" showDisclosure={false} />
+          ) : product.buyUrl ? (
             <a
               href={product.buyUrl}
               target="_blank"
@@ -172,6 +181,11 @@ export default function ProductCard({ product, onAddToCart }: ProductCardProps) 
             </button>
           )}
         </div>
+        {/* The commission line sits outside the flex row so the two buttons keep
+            their widths; it renders only alongside the button above. */}
+        {affiliate && (
+          <p className="product-disclosure">{affiliateDisclosure(affiliate.merchant)}</p>
+        )}
       </div>
     </article>
   )

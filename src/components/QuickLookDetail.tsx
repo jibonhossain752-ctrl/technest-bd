@@ -5,6 +5,8 @@ import type { Product } from '@/data/products'
 import type { QuickLookEntry, QuickLookModelPrice, QuickLookVariant } from '@/data/quick-look'
 import { AFFILIATE_LINK_ATTRS, SITE } from '@/lib/site'
 import TrackedAffiliateLink from './TrackedAffiliateLink'
+import AffiliateButton from './AffiliateButton'
+import { getAffiliateLink } from '@/data/affiliate-links'
 import QuickLookGallery from './QuickLookGallery'
 
 interface QuickLookDetailProps {
@@ -196,6 +198,11 @@ export default function QuickLookDetail({
   // live price surface. A normal priced page may carry both — owner decision,
   // 2026-10-21.
   const buyUrl = entry.informational ? null : product.buyUrl
+  // A link added to src/data/affiliate-links.ts for this slug takes the same
+  // slot as the Amazon row, so the page never shows two outbound buttons. An
+  // informational entry keeps its no-purchase-path design: the slot there is a
+  // plain note, not a CTA, so no link is ever looked up for it.
+  const affiliateLink = entry.informational ? undefined : getAffiliateLink(product.slug)
 
   return (
     <article className="container ql-detail">
@@ -450,7 +457,17 @@ export default function QuickLookDetail({
 
           {/* Buy row — only where the page has an Amazon link. Full width, one
               button, the required Associates line beneath it. */}
-          {buyUrl && (
+          {affiliateLink && (
+            <div className="ql-buy-row">
+              <AffiliateButton
+                slug={product.slug}
+                className="btn btn-accent ql-buy-btn"
+                disclosureClassName="ql-disclosure"
+              />
+            </div>
+          )}
+
+          {buyUrl && !affiliateLink && (
             <div className="ql-buy-row">
               <TrackedAffiliateLink
                 href={buyUrl}

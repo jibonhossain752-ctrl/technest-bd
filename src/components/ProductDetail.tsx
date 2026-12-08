@@ -8,6 +8,8 @@ import { SITE } from '@/lib/site'
 import { productImageAlt } from '@/lib/imageAlt'
 import { responsiveSrcset } from '@/lib/images'
 import RatingStars from './RatingStars'
+import AffiliateButton from './AffiliateButton'
+import { getAffiliateLink } from '@/data/affiliate-links'
 import { useCart } from '@/context/useCart'
 import { track, pixelFor } from '@/lib/tracking'
 
@@ -27,7 +29,19 @@ export default function AddToCartButton({ product }: { product: Product }) {
     router.push('/checkout')
   }
 
-  const buyNowButton = product.buyUrl ? (
+  // An entry in src/data/affiliate-links.ts takes the primary CTA slot, so a
+  // product never shows two buttons to the same store. With no entry the page
+  // renders exactly as it did before — the product's own buyUrl, or the
+  // cart fallback when it has none.
+  const affiliate = getAffiliateLink(product.slug)
+
+  const buyNowButton = affiliate ? (
+    <AffiliateButton
+      slug={product.slug}
+      className="btn btn-accent buy-now"
+      disclosureClassName="product-disclosure"
+    />
+  ) : product.buyUrl ? (
     <a
       href={product.buyUrl}
       target="_blank"
@@ -83,7 +97,7 @@ export default function AddToCartButton({ product }: { product: Product }) {
       >
         Add to Cart
       </button>
-      {product.buyUrl ? (
+      {product.buyUrl && !affiliate ? (
         <p className="product-disclosure">
           {SITE.amazonDisclosure} The button above opens the Amazon listing,
           where payment, delivery and returns are handled.
