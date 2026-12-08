@@ -97,6 +97,546 @@ export interface QuickLookGuide {
 }
 
 export const QUICK_LOOK_GUIDES: Record<string, QuickLookGuide> = {
+  'sennheiser-hd-560s': {
+    productName: 'Sennheiser HD 560S',
+    heading: 'Sennheiser HD 560S specs, features and buying guide',
+    lead: 'The Sennheiser HD 560S is a wired, open-back headphone rated at 120 Ω, with angled transducers and a detachable 1.8 m cable. It sits between a phone-friendly headphone and a full 300 Ω desktop model, and it suits a desk listener who wants an open, uncongested sound without buying an amplifier first.',
+    overview: [
+      'The HD 560S is defined by two choices. The ear cups are open-back, so the drivers breathe and the sound sits further from the ears than in a closed headphone. And the load is 120 Ω, half the impedance of Sennheiser’s HD 660S2, which is why it appears on desks that use a laptop, an interface or a small amplifier rather than a separate headphone rig.',
+      'Sennheiser names the angled E.A.R. transducers and the polymer-blend membrane as the engineering behind it, and rates the headphone from 6 Hz to 38,000 Hz at 110 dB (1 kHz, 1 Vrms). The cable detaches, and a 3.5 to 6.3 mm adapter is included for a bigger jack.',
+      'The figures here come from Sennheiser’s own product page, read in December 2026. We do not measure headphones, so the description of sound is the design intent rather than a lab result.',
+    ],
+    priceSection: {
+      heading: 'What to check before you buy the HD 560S',
+      paragraphs: [
+        'Check the source you will plug it into. A 120 Ω open-back headphone is comfortable on a laptop or an audio interface, but a phone dongle will run out of volume before it runs out of headphone. If you only listen on a phone, look at a lower-impedance model.',
+        'Check that the adapter is in the box. Sennheiser includes a screw-on 6.3 mm adapter for the 3.5 mm plug, and a listing that has lost it will need a replacement before the headphone fits a desktop amplifier.',
+      ],
+    },
+    keyFacts: [
+      { term: 'Design', detail: 'Open-back, over-ear, wired' },
+      { term: 'Impedance', detail: '120 Ω' },
+      { term: 'Frequency response', detail: '6 Hz to 38,000 Hz' },
+      { term: 'Sensitivity', detail: '110 dB (1 kHz, 1 Vrms)' },
+      { term: 'Weight', detail: '280 g' },
+      { term: 'Cable', detail: 'Detachable 1.8 m with a 3.5 mm plug' },
+    ],
+    features: [
+      {
+        heading: 'What the HD 560S is built around',
+        title: 'Angled transducers in open-back cups',
+        body: 'Sennheiser mounts the transducers at an angle inside open ear cups, and pairs them with a polymer-blend membrane. The open back means the headphone does not isolate: it is built for a quiet room.',
+      },
+      {
+        heading: 'What the HD 560S is built around',
+        title: 'A 120 Ω load',
+        body: 'Half the impedance of the HD 660S2, which is the reason this model is often chosen for a laptop or an interface rather than a dedicated headphone amplifier.',
+      },
+      {
+        heading: 'What the HD 560S is built around',
+        title: 'A cable you can replace',
+        body: 'The 1.8 m cable detaches at the ear cup and ends in a 3.5 mm plug, with a screw-on 6.3 mm adapter in the box.',
+      },
+    ],
+    buyers: {
+      heading: 'Who should buy the HD 560S, and who should skip it',
+      should: [
+        'You listen at a desk in a quiet room and want an open-back headphone.',
+        'Your source is a laptop, an interface or a small amplifier rather than a phone dongle.',
+        'You want a replaceable cable and a 6.3 mm adapter in the box.',
+      ],
+      skip: [
+        'You need isolation, Bluetooth, a microphone or noise cancellation.',
+        'You listen on a phone as your only source.',
+        'You need a published driver diameter before buying — Sennheiser does not state one.',
+      ],
+    },
+    pros: {
+      heading: 'Pros and cons of the HD 560S',
+      pros: [
+        '120 Ω is easier to drive than a 300 Ω desktop headphone.',
+        'Detachable cable with a 6.3 mm adapter included.',
+        'A wide published bandwidth of 6 Hz to 38,000 Hz.',
+        '280 g and open-back cups that stay cooler than a closed design.',
+      ],
+      cons: [
+        'No microphone, no Bluetooth and no noise cancellation.',
+        'Open-back cups leak sound both ways.',
+        'Sennheiser does not publish the driver diameter or the weight with the cable.',
+      ],
+    },
+    buyingTips: {
+      heading: 'Buying tips for the HD 560S',
+      paragraphs: [
+        'Work out your source first. The HD 560S is the sensible Sennheiser open-back for a laptop or an interface; the HD 660S2 is the one to choose if you already own an amplifier with voltage headroom.',
+        'Then decide whether the open back is acceptable. If other people share the room, or you record with a microphone nearby, a closed headphone is the better tool and this one will leak into both.',
+      ],
+    },
+    faqs: [
+      {
+        question: 'Is the HD 560S easy to drive from a laptop?',
+        answer: 'Sennheiser rates it at 120 Ω with 110 dB sensitivity at 1 Vrms, which is a load a laptop headphone jack can usually handle at a sensible volume. A phone dongle has less headroom.',
+      },
+      {
+        question: 'Does the HD 560S come with a detachable cable?',
+        answer: 'Yes. The 1.8 m cable detaches, and a screw-on 6.3 mm adapter is included for a larger jack.',
+      },
+      {
+        question: 'Does the HD 560S have noise cancellation?',
+        answer: 'No. It is a passive wired headphone, and its open-back cups let room noise in.',
+      },
+      {
+        question: 'What is the HD 560S driver size?',
+        answer: 'Sennheiser’s product page does not state the driver diameter, so this page leaves it out rather than quoting a figure the manufacturer does not publish.',
+      },
+    ],
+    links: [
+      {
+        label: 'Sennheiser HD 660S2',
+        description: 'The 300 Ω, balanced-cable step up for a dedicated amplifier.',
+        href: '/quick-look/sennheiser-hd-660s2',
+      },
+      {
+        label: 'Audio and wearables',
+        description: 'Every headphone, earbud and wearable in the shop.',
+        href: '/shop/audio-wearables',
+      },
+      { label: 'All Quick Look pages', description: 'Spec sheets for the rest of the catalogue.', href: '/quick-look' },
+    ],
+  },
+  'beyerdynamic-dt-990-pro': {
+    productName: 'Beyerdynamic DT 990 PRO',
+    heading: 'Beyerdynamic DT 990 PRO specs, features and buying guide',
+    lead: 'The Beyerdynamic DT 990 PRO is an open-back studio headphone with replaceable velour ear pads, a long 3 m cable and a published impedance of 250 Ω in the version most listings sell. It suits a mixing desk, a home studio and anyone who wants an open, detailed headphone that a desktop amplifier can drive.',
+    overview: [
+      'This is a tool rather than a travel product. The ear pads are velour and replaceable, the headband is spring steel, and the cable is 3 m long because it is meant to reach across a desk or a console. Beyerdynamic lists a 250 Ω version with a coiled cable and an 80 Ω version with a straight one.',
+      'The open-back cups are the other defining choice. They let the driver breathe, which is what gives this headphone its reputation for space, and they also mean it is the wrong headphone next to an open microphone, in a shared room or on a train.',
+      'Specifications here are from Beyerdynamic’s own product page and technical-data table. Where the manufacturer does not state a figure — box contents, for example — this page does not supply one.',
+    ],
+    priceSection: {
+      heading: 'What to check before you buy the DT 990 PRO',
+      paragraphs: [
+        'Check the impedance on the listing. Beyerdynamic publishes a 250 Ω version with a coiled 3 m cable and an 80 Ω version with a straight 3 m cable, and they are different products with different amplifier needs even though the photos look alike.',
+        'Check the condition too: these are sold as studio tools, and the ear pads and headband padding are consumables that Beyerdynamic designs to be replaced. A used pair with flattened velour is still usable, but the pads are part of the sound.',
+      ],
+    },
+    keyFacts: [
+      { term: 'Design', detail: 'Open-back, over-ear, wired' },
+      { term: 'Impedance', detail: '250 Ω, or 80 Ω in the other version' },
+      { term: 'Frequency response', detail: '5 Hz to 35,000 Hz' },
+      { term: 'Nominal SPL', detail: '96 dB' },
+      { term: 'Weight', detail: '250 g without cable, 375 g with it' },
+      { term: 'Cable', detail: '3 m coiled on the 250 Ω model, fixed' },
+    ],
+    features: [
+      {
+        heading: 'What the DT 990 PRO is built around',
+        title: 'Open-back cups and velour pads',
+        body: 'The open-back design keeps the driver ventilated and gives the headphone its sense of space. The velour ear pads are replaceable, and the spring-steel headband is built to take a working life.',
+      },
+      {
+        heading: 'What the DT 990 PRO is built around',
+        title: 'A long cable, fixed at the ear cup',
+        body: 'The 250 Ω model comes with a coiled 3 m cable and the 80 Ω model with a straight 3 m cable. Neither detaches, so a damaged lead needs a repair rather than a swap.',
+      },
+      {
+        heading: 'What the DT 990 PRO is built around',
+        title: 'A 250 Ω load for desk gear',
+        body: 'At 250 Ω with a nominal 96 dB, the headphone expects an amplifier or an interface. A phone jack will run out of volume long before this headphone is comfortable.',
+      },
+    ],
+    buyers: {
+      heading: 'Who should buy the DT 990 PRO, and who should skip it',
+      should: [
+        'You mix or listen at a desk with an audio interface or amplifier.',
+        'You want a headphone with replaceable pads and a long cable.',
+        'You are happy for sound to leak in both directions.',
+      ],
+      skip: [
+        'You record with a microphone nearby — open-back cups bleed into a take.',
+        'You need Bluetooth, a microphone or noise cancellation.',
+        'You want a detachable cable; the lead is fixed.',
+      ],
+    },
+    pros: {
+      heading: 'Pros and cons of the DT 990 PRO',
+      pros: [
+        'Replaceable velour ear pads and a spring-steel headband.',
+        'A 3 m cable that reaches across a desk or console.',
+        'A published 5 Hz to 35,000 Hz response.',
+        'Two impedance versions, so you can match your amplifier.',
+      ],
+      cons: [
+        'The cable is fixed and cannot be swapped.',
+        'Open-back cups leak sound outwards and let room noise in.',
+        '250 Ω needs a real amplifier; 96 dB nominal SPL is not a loud headphone.',
+        'Beyerdynamic’s technical table does not list the box contents.',
+      ],
+    },
+    buyingTips: {
+      heading: 'Buying tips for the DT 990 PRO',
+      paragraphs: [
+        'Match the impedance to your amplifier. If you have an interface or a headphone amplifier with a 6.35 mm output, the 250 Ω version is the natural match; the 80 Ω version exists for sources with less voltage on tap.',
+        'Budget for pads at some point. They are replaceable by design and they wear: the velour flattens, and a fresh set is the difference between a comfortable headphone and a clamp on the head.',
+      ],
+    },
+    faqs: [
+      {
+        question: 'Is the DT 990 PRO 250 Ω hard to drive?',
+        answer: 'It needs more voltage than a phone jack provides. Beyerdynamic quotes a nominal 96 dB SPL at 250 Ω, so it belongs on an audio interface, an amplifier or a desktop output with headroom.',
+      },
+      {
+        question: 'Does the DT 990 PRO have a detachable cable?',
+        answer: 'No. The 3 m cable is fixed and enters one ear cup; only the ear pads and headband padding are made to be replaced.',
+      },
+      {
+        question: 'Can the DT 990 PRO be used for recording vocals?',
+        answer: 'It is open-back, so it leaks sound outwards into a nearby microphone. A closed-back headphone is the better choice for tracking.',
+      },
+      {
+        question: 'What is in the box with the DT 990 PRO?',
+        answer: 'Beyerdynamic’s technical-data table does not list the box contents, so this page does not make a claim about them. The known extras are the 3.5 mm plug with a screw-on 6.35 mm adapter.',
+      },
+    ],
+    links: [
+      {
+        label: 'Beyerdynamic DT 770 PRO X',
+        description: 'The closed-back alternative for recording and quieter rooms.',
+        href: '/quick-look/beyerdynamic-dt-770-pro-x',
+      },
+      {
+        label: 'Audio and wearables',
+        description: 'Every headphone, earbud and wearable in the shop.',
+        href: '/shop/audio-wearables',
+      },
+      { label: 'All Quick Look pages', description: 'Spec sheets for the rest of the catalogue.', href: '/quick-look' },
+    ],
+  },
+  'beyerdynamic-dt-770-pro-x': {
+    productName: 'Beyerdynamic DT 770 PRO X',
+    heading: 'Beyerdynamic DT 770 PRO X specs, features and buying guide',
+    lead: 'The Beyerdynamic DT 770 PRO X is a closed-back studio headphone built on the 48 Ω STELLAR.45 driver, with a 3 m cable that detaches through a lockable mini-XLR socket. It suits recording, editing and quiet-room listening where an open-back headphone would leak.',
+    overview: [
+      'The PRO X is the modern version of a studio standard. Beyerdynamic uses its STELLAR.45 driver at 48 Ω, which is low enough for a laptop or an interface to drive, and it rates the headphone from 5 Hz to 40,000 Hz. The cable detaches at the ear cup through a lockable 3-pin mini-XLR, which is the repair-friendly change from the older fixed cable.',
+      'Closed-back cups are the reason to choose this over the DT 990 PRO. They keep sound in, which matters when a microphone is open, and they keep some room noise out, though closed-back is not the same thing as noise cancellation: there is no ANC, no Bluetooth and no microphone here.',
+      'The specifications on this page come from Beyerdynamic’s own product page. This model began as a 100-year limited edition and is now sold as the standard DT 770 PRO X, so the packaging wording varies by stock.',
+    ],
+    priceSection: {
+      heading: 'What to check before you buy the DT 770 PRO X',
+      paragraphs: [
+        'Check the cable in the box. Beyerdynamic ships a 3 m straight cable with a lockable mini-XLR connector and a screw-on 6.35 mm adapter, and a listing that shows a different cable is describing a different bundle.',
+        'Check the model name as well. Beyerdynamic sells several DT 770 variants with different impedances and cables, and the PRO X is the one with the 48 Ω STELLAR.45 driver and the detachable lead.',
+      ],
+    },
+    keyFacts: [
+      { term: 'Design', detail: 'Closed-back, over-ear, wired' },
+      { term: 'Driver', detail: 'STELLAR.45 dynamic driver, 48 Ω' },
+      { term: 'Frequency response', detail: '5 Hz to 40,000 Hz' },
+      { term: 'Weight', detail: '305 g without cable' },
+      { term: 'Cable', detail: '3 m straight, detachable mini-XLR' },
+      { term: 'Connector', detail: 'Gold-plated 3.5 mm with a screw-on 6.35 mm adapter' },
+    ],
+    features: [
+      {
+        heading: 'What the DT 770 PRO X is built around',
+        title: 'The STELLAR.45 driver at 48 Ω',
+        body: 'Beyerdynamic’s 48 Ω driver is the easiest of its studio drivers to drive, and the published response runs from 5 Hz to 40,000 Hz at 98 dB per mW.',
+      },
+      {
+        heading: 'What the DT 770 PRO X is built around',
+        title: 'A cable you can replace',
+        body: 'The 3 m lead locks into a 3-pin mini-XLR socket at the ear cup, so a worn cable is a swap rather than a repair.',
+      },
+      {
+        heading: 'What the DT 770 PRO X is built around',
+        title: 'Closed-back cups for tracking',
+        body: 'Closed ear cups keep the sound in, which makes this the better Beyerdynamic for recording with an open microphone. It is not noise cancelling.',
+      },
+    ],
+    buyers: {
+      heading: 'Who should buy the DT 770 PRO X, and who should skip it',
+      should: [
+        'You record or edit and need a closed headphone that does not bleed into a microphone.',
+        'You want a detachable cable on a studio headphone.',
+        'Your source is a laptop, an interface or a small amplifier rather than a dedicated headphone rig.',
+      ],
+      skip: [
+        'You want active noise cancellation for a commute — this has none.',
+        'You need Bluetooth or a built-in microphone.',
+        'You want a short, portable cable; the lead is 3 m.',
+      ],
+    },
+    pros: {
+      heading: 'Pros and cons of the DT 770 PRO X',
+      pros: [
+        'A detachable mini-XLR cable, which the older DT 770 models do not have.',
+        '48 Ω is easier to drive than a 250 Ω studio headphone.',
+        'A 5 Hz to 40,000 Hz published response.',
+        'Closed-back cups suit recording and shared rooms.',
+      ],
+      cons: [
+        'No noise cancellation, no Bluetooth and no microphone.',
+        'The 3 m cable is long for walking around.',
+        'The limited-edition branding has ended, so box wording varies between batches.',
+      ],
+    },
+    buyingTips: {
+      heading: 'Buying tips for the DT 770 PRO X',
+      paragraphs: [
+        'Choose it for the environment, not the badge. If the headphone will sit next to an open microphone or in a shared room, the closed-back cups are the reason to pick this over the DT 990 PRO; if you only listen alone at a desk, the open-back model is the more comfortable choice for long sessions.',
+        'Check the amplifier requirements before you buy either model. The 48 Ω PRO X runs from modest sources, while the 250 Ω DT 990 PRO wants an amplifier with voltage headroom.',
+      ],
+    },
+    faqs: [
+      {
+        question: 'Is the DT 770 PRO X cable detachable?',
+        answer: 'Yes. It connects through a lockable 3-pin mini-XLR socket at the ear cup, and the supplied cable is 3 m long with a 3.5 mm plug and a screw-on 6.35 mm adapter.',
+      },
+      {
+        question: 'Does the DT 770 PRO X cancel noise?',
+        answer: 'No. The closed-back cups reduce some surrounding sound, but Beyerdynamic lists no active noise cancellation and no Bluetooth on this model.',
+      },
+      {
+        question: 'Can a laptop drive the DT 770 PRO X?',
+        answer: 'It is rated at 48 Ω with 98 dB per mW, which is a load a laptop output can usually drive to a comfortable level. A dedicated interface gives more headroom.',
+      },
+      {
+        question: 'Is the DT 770 PRO X still a limited edition?',
+        answer: 'It began as Beyerdynamic’s 100-year limited edition; the manufacturer now sells the same model as the standard DT 770 PRO X, so packaging wording depends on the batch.',
+      },
+    ],
+    links: [
+      {
+        label: 'Beyerdynamic DT 990 PRO',
+        description: 'The open-back studio alternative.',
+        href: '/quick-look/beyerdynamic-dt-990-pro',
+      },
+      {
+        label: 'Audio and wearables',
+        description: 'Every headphone, earbud and wearable in the shop.',
+        href: '/shop/audio-wearables',
+      },
+      { label: 'All Quick Look pages', description: 'Spec sheets for the rest of the catalogue.', href: '/quick-look' },
+    ],
+  },
+  'sennheiser-momentum-4-wireless': {
+    productName: 'Sennheiser MOMENTUM 4 Wireless',
+    heading: 'Sennheiser MOMENTUM 4 Wireless specs, features and buying guide',
+    lead: 'The Sennheiser MOMENTUM 4 Wireless is a closed over-ear headphone with a 42 mm transducer, adaptive noise cancellation, a Transparency mode and up to 60 hours of playback. It suits people who want one pair for a flight, a commute and a desk, and who would rather plug in a cable than deal with a flat battery on a long day.',
+    overview: [
+      'The two numbers that shape ownership are 42 mm and 60 hours. The driver is the same size class as a full-size home headphone rather than a travel-sized one, and Sennheiser rates playback at up to 60 hours with noise cancellation on, measured at mid volume on an iPhone. That is a headphone you can take on a week-long trip and charge once.',
+      'The rest of the package is built for travel: a carry case, a short USB-C cable, a 3.5 mm and 2.5 mm audio cable and an airplane adapter all ship in the box. The audio cable matters because the headphone also works passively, so a dead battery does not end the listening.',
+      'Every figure on this page comes from Sennheiser’s own product page. We have not measured this headphone, so the notes on noise cancellation and sound are what the hardware and the maker’s published data describe, not results from our own tests.',
+    ],
+    priceSection: {
+      heading: 'What to check before you buy the MOMENTUM 4 Wireless',
+      paragraphs: [
+        'Check the box contents against Sennheiser’s list: headphone, carry case, USB-C cable, 3.5/2.5 mm audio cable and airplane adapter. A listing that shows a different case or leaves out the audio cable is describing a different package from the one Sennheiser publishes.',
+        'Check the source of the sound as well. aptX and aptX Adaptive need a phone or transmitter that supports them; an iPhone does not, and falls back to AAC. The headphone still works, but the codec line in the spec table is not a promise about every phone.',
+        'Sennheiser lists five colourways, and the photos on a listing do not always match the finish being sold, so confirm the colour in the listing title rather than the gallery.',
+      ],
+    },
+    keyFacts: [
+      { term: 'Driver', detail: '42 mm dynamic transducer, closed over-ear' },
+      { term: 'Playback', detail: 'Up to 60 hours with noise cancellation on, mid volume on an iPhone' },
+      { term: 'Quick charge', detail: '5 minutes for up to 4 hours' },
+      { term: 'Codecs', detail: 'SBC, AAC, aptX and aptX Adaptive' },
+      { term: 'Impedance', detail: '470 Ω active, 60 Ω passive' },
+      { term: 'Wired use', detail: 'Included 3.5 mm and 2.5 mm audio cable' },
+    ],
+    features: [
+      {
+        heading: 'What the MOMENTUM 4 Wireless is built around',
+        title: 'A 42 mm transducer system',
+        body: 'Sennheiser fits a full-size 42 mm dynamic driver and rates the headphone from 6 Hz to 22 kHz. Sensitivity is quoted at 106 dB SPL at 1 kHz and 0 dB FS, which is a loud headphone on modest sources.',
+      },
+      {
+        heading: 'What the MOMENTUM 4 Wireless is built around',
+        title: 'Adaptive noise cancellation and Transparency',
+        body: 'Cancellation adapts to the surroundings rather than sitting at one fixed level, and the Transparency mode lets the room back in without taking the headphones off. Two MEMS microphones per side handle calls with beamforming.',
+      },
+      {
+        heading: 'What the MOMENTUM 4 Wireless is built around',
+        title: 'Battery life that outlasts a trip',
+        body: 'Up to 60 hours with cancellation on, roughly two hours for a full charge and five minutes for up to four hours of playback. The charge port is USB-C, so one cable covers the headphone and a laptop.',
+      },
+    ],
+    buyers: {
+      heading: 'Who should buy the MOMENTUM 4 Wireless, and who should skip it',
+      should: [
+        'You want one headphone for flights, trains and an open office.',
+        'You value a long battery over a folding hinge or a low weight.',
+        'You sometimes listen wired, or want music to keep playing after the battery runs down.',
+        'Your phone or transmitter supports aptX or aptX Adaptive and you want to use it.',
+      ],
+      skip: [
+        'You need a water-resistant headphone for sweaty training: Sennheiser states no rating.',
+        'You need a stated weight before buying — the product page does not publish one.',
+        'You want the lightest possible travel case; this is a full-size over-ear design.',
+      ],
+    },
+    pros: {
+      heading: 'Pros and cons of the MOMENTUM 4 Wireless',
+      pros: [
+        'Up to 60 hours of playback with cancellation on is unusually long for a travel headphone.',
+        'Wired listening is supported with the cable in the box, so a flat battery is not the end of a flight.',
+        'aptX Adaptive support on compatible sources.',
+        'A carry case, airplane adapter and both cables ship with it.',
+      ],
+      cons: [
+        'Sennheiser does not publish the weight, which is the figure most buyers compare first.',
+        'No water- or sweat-resistance rating is stated.',
+        'The best codecs need a source that supports them; iPhone owners get AAC.',
+      ],
+    },
+    buyingTips: {
+      heading: 'Buying tips for the MOMENTUM 4 Wireless',
+      paragraphs: [
+        'Decide first whether you want the wired fallback. If you fly often, the included audio cable and airplane adapter are the two accessories that matter most, and they are the ones a third-party bundle most often drops.',
+        'Then check the codec question against your own phone. If it is an iPhone, plan on AAC and judge the headphone on noise cancellation, comfort and battery rather than on aptX. If it is an Android phone with aptX Adaptive, that is the pairing where the codec line on this page pays off.',
+      ],
+    },
+    faqs: [
+      {
+        question: 'Does the Sennheiser MOMENTUM 4 Wireless work without a battery?',
+        answer: 'Yes. Sennheiser includes a 3.5 mm and 2.5 mm audio cable, and the headphone’s passive impedance is quoted at 60 Ω, so it can be driven from a wired source with the electronics off.',
+      },
+      {
+        question: 'How long does the MOMENTUM 4 Wireless take to charge?',
+        answer: 'Around two hours for a full charge over USB-C, or five minutes for up to four hours of playback according to Sennheiser.',
+      },
+      {
+        question: 'Is the MOMENTUM 4 Wireless waterproof?',
+        answer: 'Sennheiser’s product page states no water- or sweat-resistance rating, so it should be treated as a dry-use headphone rather than a training one.',
+      },
+      {
+        question: 'Which Bluetooth codecs does it support?',
+        answer: 'SBC, AAC, aptX and aptX Adaptive over Bluetooth 5.2. The higher-quality codecs need a source that supports them.',
+      },
+    ],
+    links: [
+      {
+        label: 'Sennheiser HD 660S2',
+        description: 'The wired, open-back alternative if you listen at a desk and do not need cancellation.',
+        href: '/quick-look/sennheiser-hd-660s2',
+      },
+      {
+        label: 'Audio and wearables',
+        description: 'Every headphone, earbud and wearable in the shop.',
+        href: '/shop/audio-wearables',
+      },
+      { label: 'All Quick Look pages', description: 'Spec sheets for the rest of the catalogue.', href: '/quick-look' },
+    ],
+  },
+  'sennheiser-hd-660s2': {
+    productName: 'Sennheiser HD 660S2',
+    heading: 'Sennheiser HD 660S2 specs, features and buying guide',
+    lead: 'The Sennheiser HD 660S2 is a wired, open-back over-ear headphone with a 38 mm driver, a 300 Ω load and two detachable 1.8 m cables, one ending in a 6.3 mm jack and one in a 4.4 mm balanced plug. It is a desk headphone for people with a dedicated amplifier, not a travel one.',
+    overview: [
+      'The design is deliberately old-fashioned in the parts that matter for sound and deliberately modern in the parts that matter for repairs. The drivers are open-back and the ear cups are vented, so air moves behind the diaphragm and the sound stage sits outside the head. The cables detach at the ear cups, which means a worn lead is a swap rather than a repair.',
+      'The 300 Ω impedance is the figure that decides whether this headphone suits your desk. A phone or a laptop headphone jack will produce sound, but Sennheiser rates the headphone at 104 dB at 1 kHz and 1 Vrms, a sensitivity that assumes a source with voltage to spare. A dedicated amplifier or a desktop interface is the intended partner.',
+      'Everything on this page is taken from Sennheiser’s own product page. We have not measured the headphone, so the description of its sound is what an open-back 38 mm driver with a vented magnet system is built to do rather than a test result.',
+    ],
+    priceSection: {
+      heading: 'What to check before you buy the HD 660S2',
+      paragraphs: [
+        'Check which cable you will actually use. Sennheiser ships a 1.8 m cable with a 6.3 mm jack and a 1.8 m cable with a 4.4 mm balanced plug, and the balanced one only helps if your amplifier has a 4.4 mm output. A 6.3 to 3.5 mm adapter is in the box for smaller jacks.',
+        'Check the amplifier as carefully as the headphone. The 300 Ω load and 104 dB sensitivity figure are published by the maker, and they describe a headphone that wants a real amplifier rather than a dongle.',
+        'Check that the listing is the HD 660S2 and not an earlier HD 660S or HD 650. They look similar, and the model name on the listing is the only reliable difference in a gallery photo.',
+      ],
+    },
+    keyFacts: [
+      { term: 'Driver', detail: '38 mm dynamic, open-back' },
+      { term: 'Impedance', detail: '300 Ω' },
+      { term: 'Frequency response', detail: '8 Hz to 41,500 Hz' },
+      { term: 'Sensitivity', detail: '104 dB (1 kHz, 1 Vrms)' },
+      { term: 'Weight', detail: '260 g, without cable' },
+      { term: 'Cables', detail: '1.8 m 6.3 mm jack and 1.8 m 4.4 mm balanced, both detachable' },
+    ],
+    features: [
+      {
+        heading: 'What the HD 660S2 is built around',
+        title: 'A vented magnet system with an aluminium voice coil',
+        body: 'Sennheiser names the vented magnet system and the aluminium voice coil as the parts behind the driver’s behaviour, and rates the headphone from 8 Hz to 41,500 Hz.',
+      },
+      {
+        heading: 'What the HD 660S2 is built around',
+        title: 'Two detachable cables, one of them balanced',
+        body: 'A 1.8 m cable with a 6.3 mm jack and a 1.8 m cable with a 4.4 mm balanced plug are both in the box, and both detach at the ear cups. A 6.3 to 3.5 mm adapter covers smaller jacks.',
+      },
+      {
+        heading: 'What the HD 660S2 is built around',
+        title: '260 g of open-back comfort',
+        body: 'The headphone weighs 260 g without its cable. Open-back ear cups keep the ears cooler than a closed design, at the cost of isolation in both directions.',
+      },
+    ],
+    buyers: {
+      heading: 'Who should buy the HD 660S2, and who should skip it',
+      should: [
+        'You listen at a desk and already own an amplifier or interface with headroom.',
+        'You want a wired headphone with detachable cables and a balanced option.',
+        'You are happy for the room to hear your music and to hear the room in return.',
+      ],
+      skip: [
+        'You want noise cancellation, Bluetooth or a microphone: the HD 660S2 has none of them.',
+        'You commute or fly with headphones — open-back cups do not isolate.',
+        'You plan to drive it from a phone or laptop jack alone; the 300 Ω load is heavy for them.',
+      ],
+    },
+    pros: {
+      heading: 'Pros and cons of the HD 660S2',
+      pros: [
+        'Both cables detach, and one of them is a 4.4 mm balanced lead.',
+        'A wide published bandwidth of 8 Hz to 41,500 Hz.',
+        '260 g without cable, which is light for a full-size open-back.',
+        'A 6.3 to 3.5 mm adapter and a carry pouch are included.',
+      ],
+      cons: [
+        'No microphone, no Bluetooth and no noise cancellation.',
+        'Open-back cups leak sound in both directions.',
+        '300 Ω needs more amplifier than a phone or a laptop provides.',
+        'Sennheiser states no colour options and no water-resistance rating.',
+      ],
+    },
+    buyingTips: {
+      heading: 'Buying tips for the HD 660S2',
+      paragraphs: [
+        'Start with the amplifier, not the headphone. If your desk setup has a 6.3 mm output with voltage headroom, the HD 660S2 fits; if the only output is a phone dongle, the money is better spent on a headphone that a small source can drive.',
+        'Then decide whether the balanced cable will ever be used. It is a genuine extra in the box, but it only matters with a 4.4 mm output, and it is not a reason on its own to change amplifiers.',
+      ],
+    },
+    faqs: [
+      {
+        question: 'Can the HD 660S2 be used with a phone?',
+        answer: 'It will produce sound, but Sennheiser rates it at 300 Ω with a sensitivity of 104 dB at 1 Vrms, which is a load that a phone or laptop headphone jack struggles to drive to a comfortable level.',
+      },
+      {
+        question: 'Does the HD 660S2 come with a balanced cable?',
+        answer: 'Yes. A 1.8 m cable with a 4.4 mm balanced plug ships alongside a 1.8 m cable with a 6.3 mm jack, and both detach from the ear cups.',
+      },
+      {
+        question: 'Does the HD 660S2 have a microphone?',
+        answer: 'No. It is a passive wired headphone with no microphone, no Bluetooth and no noise cancellation.',
+      },
+      {
+        question: 'How much does the HD 660S2 weigh?',
+        answer: '260 g without the cable, according to Sennheiser’s product page.',
+      },
+    ],
+    links: [
+      {
+        label: 'Sennheiser HD 560S',
+        description: 'A lighter 120 Ω open-back for a smaller amplifier.',
+        href: '/quick-look/sennheiser-hd-560s',
+      },
+      {
+        label: 'Audio and wearables',
+        description: 'Every headphone, earbud and wearable in the shop.',
+        href: '/shop/audio-wearables',
+      },
+      { label: 'All Quick Look pages', description: 'Spec sheets for the rest of the catalogue.', href: '/quick-look' },
+    ],
+  },
   'sony-wh-1000xm5-headphones': {
     productName: 'Sony WH-1000XM5',
     heading: 'Sony WH-1000XM5 specs, features and buying guide',
@@ -5993,8 +6533,235 @@ export const QUICK_LOOK_GUIDES: Record<string, QuickLookGuide> = {
       },
     ],
   },
+
+  'apple-airpods-max-2': {
+    productName: 'AirPods Max 2',
+    heading: 'Apple AirPods Max 2 specs, features and buying guide',
+    lead: 'The Apple AirPods Max 2 is an over-ear wireless headphone with an H2 chip in each ear cup, up to 1.5x more Active Noise Cancellation than the generation before it, and lossless audio over USB-C. It suits people already inside Apple’s ecosystem who want a full-size pair for flights, open-plan offices and desk listening, and who accept the weight that comes with an aluminium and mesh build.',
+    overview: [
+      'Apple announced AirPods Max 2 on March 16, 2026, with orders opening March 25 and stock following in early April. The design is the one Apple has used since the first AirPods Max — a stainless-steel frame, aluminium ear cups, a knit-mesh canopy and magnetic cushions — and the change is inside: two H2 chips, a new set of features that only exist in Apple’s software, and USB-C instead of Lightning.',
+      'The headline claims are specific. Apple says the noise cancellation is up to 1.5x more effective than the previous generation, and that Transparency mode is more natural thanks to a new digital signal processing algorithm written for the H2 chip and the microphone array. Both are Apple’s own statements about its own product; this page has not measured them.',
+      'Two numbers shape daily use more than anything else on the specification sheet. The headphones weigh 386.2 g with the cushions fitted, which is heavy for an over-ear model, and Apple rates listening at up to 20 hours with Active Noise Cancellation on. Everything below is Apple’s published data. We have not tested this product, and no review unit was supplied for this page.',
+    ],
+    priceSection: {
+      heading: 'What to check before you buy the AirPods Max 2',
+      paragraphs: [
+        'The figure in the price box above is Apple’s own US store price, read on the date printed beside it. Apple sells all five colours at one price, so the colour you pick does not change the figure. Amazon listings move on their own schedule, which is why the button on this page states where it goes instead of promising a number.',
+        'Check that the listing is the second-generation model. They share a silhouette, and the tell is in the specification: an H2 chip in each ear cup, Adaptive Audio, Conversation Awareness, Live Translation, lossless audio over USB-C and a USB-C charge cable in the box. A first-generation pair has none of those features and charges over Lightning.',
+        'Check the seller and the box contents as well. Apple ships AirPods Max 2 with the Smart Case, a USB-C Charge Cable and documentation; a listing that shows a different case or an extra cable is describing a bundle rather than Apple’s own package.',
+      ],
+    },
+    keyFacts: [
+      { term: 'Chip', detail: 'Apple H2 headphone chip in each ear cup' },
+        { term: 'Microphones', detail: 'Nine: eight for Active Noise Cancellation, three for voice pickup' },
+        { term: 'Listening time', detail: 'Up to 20 hours with Active Noise Cancellation on' },
+        { term: 'Quick charge', detail: '5 minutes for around 1.5 hours of listening' },
+        { term: 'Weight', detail: '386.2 g with cushions; Smart Case 134.5 g' },
+        { term: 'Dimensions', detail: '168.6 x 83.4 x 187.3 mm, including the cushions' },
+      { term: 'Bluetooth', detail: 'Version 5.3' },
+      { term: 'Charging and wired audio', detail: 'USB-C for both' },
+    ],
+    features: [
+      {
+        heading: 'Key features explained',
+        title: 'Two H2 chips, one per ear cup',
+        body: 'Apple puts an H2 headphone chip in each ear cup rather than a single processor in one side. The chip is what the computational audio runs on: Adaptive EQ, the cancellation and Transparency modes, and the spatial audio processing. It is also the reason several features on this page are Apple-device features rather than Bluetooth features — they are computed in the headphones but driven by the iPhone, iPad or Mac they are paired to.',
+      },
+      {
+        heading: 'Key features explained',
+        title: 'Cancellation, Transparency and Adaptive Audio',
+        body: 'Three listening modes answer three different rooms. Active Noise Cancellation is for the plane and the open office; Transparency lets the room back in; Adaptive Audio mixes the two automatically as the surroundings change. Apple also lists Conversation Awareness, which lowers what is playing when you start speaking, and Loud Sound Reduction, which is about sudden loud sounds rather than steady noise.',
+      },
+      {
+        heading: 'Key features explained',
+        title: 'Lossless audio over USB-C',
+        body: 'The USB-C port does more than charge. Apple lists Lossless Audio and ultra-low latency audio over USB-C, which makes the cable the wired path for anyone who wants the highest quality the headphones can take rather than the Bluetooth stream. It is also the only wired connection Apple documents: the specification page lists no analogue input.',
+      },
+      {
+        heading: 'Key features explained',
+        title: 'The Digital Crown and one mode button',
+        body: 'Volume, play and pause, call answer and end, track skip, Siri and a camera remote all live on the Digital Crown, with a separate button for switching listening modes. There is no touch panel to learn and no app-only control for the basics, which matters on a plane where you are wearing gloves or half asleep.',
+      },
+    ],
+    deepDive: [
+      {
+        heading: 'What 1.5x more cancellation actually refers to',
+        paragraphs: [
+          'The 1.5x figure is a comparison with the previous AirPods Max, not with other brands. Apple states it as “up to 1.5x more effective Active Noise Cancellation than the previous generation”, which means the largest improvement the company claims, measured under its own conditions. Read it as a description of the step from one generation to the next rather than a ranking of the category.',
+          'The practical consequence is in the modes. Cancellation handles the steady low-frequency noise of engines and air conditioning; Transparency is for hearing announcements and ordering coffee; Adaptive Audio is the setting to leave on if you move between the two through a day. Conversation Awareness is the one that surprises people first — it reacts to your own voice, so a sentence to a colleague does not require reaching for a button.',
+          'Apple describes the new Transparency algorithm as tuned for the H2 chip and the microphone array. Nine microphones feed the system in total: eight for Active Noise Cancellation and three for voice pickup, with two of the voice microphones shared with the cancellation array. That arrangement is why there is no boom arm and no visible microphone on the outside of the ear cup.',
+        ],
+      },
+      {
+        heading: 'Battery, charging and the Smart Case',
+        paragraphs: [
+          'Apple rates the battery at up to 20 hours of listening with Active Noise Cancellation enabled, and says five minutes of charge provides around 1.5 hours. Those are the only two battery figures on the specification page: it publishes no listening time with cancellation off, and no full-charge time. Anyone who needs a number for a long-haul flight should plan around the 20-hour rating rather than assume more.',
+          'The Smart Case is part of the battery system rather than an accessory. Apple states that storage in the case preserves battery charge by putting the headphones into an ultra-low-power state, so the case matters for anyone who leaves the headphones on a desk between uses. It weighs 134.5 g on its own, which is worth knowing if you are counting grams in a carry-on.',
+          'Charging is over USB-C, and the cable is in the box. Because the same port carries lossless audio, a single cable covers both jobs — the one thing to check is that the cable you use for audio supports data, since a charge-only cable will not carry the stream.',
+        ],
+      },
+      {
+        heading: 'Sound, spatial audio and recording',
+        paragraphs: [
+          'Apple lists an Apple-designed dynamic driver, a custom high dynamic range amplifier and Adaptive EQ, which adjusts the output to the fit of the cushions on your head. The specification page gives no driver diameter and no frequency response, so this page does not quote either: those numbers are not published for this model.',
+          'Personalized Spatial Audio with dynamic head tracking is on the list, and it is a headphone feature that depends on the source device — Apple’s spatial audio works with supported content on Apple devices. Studio-quality audio recording is the other addition worth knowing about: Apple positions the headphones as a recording input for creators as well as a listening device, which is unusual in this category.',
+        ],
+      },
+      {
+        heading: 'Controls, Siri and Live Translation',
+        paragraphs: [
+          'The Digital Crown is a single physical control with several gestures: turn for volume, press once to play or pause, press once to answer a call or mute and unmute, press once for the camera remote, press twice to end a call or skip forward, press three times to skip back, and press and hold for Siri. A second button switches between listening modes. That is the whole physical interface, and it is the same idea Apple uses on the Apple Watch.',
+          'Siri answers to “Siri” or “Hey Siri”, and Apple lists Siri Interactions alongside it, so the assistant can be used without reaching for a phone. Live Translation is the feature that gets the most attention: Apple describes it as translating in-person conversation, and its footnotes point to the device and language requirements, which is the part to check before buying for travel.',
+          'The system requirements are current Apple operating systems: the latest iOS, iPadOS, watchOS, macOS, tvOS and visionOS depending on the device. Apple adds that the headphones can be used as ordinary Bluetooth headphones with Apple devices running earlier software and with non-Apple devices, but that functionality may be limited — which is the honest summary of what an Android phone gets from this pair.',
+        ],
+      },
+      {
+        heading: 'Weight, fit and the case for the gym',
+        paragraphs: [
+          'At 386.2 g, AirPods Max 2 is roughly 130 g heavier than the Sony WH-1000XM5 and about 120 g heavier than the Bose QuietComfort Ultra Headphones, using each maker’s own published weight. That is the trade for the aluminium ear cups and stainless-steel frame, and it is the number to think about if you wear headphones for six hours at a stretch rather than for a commute.',
+          'The cushions are magnetic, and the canopy is knit mesh, which spreads the load across the top of the head rather than concentrating it on a band. Apple’s specification page lists no water- or sweat-resistance rating for this model, so there is nothing to back a claim about gym use or rain; treat it as an indoor and travel headphone.',
+          'It also does not fold. Apple describes no folding step and ships the Smart Case, so the headphones travel flat in a case rather than collapsed into a bag pocket. That is the same shape of compromise as the first generation, and it is the reason the case is worth keeping track of.',
+        ],
+      },
+      {
+        heading: 'How the AirPods Max 2 compares',
+        paragraphs: [
+          'Two over-ear noise-cancelling headphones come up most often next to this one. Everything in the table is what each manufacturer publishes about its own product; none of it is a measurement taken here, and which one suits you depends on your phone, your ears and how you travel.',
+        ],
+        table: {
+          head: ['Spec, as published', 'AirPods Max 2', 'Sony WH-1000XM5', 'Bose QC Ultra (2nd Gen)'],
+          rows: [
+            ['Weight', '386.2 g', 'Approx. 250 g', '0.583 lb (about 264 g)'],
+            ['Listening time, cancellation on', 'Up to 20 h', 'Up to 30 h (AAC)', 'Up to 30 h; 23 h with Immersive Audio'],
+            ['Quick charge', '5 min for around 1.5 h', '3 min for up to 1 h', '15 min for up to 3 h'],
+            ['Connector', 'USB-C', 'USB Type-C', 'USB-C'],
+            ['Bluetooth', 'Version 5.3', 'Version 5.2', 'Version 5.4'],
+            ['Codecs named by the maker', 'None listed', 'SBC, AAC, LDAC', 'SBC, AAC, aptX Adaptive'],
+            ['Devices at once', 'Not stated', 'Two (multipoint)', 'Two (multipoint)'],
+            ['Carry case', 'Smart Case included', 'Carrying case included', 'Carry case included'],
+          ],
+        },
+        subsections: [
+          {
+            heading: 'Against the Sony WH-1000XM5',
+            paragraphs: [
+              'Sony’s pair is the lighter of the two by a wide margin and the one that publishes longer battery figures, more codecs and an explicit two-device multipoint mode. The AirPods Max 2 answers with the H2 processing, lossless audio over USB-C, spatial audio with head tracking and the tightest integration with Apple devices. If you switch between an iPhone and a Mac all day, the Apple pair is built for that; if you want the longest possible listening time and the lightest case on your head, Sony’s numbers are better.',
+            ],
+          },
+          {
+            heading: 'Against the Bose QuietComfort Ultra Headphones (2nd Gen)',
+            paragraphs: [
+              'Bose lists a lower weight, longer battery life and aptX Adaptive support, and its Immersive Audio has its own battery figure. Apple’s advantages are the same ones it has against Sony: the Apple silicon inside, the ecosystem features and USB-C lossless. Neither page is a sound comparison, and this site does not publish one — the only honest advice is to try both if cancellation quality is the deciding factor.',
+            ],
+          },
+        ],
+      },
+    ],
+    buyers: {
+      heading: 'Who the AirPods Max 2 is for',
+      should: [
+        'You own an iPhone, iPad or Mac and want headphones that switch cleanly between them.',
+        'You want the strongest noise cancellation Apple sells in an over-ear model, with Transparency and Adaptive Audio for a day that changes rooms.',
+        'You listen at a desk or on flights and want lossless audio over a cable without a separate DAC.',
+        'You record audio and want a headphone that Apple lists as a studio-quality recording input.',
+        'You prefer physical controls — a crown and a button — to a touch panel.',
+      ],
+      skip: [
+        'You use Android: Apple states that functionality may be limited on non-Apple devices.',
+        'Weight matters more than materials: at 386.2 g it is heavy for long sessions.',
+        'You need water or sweat resistance — Apple lists no rating for this model.',
+        'You want the longest battery life in the class; other makers publish higher figures.',
+        'You need the headphones to fold into a small bag.',
+      ],
+    },
+    pros: {
+      heading: 'AirPods Max 2 pros and cons',
+      pros: [
+        'An H2 chip in each ear cup, with cancellation Apple rates at up to 1.5x the previous generation.',
+        'Nine microphones, with eight dedicated to cancellation and three to voice pickup.',
+        'Lossless audio and ultra-low latency over USB-C, with the cable in the box.',
+        'Adaptive Audio, Conversation Awareness, Voice Isolation and Loud Sound Reduction.',
+        'A physical Digital Crown and a listening mode button rather than a touch surface.',
+        'The Smart Case holds charge in an ultra-low-power state between uses.',
+      ],
+      cons: [
+        '386.2 g is heavy next to the 250 g Sony WH-1000XM5.',
+        'Up to 20 hours with cancellation on is short for the class.',
+        'Apple names no Bluetooth codecs, so there is no LDAC or aptX equivalent to point to.',
+        'No water- or sweat-resistance rating is published.',
+        'It does not fold, so it travels in its case.',
+        'Several features depend on current Apple software, and Apple says non-Apple devices get limited functionality.',
+      ],
+    },
+    buyingTips: {
+      heading: 'Buying tips for the AirPods Max 2',
+      paragraphs: [
+        'Confirm the generation before anything else. The second-generation pair is the one with an H2 chip in each ear cup, Adaptive Audio, Live Translation and a USB-C port; the first-generation pair shares the shape but none of those. The port is the fastest check: USB-C on the newer model, Lightning on the older one.',
+        'Decide on the colour for the colour’s sake, not the specification. Apple lists Midnight, Starlight, Blue, Purple and Orange, and the hardware inside is the same in every one. Apple’s own store is the place to see the shades accurately; the renders on this page are the supplied images, and the Silver one is not an Apple colourway.',
+        'Check what the feature you care about needs. Live Translation, spatial audio and the Siri features all depend on the paired device and its software version, and Apple states that functionality may be limited on non-Apple hardware. If you are buying for one specific feature, confirm it works with your phone before ordering.',
+        'Keep the Smart Case. It is not packaging: Apple uses it to put the headphones into the ultra-low-power state that preserves charge, and it is the only protection Apple ships for a 386.2 g pair of aluminium headphones.',
+      ],
+    },
+    faqs: [
+      {
+        question: 'What is new in AirPods Max 2 compared with the first AirPods Max?',
+        answer: 'Apple lists an H2 headphone chip in each ear cup, up to 1.5x more effective Active Noise Cancellation than the previous generation, Adaptive Audio, Conversation Awareness, Voice Isolation, Loud Sound Reduction, Live Translation, studio-quality audio recording, lossless audio over USB-C and USB-C charging. The aluminium ear cups, mesh canopy and magnetic cushions carry over.',
+      },
+      {
+        question: 'How long does the AirPods Max 2 battery last?',
+        answer: 'Apple rates it at up to 20 hours of listening with Active Noise Cancellation enabled, and says five minutes of charging provides around 1.5 hours of listening. The specification page publishes no figure for listening with cancellation off, and none for a full charge time.',
+      },
+      {
+        question: 'Do AirPods Max 2 work with Android phones?',
+        answer: 'Apple states that the headphones can be used as wireless Bluetooth headphones with non-Apple devices, but that functionality may be limited. The Apple-specific features on this page — spatial audio with head tracking, Live Translation and the Siri interactions — are described in Apple’s documentation in terms of Apple devices and current software.',
+      },
+      {
+        question: 'Is there lossless audio on the AirPods Max 2?',
+        answer: 'Yes, over USB-C. Apple lists Lossless Audio and ultra-low latency audio via USB-C on the specification page, and the USB-C Charge Cable is in the box. Nothing in Apple’s specification suggests the Bluetooth connection carries lossless audio.',
+      },
+      {
+        question: 'Is the AirPods Max 2 water resistant?',
+        answer: 'Apple lists no water- or sweat-resistance rating for this model on its specification page, so there is no published figure to rely on. Treat it as an indoor and travel headphone rather than something to wear for a workout or in the rain.',
+      },
+      {
+        question: 'Does the AirPods Max 2 have a 3.5 mm headphone jack?',
+        answer: 'No analogue input is listed. Apple documents Bluetooth 5.3 and USB-C, and describes USB-C as the wired path for lossless and ultra-low latency audio. There is no 3.5 mm jack and no analogue cable in the box.',
+      },
+      {
+        question: 'What comes in the AirPods Max 2 box?',
+        answer: 'Apple lists AirPods Max 2, the Smart Case, a USB-C Charge Cable and documentation. No analogue cable and no power adapter are listed.',
+      },
+      {
+        question: 'Do all the colours cost the same?',
+        answer: 'Apple lists Midnight, Starlight, Blue, Purple and Orange at one price on its US store, and the hardware is identical in every colour. The price box on this page gives the figure Apple published on the date shown; Amazon listings set their own prices independently.',
+      },
+    ],
+    links: [
+      {
+        label: 'Audio & wearables',
+        href: '/shop/audio-wearables',
+        description: 'Every headphone, earbud and wearable the store carries.',
+      },
+      {
+        label: 'Sony WH-1000XM5 spec sheet',
+        href: '/quick-look/sony-wh-1000xm5-headphones',
+        description: 'The lighter over-ear alternative, with Sony’s own battery, codec and multipoint figures.',
+      },
+      {
+        label: 'Apple AirPods Pro 3 spec sheet',
+        href: '/quick-look/apple-airpods-pro-3',
+        description: 'Apple’s in-ear option, if you want the same ecosystem features in a smaller package.',
+      },
+      {
+        label: 'All Quick Look spec sheets',
+        href: '/quick-look',
+        description: 'Browse every gadget spec sheet in the Quick Look section.',
+      },
+    ],
+  },
 }
 
 export function getQuickLookGuide(slug: string): QuickLookGuide | undefined {
   return QUICK_LOOK_GUIDES[slug]
 }
+

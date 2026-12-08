@@ -382,6 +382,520 @@ export interface QuickLookEntry {
  * /quick-look/<slug> page.
  */
 export const QUICK_LOOK: Record<string, QuickLookEntry> = {
+  'sennheiser-momentum-4-wireless': {
+    slug: 'sennheiser-momentum-4-wireless',
+    displayName: 'Sennheiser MOMENTUM 4 Wireless',
+    status: 'available',
+    product: {
+      name: 'Sennheiser MOMENTUM 4 Wireless',
+      category: 'Audio & Wearables',
+      categorySlug: 'audio-wearables',
+      brand: 'Sennheiser',
+      buyUrl: 'https://link.amazon/B0btlg0R6',
+      addedAt: '2026-12-08',
+      description:
+        'Sennheiser’s over-ear travel headphone: a 42 mm transducer system, adaptive noise cancellation with a Transparency mode, up to 60 hours of playback and aptX Adaptive on compatible sources.',
+      features: [
+        '42 mm dynamic transducer system',
+        'Adaptive Noise Cancellation with a Transparency mode',
+        'Up to 60 hours of playback with noise cancellation on',
+        'Five-minute quick charge for up to four hours of listening',
+        'aptX Adaptive support on compatible sources',
+        'Wired listening with the included 3.5 mm and 2.5 mm audio cable',
+      ],
+    },
+    specSource:
+      "Sennheiser's MOMENTUM 4 Wireless product page on global.sennheiser-hearing.com, read in December 2026",
+    metaDescription:
+      'Sennheiser MOMENTUM 4 Wireless specs: 42 mm transducers, adaptive noise cancellation, up to 60 hours of playback, aptX Adaptive and wired listening.',
+    images: [
+      '/product-images/sennheiser-momentum-4-wireless-01.webp',
+      '/product-images/sennheiser-momentum-4-wireless-02.webp',
+      '/product-images/sennheiser-momentum-4-wireless-03.webp',
+      '/product-images/sennheiser-momentum-4-wireless-04.webp',
+      '/product-images/sennheiser-momentum-4-wireless-05.webp',
+      '/product-images/sennheiser-momentum-4-wireless-colour-black.webp',
+      '/product-images/sennheiser-momentum-4-wireless-colour-white.webp',
+      '/product-images/sennheiser-momentum-4-wireless-colour-graphite.webp',
+      '/product-images/sennheiser-momentum-4-wireless-colour-brown.webp',
+      '/product-images/sennheiser-momentum-4-wireless-colour-teal.webp',
+      '/product-images/sennheiser-momentum-4-wireless-colour-copper.webp',
+      '/product-images/sennheiser-momentum-4-wireless-colour-denim.webp',
+    ],
+    highlights: [
+      { label: 'Driver', value: '42 mm' },
+      { label: 'Playback', value: 'Up to 60 h' },
+      { label: 'Codecs', value: 'SBC, AAC, aptX, aptX Adaptive' },
+      { label: 'Bluetooth', value: 'Version 5.2' },
+      { label: 'Impedance', value: '470 Ω active' },
+    ],
+    // The maker lists five colours. Copper and Denim appear in the supplied
+    // image set but are not among them, so they stay in the gallery without a
+    // chip rather than being presented as current colourways.
+    variants: [
+      {
+        label: 'Colour',
+        options: [
+          { label: 'Default' },
+          { label: 'Black' },
+          { label: 'White' },
+          { label: 'Graphite' },
+          { label: 'Brown' },
+          { label: 'Teal' },
+        ],
+        note: 'Sennheiser lists Black, White, Graphite, Brown and Teal. The supplied photos also include a copper and a denim finish, which are shown in the gallery rather than offered here as a stated colourway.',
+      },
+    ],
+    variantImages: {
+      Default: '/product-images/sennheiser-momentum-4-wireless-01.webp',
+      Black: '/product-images/sennheiser-momentum-4-wireless-colour-black.webp',
+      White: '/product-images/sennheiser-momentum-4-wireless-colour-white.webp',
+      Graphite: '/product-images/sennheiser-momentum-4-wireless-colour-graphite.webp',
+      Brown: '/product-images/sennheiser-momentum-4-wireless-colour-brown.webp',
+      Teal: '/product-images/sennheiser-momentum-4-wireless-colour-teal.webp',
+    },
+    keySpecs: [
+      { label: 'Driver', value: '42 mm dynamic transducer' },
+      { label: 'Frequency response', value: '6 Hz to 22 kHz' },
+      { label: 'Impedance', value: '470 Ω active, 60 Ω passive' },
+      { label: 'Sensitivity', value: '106 dB SPL (1 kHz / 0 dB FS)' },
+      { label: 'Playback', value: 'Up to 60 hours with noise cancellation on' },
+      { label: 'Codecs', value: 'SBC, AAC, aptX, aptX Adaptive' },
+      { label: 'Bluetooth', value: 'Version 5.2, class 1' },
+      { label: 'Wired listening', value: '3.5 mm and 2.5 mm audio cable included' },
+    ],
+    additionalInfo: [
+      { label: 'Brand', value: 'Sennheiser' },
+      { label: 'Model', value: 'MOMENTUM 4 Wireless' },
+      { label: 'Microphones', value: 'MEMS, 50 Hz to 10 kHz, two per side with beamforming' },
+      { label: 'Charge time', value: 'Around 2 hours over USB-C' },
+      { label: 'Quick charge', value: '5 minutes for up to 4 hours of playback' },
+      { label: 'In the box', value: 'Headphones, carry case, USB-C cable, 3.5/2.5 mm audio cable and airplane adapter' },
+      { label: 'Colours the maker lists', value: 'Black, White, Graphite, Brown and Teal' },
+    ],
+    specs: [
+      {
+        group: 'Audio',
+        rows: [
+          { label: 'Driver', value: '42 mm dynamic transducer' },
+          { label: 'Acoustic design', value: 'Closed, over-ear' },
+          { label: 'Frequency response', value: '6 Hz to 22 kHz' },
+          { label: 'Impedance', value: '470 Ω active, 60 Ω passive' },
+          { label: 'Sensitivity', value: '106 dB SPL (1 kHz / 0 dB FS)' },
+        ],
+      },
+      {
+        group: 'Noise cancellation and calls',
+        rows: [
+          { label: 'Noise cancellation', value: 'Hybrid adaptive noise cancellation' },
+          { label: 'Transparency mode', value: 'Yes' },
+          { label: 'Microphones', value: 'MEMS, 50 Hz to 10 kHz, two per side, beamforming for calls' },
+        ],
+      },
+      {
+        group: 'Battery and charging',
+        rows: [
+          { label: 'Playback', value: 'Up to 60 hours with noise cancellation on, at mid volume on an iPhone' },
+          { label: 'Charge time', value: 'Around 2 hours over USB-C' },
+          { label: 'Quick charge', value: '5 minutes for up to 4 hours of playback' },
+          { label: 'Charging port', value: 'USB-C' },
+        ],
+      },
+      {
+        group: 'Connectivity',
+        rows: [
+          { label: 'Bluetooth', value: 'Version 5.2, class 1' },
+          { label: 'Bluetooth profiles', value: 'A2DP, AVRCP, HFP' },
+          { label: 'Codecs', value: 'SBC, AAC, aptX, aptX Adaptive' },
+          { label: 'Wired audio', value: '3.5 mm and 2.5 mm audio cable, 1.2 m, included' },
+        ],
+      },
+      {
+        group: 'Notable limitations',
+        items: [
+          'Sennheiser’s product page does not state the weight, so this page does not either.',
+          'No water- or sweat-resistance rating is stated on the product page.',
+          'The page read for this entry does not state how many devices can be connected at once.',
+        ],
+      },
+    ],
+  },
+  'sennheiser-hd-660s2': {
+    slug: 'sennheiser-hd-660s2',
+    displayName: 'Sennheiser HD 660S2',
+    status: 'available',
+    product: {
+      name: 'Sennheiser HD 660S2',
+      category: 'Audio & Wearables',
+      categorySlug: 'audio-wearables',
+      brand: 'Sennheiser',
+      buyUrl: 'https://link.amazon/B02YXw1eN',
+      addedAt: '2026-12-08',
+      description:
+        'Sennheiser’s 300 Ω open-back headphone: 38 mm dynamic drivers, a vented magnet system with an aluminium voice coil, and two detachable 1.8 m cables — one 6.3 mm jack and one 4.4 mm balanced.',
+      features: [
+        '38 mm open-back dynamic drivers',
+        '300 Ω impedance, aimed at dedicated headphone amplifiers',
+        'Vented magnet system with an aluminium voice coil',
+        'Detachable 1.8 m cables: 6.3 mm jack and 4.4 mm balanced',
+        '260 g, with plush open-back ear cups',
+        'Wired only: no Bluetooth, no microphone and no noise cancellation',
+      ],
+    },
+    specSource:
+      "Sennheiser's HD 660S2 product page on global.sennheiser-hearing.com, read in December 2026",
+    metaDescription:
+      'Sennheiser HD 660S2 specs: 38 mm open-back drivers, 300 ohms, 8 Hz to 41,500 Hz, 260 g, and two detachable 1.8 m cables including a 4.4 mm balanced lead.',
+    images: [
+      '/product-images/sennheiser-hd-660s2-01.webp',
+      '/product-images/sennheiser-hd-660s2-02.webp',
+      '/product-images/sennheiser-hd-660s2-03.webp',
+      '/product-images/sennheiser-hd-660s2-04.webp',
+    ],
+    highlights: [
+      { label: 'Driver', value: '38 mm' },
+      { label: 'Impedance', value: '300 Ω' },
+      { label: 'Bandwidth', value: '8 Hz to 41.5 kHz' },
+      { label: 'Weight', value: '260 g' },
+      { label: 'Cables', value: '6.3 mm and 4.4 mm, both 1.8 m' },
+    ],
+    keySpecs: [
+      { label: 'Driver', value: '38 mm dynamic, open-back' },
+      { label: 'Frequency response', value: '8 Hz to 41,500 Hz' },
+      { label: 'Impedance', value: '300 Ω' },
+      { label: 'Sound pressure level', value: '104 dB (1 kHz, 1 Vrms)' },
+      { label: 'Weight', value: '260 g' },
+      { label: 'Cable', value: 'Detachable, 1.8 m 6.3 mm jack and 1.8 m 4.4 mm balanced' },
+      { label: 'Connection', value: 'Wired only' },
+    ],
+    additionalInfo: [
+      { label: 'Brand', value: 'Sennheiser' },
+      { label: 'Model', value: 'HD 660S2' },
+      { label: 'Magnet system', value: 'Vented, with an aluminium voice coil' },
+      { label: 'In the box', value: 'Headphones, 1.8 m 6.3 mm cable, 1.8 m 4.4 mm balanced cable, 6.3 to 3.5 mm adapter and carry pouch' },
+      { label: 'Microphone', value: 'None' },
+      { label: 'Noise cancellation', value: 'None — passive open-back design' },
+    ],
+    specs: [
+      {
+        group: 'Audio',
+        rows: [
+          { label: 'Driver', value: '38 mm dynamic driver' },
+          { label: 'Acoustic design', value: 'Open-back, over-ear' },
+          { label: 'Frequency response', value: '8 Hz to 41,500 Hz' },
+          { label: 'Impedance', value: '300 Ω' },
+          { label: 'Sound pressure level', value: '104 dB (1 kHz, 1 Vrms)' },
+          { label: 'Voice coil', value: 'Aluminium' },
+          { label: 'Magnet system', value: 'Vented' },
+        ],
+      },
+      {
+        group: 'Cables and connectors',
+        rows: [
+          { label: 'Detachable cable', value: 'Yes, both cables detach at the ear cup' },
+          { label: 'Unbalanced cable', value: '1.8 m, 6.3 mm jack' },
+          { label: 'Balanced cable', value: '1.8 m, 4.4 mm pentaconn' },
+          { label: 'Adapter', value: '6.3 mm to 3.5 mm, included' },
+        ],
+      },
+      {
+        group: 'Physical',
+        rows: [
+          { label: 'Weight', value: '260 g, without the cable' },
+          { label: 'In the box', value: 'Headphones, both cables, adapter and carry pouch' },
+        ],
+      },
+      {
+        group: 'Notable limitations',
+        items: [
+          'There is no microphone, no Bluetooth and no noise cancellation: this is a wired, passive headphone.',
+          'Open-back ear cups let sound out as well as in, so the headphones are audible to anyone nearby and do not isolate from a room.',
+          'A 300 Ω load is heavy for a phone or a laptop headphone jack; Sennheiser states the figure without recommending a source.',
+          'Sennheiser’s product page states no colour options and no water-resistance rating.',
+        ],
+      },
+    ],
+  },
+  'sennheiser-hd-560s': {
+    slug: 'sennheiser-hd-560s',
+    displayName: 'Sennheiser HD 560S',
+    status: 'available',
+    product: {
+      name: 'Sennheiser HD 560S',
+      category: 'Audio & Wearables',
+      categorySlug: 'audio-wearables',
+      brand: 'Sennheiser',
+      buyUrl: 'https://link.amazon/B0g0tYnxg',
+      addedAt: '2026-12-08',
+      description:
+        'An open-back wired headphone with angled transducers and a polymer-blend diaphragm, rated at 120 Ω with a detachable 1.8 m cable and a screw-on 6.3 mm adapter.',
+      features: [
+        'Open-back, over-ear design with angled E.A.R. transducers',
+        'Polymer-blend diaphragm',
+        '120 Ω impedance',
+        'Detachable 1.8 m cable with a screw-on 6.3 mm adapter',
+        '280 g, wired only',
+      ],
+    },
+    specSource:
+      "Sennheiser's HD 560S product page on global.sennheiser-hearing.com, read in December 2026",
+    metaDescription:
+      'Sennheiser HD 560S specs: open-back 120 ohm headphones, 6 Hz to 38,000 Hz, 280 g, angled transducers and a detachable 1.8 m cable with a 6.3 mm adapter.',
+    images: [
+      '/product-images/sennheiser-hd-560s-01.webp',
+      '/product-images/sennheiser-hd-560s-02.webp',
+      '/product-images/sennheiser-hd-560s-03.webp',
+      '/product-images/sennheiser-hd-560s-04.webp',
+    ],
+    highlights: [
+      { label: 'Design', value: 'Open-back' },
+      { label: 'Impedance', value: '120 Ω' },
+      { label: 'Bandwidth', value: '6 Hz to 38 kHz' },
+      { label: 'Weight', value: '280 g' },
+      { label: 'Cable', value: 'Detachable 1.8 m' },
+    ],
+    keySpecs: [
+      { label: 'Acoustic design', value: 'Open-back, over-ear' },
+      { label: 'Impedance', value: '120 Ω' },
+      { label: 'Frequency response', value: '6 Hz to 38,000 Hz' },
+      { label: 'Sound pressure level', value: '110 dB (1 kHz, 1 Vrms)' },
+      { label: 'Weight', value: '280 g' },
+      { label: 'Cable', value: 'Detachable 1.8 m, 3.5 mm plug' },
+      { label: 'Connection', value: 'Wired only' },
+    ],
+    additionalInfo: [
+      { label: 'Brand', value: 'Sennheiser' },
+      { label: 'Model', value: 'HD 560S' },
+      { label: 'Diaphragm', value: 'Polymer-blend membrane' },
+      { label: 'In the box', value: 'Headphones, 1.8 m cable, 3.5 to 6.3 mm adapter and a drawstring bag' },
+      { label: 'Microphone', value: 'None' },
+      { label: 'Noise cancellation', value: 'None — passive open-back design' },
+    ],
+    specs: [
+      {
+        group: 'Audio',
+        rows: [
+          { label: 'Acoustic design', value: 'Open-back, over-ear' },
+          { label: 'Impedance', value: '120 Ω' },
+          { label: 'Frequency response', value: '6 Hz to 38,000 Hz' },
+          { label: 'Sound pressure level', value: '110 dB (1 kHz, 1 Vrms)' },
+          { label: 'Diaphragm', value: 'Polymer-blend membrane' },
+          { label: 'Transducers', value: 'Angled E.A.R. design' },
+        ],
+      },
+      {
+        group: 'Cable and connectors',
+        rows: [
+          { label: 'Detachable cable', value: 'Yes' },
+          { label: 'Cable length', value: '1.8 m' },
+          { label: 'Plug', value: '3.5 mm, with a screw-on 6.3 mm adapter' },
+        ],
+      },
+      {
+        group: 'Physical',
+        rows: [
+          { label: 'Weight', value: '280 g' },
+          { label: 'In the box', value: 'Headphones, cable, adapter and drawstring bag' },
+        ],
+      },
+      {
+        group: 'Notable limitations',
+        items: [
+          'No microphone, no Bluetooth and no noise cancellation — the headphone is passive and wired.',
+          'Open-back cups leak sound into the room and let room noise in.',
+          'Sennheiser’s product page does not state the driver diameter, so this page leaves it out.',
+          'The product page states no colour options and no water-resistance rating.',
+        ],
+      },
+    ],
+  },
+  'beyerdynamic-dt-990-pro': {
+    slug: 'beyerdynamic-dt-990-pro',
+    displayName: 'Beyerdynamic DT 990 PRO',
+    status: 'available',
+    product: {
+      name: 'Beyerdynamic DT 990 PRO',
+      category: 'Audio & Wearables',
+      categorySlug: 'audio-wearables',
+      brand: 'Beyerdynamic',
+      buyUrl: 'https://link.amazon/B0bWHq5YQ',
+      addedAt: '2026-12-08',
+      description:
+        'An open-back studio headphone with a 3 m cable, replaceable velour ear pads and a 250 Ω version for desktop gear, rated from 5 Hz to 35,000 Hz.',
+      features: [
+        'Open-back, over-ear studio design',
+        '250 Ω version listed by Beyerdynamic alongside an 80 Ω version',
+        '5 Hz to 35,000 Hz frequency response',
+        'Replaceable velour ear pads',
+        'Coiled 3 m cable on the 250 Ω model, with a 6.35 mm screw-on adapter',
+      ],
+    },
+    specSource:
+      "Beyerdynamic's DT 990 PRO product page and technical-data table on global.beyerdynamic.com, read in December 2026",
+    metaDescription:
+      'Beyerdynamic DT 990 PRO specs: open-back 250 ohm studio headphones, 5 Hz to 35,000 Hz, 250 g without cable, replaceable velour pads and a coiled 3 m lead.',
+    images: [
+      '/product-images/beyerdynamic-dt-990-pro-01.webp',
+      '/product-images/beyerdynamic-dt-990-pro-02.webp',
+      '/product-images/beyerdynamic-dt-990-pro-03.webp',
+      '/product-images/beyerdynamic-dt-990-pro-04.webp',
+      '/product-images/beyerdynamic-dt-990-pro-colour-black.webp',
+      '/product-images/beyerdynamic-dt-990-pro-colour-gray.webp',
+    ],
+    highlights: [
+      { label: 'Design', value: 'Open-back' },
+      { label: 'Impedance', value: '250 Ω' },
+      { label: 'Bandwidth', value: '5 Hz to 35 kHz' },
+      { label: 'Weight', value: '250 g without cable' },
+      { label: 'Cable', value: '3 m, coiled' },
+    ],
+    keySpecs: [
+      { label: 'Acoustic design', value: 'Open-back, over-ear' },
+      { label: 'Impedance', value: '250 Ω, with an 80 Ω version also listed' },
+      { label: 'Frequency response', value: '5 Hz to 35,000 Hz' },
+      { label: 'Nominal sound pressure level', value: '96 dB' },
+      { label: 'Weight', value: '250 g without cable, 375 g with it' },
+      { label: 'Cable', value: '3 m, coiled on the 250 Ω model' },
+      { label: 'Connection', value: 'Wired only' },
+    ],
+    additionalInfo: [
+      { label: 'Brand', value: 'Beyerdynamic' },
+      { label: 'Model', value: 'DT 990 PRO' },
+      { label: 'Ear pads', value: 'Velour, replaceable' },
+      { label: 'Plug', value: '3.5 mm mini-jack with a screw-on 6.35 mm adapter' },
+      { label: 'Headband', value: 'Spring steel' },
+      { label: 'Microphone', value: 'None' },
+    ],
+    specs: [
+      {
+        group: 'Audio',
+        rows: [
+          { label: 'Acoustic design', value: 'Open-back, over-ear' },
+          { label: 'Impedance', value: '250 Ω, or 80 Ω in the other version' },
+          { label: 'Frequency response', value: '5 Hz to 35,000 Hz' },
+          { label: 'Nominal sound pressure level', value: '96 dB' },
+          { label: 'Ear pads', value: 'Velour, replaceable' },
+        ],
+      },
+      {
+        group: 'Cable and connectors',
+        rows: [
+          { label: 'Cable', value: '3 m coiled on the 250 Ω model, 3 m straight on the 80 Ω model' },
+          { label: 'Detachable', value: 'No — the cable is fixed and enters one ear cup' },
+          { label: 'Plug', value: '3.5 mm mini-jack, with a screw-on 6.35 mm adapter' },
+        ],
+      },
+      {
+        group: 'Physical',
+        rows: [
+          { label: 'Weight', value: '250 g without cable; 375 g with the cable' },
+          { label: 'Headband', value: 'Spring steel' },
+        ],
+      },
+      {
+        group: 'Notable limitations',
+        items: [
+          'The cable is not detachable, so a damaged lead means a repair rather than a swap.',
+          'There is no microphone, no Bluetooth and no noise cancellation.',
+          'The open-back cups leak sound outwards, which makes this a poor choice next to an open microphone.',
+          'Beyerdynamic’s technical-data table does not list the box contents, so this page does not either.',
+        ],
+      },
+    ],
+  },
+  'beyerdynamic-dt-770-pro-x': {
+    slug: 'beyerdynamic-dt-770-pro-x',
+    displayName: 'Beyerdynamic DT 770 PRO X',
+    status: 'available',
+    product: {
+      name: 'Beyerdynamic DT 770 PRO X',
+      category: 'Audio & Wearables',
+      categorySlug: 'audio-wearables',
+      brand: 'Beyerdynamic',
+      buyUrl: 'https://link.amazon/B07SSpWZ7',
+      addedAt: '2026-12-08',
+      description:
+        'A closed-back studio headphone built on the 48 Ω STELLAR.45 driver, with a detachable 3 m cable that locks into a mini-XLR socket and replaceable parts.',
+      features: [
+        'Closed-back, over-ear studio design',
+        '48 Ω STELLAR.45 dynamic driver',
+        'Detachable 3 m cable with a lockable 3-pin mini-XLR connector',
+        '5 Hz to 40,000 Hz frequency response',
+        'Screw-on 6.35 mm adapter included',
+      ],
+    },
+    specSource:
+      "Beyerdynamic's DT 770 PRO X product page and technical-data table on beyerdynamic.com (the 100-year limited-edition page now redirects to the standard model), read in December 2026",
+    metaDescription:
+      'Beyerdynamic DT 770 PRO X specs: closed-back 48 ohm studio headphones with a STELLAR.45 driver, a detachable 3 m mini-XLR cable and a 5 Hz to 40 kHz rating.',
+    images: [
+      '/product-images/beyerdynamic-dt-770-pro-x-01.webp',
+      '/product-images/beyerdynamic-dt-770-pro-x-02.webp',
+      '/product-images/beyerdynamic-dt-770-pro-x-03.webp',
+      '/product-images/beyerdynamic-dt-770-pro-x-04.webp',
+    ],
+    highlights: [
+      { label: 'Design', value: 'Closed-back' },
+      { label: 'Driver', value: 'STELLAR.45' },
+      { label: 'Impedance', value: '48 Ω' },
+      { label: 'Weight', value: '305 g without cable' },
+      { label: 'Cable', value: '3 m, detachable' },
+    ],
+    keySpecs: [
+      { label: 'Acoustic design', value: 'Closed-back, over-ear' },
+      { label: 'Driver', value: 'STELLAR.45 dynamic driver' },
+      { label: 'Impedance', value: '48 Ω' },
+      { label: 'Frequency response', value: '5 Hz to 40,000 Hz' },
+      { label: 'Sound pressure level', value: '98 dB at 1 mW / 500 Hz; 112 dB at 1 V / 500 Hz' },
+      { label: 'Weight', value: '305 g without cable' },
+      { label: 'Cable', value: '3 m straight, single-sided, detachable' },
+      { label: 'Connection', value: 'Wired only' },
+    ],
+    additionalInfo: [
+      { label: 'Brand', value: 'Beyerdynamic' },
+      { label: 'Model', value: 'DT 770 PRO X' },
+      { label: 'Connector', value: 'Lockable 3-pin mini-XLR at the ear cup' },
+      { label: 'Plug', value: 'Gold-plated 3.5 mm, with a screw-on 6.35 mm adapter' },
+      { label: 'Headband', value: 'With a fontanelle recess' },
+      { label: 'Microphone', value: 'None' },
+    ],
+    specs: [
+      {
+        group: 'Audio',
+        rows: [
+          { label: 'Acoustic design', value: 'Closed-back, over-ear' },
+          { label: 'Driver', value: 'STELLAR.45 dynamic driver' },
+          { label: 'Impedance', value: '48 Ω' },
+          { label: 'Frequency response', value: '5 Hz to 40,000 Hz' },
+          { label: 'Sound pressure level', value: '98 dB at 1 mW / 500 Hz; 112 dB at 1 V / 500 Hz' },
+        ],
+      },
+      {
+        group: 'Cable and connectors',
+        rows: [
+          { label: 'Cable', value: '3 m straight, single-sided' },
+          { label: 'Detachable', value: 'Yes, with a lockable 3-pin mini-XLR' },
+          { label: 'Plug', value: 'Gold-plated 3.5 mm, with a screw-on 6.35 mm adapter' },
+        ],
+      },
+      {
+        group: 'Physical',
+        rows: [
+          { label: 'Weight', value: '305 g without cable' },
+          { label: 'Headband', value: 'With a fontanelle recess' },
+          { label: 'Finish', value: 'Black' },
+        ],
+      },
+      {
+        group: 'Notable limitations',
+        items: [
+          'Closed-back is not noise cancellation: there is no ANC, no Bluetooth and no microphone.',
+          'This was Beyerdynamic’s 100-year limited edition; the manufacturer now sells the same model as the standard DT 770 PRO X, so the box wording varies by stock.',
+          'The product page states no water-resistance rating and no alternative colours.',
+        ],
+      },
+    ],
+  },
   'sony-wh-1000xm5-headphones': {
     slug: 'sony-wh-1000xm5-headphones',
     // Prices entered by hand by the owner on 2026-10-21; not fetched from any API.
@@ -5923,6 +6437,194 @@ export const QUICK_LOOK: Record<string, QuickLookEntry> = {
           '4MOTION costs about three to four mpg combined against the front-wheel-drive version of the same trim.',
           'Volkswagen’s pricing sheet and press kit did not list a consolidated paint palette, so this page gives none.',
           'Every output and rating is Volkswagen’s own published figure; this page is not a road test.',
+        ],
+      },
+    ],
+  },
+
+  // ── Headphones (2026-12-08) ───────────────────────────────────────────────
+  // Standalone: not in the catalog, so no shop card and no /product page. Every
+  // value below is Apple's own published figure, from the technical
+  // specifications page and the 16 March 2026 newsroom announcement.
+  'apple-airpods-max-2': {
+    slug: 'apple-airpods-max-2',
+    // Apple's own US store figure, read on the date below. The Amazon button
+    // sits on the same page: owner decision of 2026-10-21 (memory.md rule 3).
+    priceBox: {
+      label: "Apple's US store price",
+      amount: '$549',
+      asOf: '2026-12-08',
+      source:
+        "Apple's US online store, checked December 8, 2026; MacRumors' AirPods Max roundup also gives $549",
+    },
+    displayName: 'Apple AirPods Max 2',
+    status: 'available',
+    product: {
+      name: 'Apple AirPods Max 2',
+      category: 'Audio & Wearables',
+      categorySlug: 'audio-wearables',
+      brand: 'Apple',
+      buyUrl: 'https://link.amazon/B05ccvrwN',
+      addedAt: '2026-12-08',
+      description:
+        "Apple's second-generation over-ear headphones: an H2 chip in each ear cup, up to 1.5x more Active Noise Cancellation than the previous generation, nine microphones and lossless audio over USB-C.",
+      features: [
+        'H2 headphone chip in each ear cup',
+        'Nine microphones: eight for Active Noise Cancellation and three for voice pickup',
+        'Up to 20 hours of listening with Active Noise Cancellation on',
+        'Lossless Audio and ultra-low latency audio over USB-C',
+        'Adaptive Audio, Transparency mode, Conversation Awareness and Voice Isolation',
+        '386.2 g, with a Smart Case that holds charge in an ultra-low-power state',
+      ],
+    },
+    specSource:
+      "Apple's AirPods Max 2 technical specifications page and its newsroom announcement of March 16, 2026, both read in December 2026, together with MacRumors' AirPods Max roundup for the launch price",
+    metaDescription:
+      'AirPods Max 2 spec sheet: the H2 chip in each ear cup, nine microphones, up to 20 hours with noise cancellation, USB-C lossless audio and the Smart Case.',
+    // Default gallery first (the four numbered files), then one image per
+    // colourway. 1.jfif and Blue.jfif are the same supplied picture, so the blue
+    // studio shot appears in both places on purpose.
+    images: [
+      '/product-images/apple-airpods-max-2-blue-studio.webp',
+      '/product-images/apple-airpods-max-2-starlight-box.webp',
+      '/product-images/apple-airpods-max-2-worn-starlight.webp',
+      '/product-images/apple-airpods-max-2-worn-midnight.webp',
+      '/product-images/apple-airpods-max-2-colour-blue.webp',
+      '/product-images/apple-airpods-max-2-colour-midnight.webp',
+      '/product-images/apple-airpods-max-2-colour-orange.webp',
+      '/product-images/apple-airpods-max-2-colour-purple.webp',
+      '/product-images/apple-airpods-max-2-colour-silver.webp',
+      '/product-images/apple-airpods-max-2-colour-starlight.webp',
+    ],
+    imageAlts: [
+      'Blue AirPods Max 2 over-ear headphones against a pink studio backdrop',
+      'Starlight AirPods Max 2 in an open white box on a white surface',
+      'Woman with her hair tied up wearing white over-ear headphones, arm raised',
+      'Man in sunglasses and a grey hoodie wearing black over-ear headphones',
+      'Blue AirPods Max 2 shown side-on with both ear cushions visible',
+      'Midnight AirPods Max 2 on a dark studio surface',
+      'Orange AirPods Max 2 on a pale cream studio background',
+      'Purple AirPods Max 2 against a light lilac studio background',
+      'Silver AirPods Max 2 against a light grey studio background',
+      'Starlight AirPods Max 2 against a warm beige studio backdrop',
+    ],
+    highlights: [
+      { label: 'Chip', value: 'H2 in each ear cup' },
+      { label: 'Microphones', value: 'Nine in total' },
+      { label: 'Listening time', value: 'Up to 20 h' },
+      { label: 'Weight', value: '386.2 g' },
+      { label: 'Bluetooth', value: 'Version 5.3' },
+    ],
+    // The chips move the main image only; the price box above is one figure and
+    // does not change with the colour. Apple publishes five colours — Silver is
+    // in the supplied image set but is not one of them, so the note says so.
+    variants: [
+      {
+        label: 'Colour',
+        options: [
+          { label: 'Default' },
+          { label: 'Blue' },
+          { label: 'Midnight' },
+          { label: 'Orange' },
+          { label: 'Purple' },
+          { label: 'Silver' },
+          { label: 'Starlight' },
+        ],
+        note: 'Apple lists five colours for AirPods Max 2: Midnight, Starlight, Blue, Purple and Orange. Silver is shown because the supplied image set includes it, not as an Apple colourway.',
+      },
+    ],
+    variantImages: {
+      Default: '/product-images/apple-airpods-max-2-blue-studio.webp',
+      Blue: '/product-images/apple-airpods-max-2-colour-blue.webp',
+      Midnight: '/product-images/apple-airpods-max-2-colour-midnight.webp',
+      Orange: '/product-images/apple-airpods-max-2-colour-orange.webp',
+      Purple: '/product-images/apple-airpods-max-2-colour-purple.webp',
+      Silver: '/product-images/apple-airpods-max-2-colour-silver.webp',
+      Starlight: '/product-images/apple-airpods-max-2-colour-starlight.webp',
+    },
+    keySpecs: [
+      { label: 'Driver', value: 'Apple-designed dynamic driver' },
+      { label: 'Chip', value: 'Apple H2 headphone chip, one in each ear cup' },
+      { label: 'Noise cancellation', value: 'Up to 1.5x more than the previous generation, per Apple' },
+      { label: 'Listening modes', value: 'Active Noise Cancellation, Transparency and Adaptive Audio' },
+      { label: 'Listening time', value: 'Up to 20 hours with Active Noise Cancellation on' },
+      { label: 'Quick charge', value: '5 minutes for around 1.5 hours' },
+      { label: 'Connector', value: 'USB-C for charging and wired lossless audio' },
+      { label: 'Weight', value: '386.2 g (13.6 oz), including the cushions' },
+    ],
+    additionalInfo: [
+      { label: 'Brand', value: 'Apple' },
+      { label: 'Model', value: 'AirPods Max 2 (2026)' },
+      { label: 'Colours Apple lists', value: 'Midnight, Starlight, Blue, Purple and Orange' },
+      { label: 'In the box', value: 'AirPods Max 2, Smart Case, USB-C Charge Cable and documentation' },
+      { label: 'Controls', value: 'Digital Crown and a listening mode button, plus Siri' },
+      { label: 'Smart Case weight', value: '134.5 g (4.74 oz)' },
+      { label: 'Bluetooth', value: 'Version 5.3' },
+    ],
+    specs: [
+      {
+        group: 'Audio',
+        rows: [
+          { label: 'Driver', value: 'Apple-designed dynamic driver' },
+          { label: 'Amplifier', value: 'Custom high dynamic range amplifier' },
+          { label: 'Equalisation', value: 'Adaptive EQ' },
+          { label: 'Spatial audio', value: 'Personalized Spatial Audio with dynamic head tracking' },
+          { label: 'Lossless audio', value: 'Over USB-C, with ultra-low latency audio' },
+          { label: 'Recording', value: 'Studio-quality audio recording' },
+        ],
+      },
+      {
+        group: 'Noise cancellation and calls',
+        rows: [
+          {
+            label: 'Active Noise Cancellation',
+            value: 'Up to 1.5x more effective than the previous generation, per Apple',
+          },
+          { label: 'Transparency mode', value: 'Yes, with a new DSP algorithm Apple says is more natural' },
+          { label: 'Adaptive Audio', value: 'Yes — mixes cancellation and Transparency automatically' },
+          { label: 'Conversation Awareness', value: 'Yes' },
+          { label: 'Voice Isolation', value: 'Yes' },
+          { label: 'Loud Sound Reduction', value: 'Yes' },
+          { label: 'Microphones', value: 'Nine: eight for cancellation, three for voice pickup (two shared)' },
+        ],
+      },
+      {
+        group: 'Battery and charging',
+        rows: [
+          { label: 'Listening time', value: 'Up to 20 hours with Active Noise Cancellation on' },
+          { label: 'Quick charge', value: '5 minutes for around 1.5 hours of listening' },
+          { label: 'Charging port', value: 'USB-C' },
+          { label: 'Smart Case', value: 'Storage puts the headphones in an ultra-low-power state that holds charge' },
+        ],
+      },
+      {
+        group: 'Connectivity and controls',
+        rows: [
+          { label: 'Bluetooth', value: 'Version 5.3' },
+          { label: 'Wired audio', value: 'USB-C, for lossless and ultra-low latency listening' },
+          { label: 'Digital Crown', value: 'Volume, play/pause, calls, camera remote, track skip and Siri' },
+          { label: 'Listening mode button', value: 'Switches between the listening modes' },
+          { label: 'Siri', value: '“Siri” or “Hey Siri”, with Siri Interactions' },
+          { label: 'Live Translation', value: 'Yes, for in-person conversation' },
+        ],
+      },
+      {
+        group: 'Physical',
+        rows: [
+          { label: 'Dimensions', value: '168.6 x 83.4 x 187.3 mm, including the cushions' },
+          { label: 'Weight', value: '386.2 g (13.6 oz) with cushions; Smart Case 134.5 g (4.74 oz)' },
+          { label: 'Sensors', value: 'Optical, position, case-detect and accelerometer in each cup; gyroscope in the left' },
+          { label: 'In the box', value: 'AirPods Max 2, Smart Case, USB-C Charge Cable and documentation' },
+        ],
+      },
+      {
+        group: 'Notable limitations',
+        items: [
+          'Apple publishes no Bluetooth codec list for this model, so this page names none.',
+          'Apple lists no water- or sweat-resistance rating on the specification page.',
+          'No folding step is described; the headphones travel in the Smart Case.',
+          'The number of devices that can be connected at once is not stated on the specification page.',
+          'Apple notes that on non-Apple devices some functionality may be limited.',
         ],
       },
     ],
