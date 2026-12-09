@@ -57,9 +57,11 @@ const MAIN_SIZES = '(max-width: 900px) 90vw, 520px'
  *   background.
  * - An arrow or thumbnail that is hovered, pressed or focused preloads the
  *   image it leads to, so intent starts the fetch before the click.
- * - A mounted image stays mounted and stays painted underneath, so going back
- *   is instant and no refetch, and the previous frame covers the box while the
- *   next one decodes (the box has a fixed 1:1 ratio, so nothing shifts either).
+ * - A mounted image stays mounted, so going back is instant and no refetch.
+ *   Only the image that is on screen is painted: the active image takes the box
+ *   once it is decoded, and until then the image already shown stays in it. No
+ *   other mounted layer can paint, so a step never exposes a third image (the
+ *   box has a fixed 1:1 ratio, so nothing shifts either).
  */
 export default function QuickLookGallery({
   images,
@@ -78,14 +80,28 @@ export default function QuickLookGallery({
   const firstIndex = useRef(initialIndex)
   const [active, setActive] = useState(initialIndex)
   const [mounted, setMounted] = useState<number[]>([initialIndex])
-  // The front image is visible from the first server-rendered paint, exactly as
-  // before: it is the page's LCP candidate and must not wait for hydration. The
-  // opacity gate exists only for the images mounted later, so the previous
-  // frame stays visible while the next one decodes.
+  // Images that are downloaded AND decoded. The page's first image starts here,
+  // because it is the LCP candidate and must paint from the server HTML without
+  // waiting for hydration. Everything else joins on load, and only the painted
+  // layer (below) is ever visible.
   const [loaded, setLoaded] = useState<number[]>([initialIndex])
+  // The image that is painted in the box. It becomes the active image once that
+  // image is decoded; until then the image already on screen stays painted.
+  const [shown, setShown] = useState(initialIndex)
 
   const total = images.length
   const activeIdx = total ? active % total : 0
+
+  // Only the front layer paints. `active` alone is not enough: a step whose
+  // image is still decoding has no pixels to show, and without this the box
+  // falls back to whichever mounted image finished loading last — a third image
+  // that flashes on its way past.
+  const activeReady = loaded.includes(activeIdx)
+  const frontIdx = activeReady ? activeIdx : shown
+
+  useEffect(() => {
+    if (activeReady && shown !== activeIdx) setShown(activeIdx)
+  }, [activeReady, activeIdx, shown])
 
   // Mounting an image is what fetches it, so this is the only place that ever
   // adds one — from a step, a variant pick or an intent preload.
@@ -132,7 +148,7 @@ export default function QuickLookGallery({
   const showSeeAll = images.length > MAX_THUMBS + 1
   const inlineThumbs = showSeeAll ? images.slice(0, MAX_THUMBS) : images
 
-  const currentAlt = alts[activeIdx] ?? alts[0] ?? altFallback
+  const currentAlt = alts[frontIdx] ?? alts[0] ?? altFallback
 
   const show = (position: number) => {
     setActive(((position % total) + total) % total)
@@ -218,21 +234,27 @@ export default function QuickLookGallery({
                   alt={alts[position] ?? altFallback}
                   width={640}
                   height={640}
-                  className={
-                    position === activeIdx ? 'ql-gallery-img active' : 'ql-gallery-img'
-                  }
+                  className={position === frontIdx ? 'ql-gallery-img active' : 'ql-gallery-img'}
                   data-loaded={loaded.includes(position) ? 'true' : undefined}
                   // The page's front image is the LCP candidate; everything
                   // mounted later is a navigation step, not a first paint.
                   fetchPriority={position === firstIndex.current ? 'high' : undefined}
-                  aria-hidden={position === activeIdx ? undefined : true}
+                  aria-hidden={position === frontIdx ? undefined : true}
                   ref={(element) => {
                     // An image served from cache can finish before React
                     // attaches onLoad; `complete` catches that case so the
                     // first image is never left at opacity 0.
                     if (element?.complete) markLoaded(position)
                   }}
-                  onLoad={() => markLoaded(position)}
+                  onLoad={(event) => {
+                    // "Ready" has to mean ready to paint, not only downloaded:
+                    // decoding first keeps the one-frame swap off a frame the
+                    // compositor cannot fill yet.
+                    const element = event.currentTarget
+                    const done = () => markLoaded(position)
+                    if (element.decode) element.decode().then(done, done)
+                    else done()
+                  }}
                 />
               ))}
             </span>

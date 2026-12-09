@@ -7555,9 +7555,16 @@ button {
 /* The stage image is a stack of the images the visitor has reached: opening the
    page mounts the front image alone, and each step mounts one more (see
    QuickLookGallery.tsx). Every mounted image fills the same fixed 1:1 box, so a
-   swap never shifts layout. A loaded image stays painted underneath — the
-   previous frame covers the box while the next one decodes, and going back is
-   an instant swap instead of a refetch. */
+   swap never shifts layout, and they stay mounted so going back is an instant
+   swap instead of a refetch.
+
+   Exactly one layer paints: `.active`, which the component puts on the image
+   that is on screen. The active image only takes it once it is decoded, so the
+   picture already showing stays put until the next one is ready and the swap
+   lands in a single frame. An earlier version painted every loaded image and
+   let the active one sit above them at opacity 0 while it loaded, so whichever
+   image finished loading last showed through — a different image flashing
+   mid-step. No transition here: a fade would mean two images at once. */
 .ql-gallery-figure {
   position: relative;
   display: block;
@@ -7573,15 +7580,11 @@ button {
   height: 100%;
   object-fit: contain;
   opacity: 0;
-  transition: opacity 0.15s ease;
-}
-
-.ql-gallery-main .ql-gallery-img[data-loaded] {
-  opacity: 1;
 }
 
 .ql-gallery-main .ql-gallery-img.active {
   z-index: 1;
+  opacity: 1;
 }
 
 .ql-gallery-emoji {
