@@ -3609,7 +3609,7 @@ export const QUICK_LOOK_GUIDES: Record<string, QuickLookGuide> = {
         heading: 'Apple HomeView dimensions and size',
         paragraphs: [
           'Apple publishes three dimensions for each model and does not label them as width, height or depth. The table below keeps Apple’s order rather than assign labels the specification page does not use, so check Apple’s own diagram if you need to know which measurement faces which way.',
-          'On the tabletop model the second and third figures are ranges rather than single numbers, and its display sits on a stainless steel hinge that lets you tilt it. The wall-mounted model is a flat panel. Apple’s only footnote to these figures says size and weight vary by manufacturing process.',
+          'On the tabletop model the second and third figures are ranges rather than single numbers, and its display sits on a stainless steel hinge that lets you tilt it. The wall-mounted model is a flat panel, and its 0.39 in (0.98 cm) figure is the panel’s thickness. Apple’s only footnote to these figures says size and weight vary by manufacturing process.',
         ],
         table: {
           head: ['Model', 'Apple’s 1st figure', '2nd figure', '3rd figure', 'Weight'],
@@ -3807,9 +3807,14 @@ export const QUICK_LOOK_GUIDES: Record<string, QuickLookGuide> = {
           'Apple states that Apple HomeView is not available for sale in the European Union because Siri AI is currently unavailable in iOS in the EU, and that it is working with the EU on a path forward. Siri AI on HomeView starts in English in the US, Australia, Canada, India, New Zealand, Singapore, South Africa and the UK, with Canadian French promised later by software update.',
       },
       {
-        question: 'How big is Apple HomeView?',
+        question: 'What are the Apple HomeView dimensions?',
         answer:
-          'Apple lists three dimensions per model without labelling them. The tabletop model is 5.73 in (14.55 cm), then 5.38–6.82 in (13.67–17.32 cm), then 3.78–5.13 in (9.60–13.02 cm); the wall-mounted model is 5.73 in (14.55 cm), 5.73 in (14.55 cm) and 0.39 in (0.98 cm). The screen measures 6.98 inches diagonally. The product is usually searched for as Home View, but Apple’s own name is the single word HomeView.',
+          'Apple lists three dimensions per model without labelling them. The tabletop model is 5.73 in (14.55 cm), then 5.38–6.82 in (13.67–17.32 cm), then 3.78–5.13 in (9.60–13.02 cm); the wall-mounted model is 5.73 in (14.55 cm), 5.73 in (14.55 cm) and 0.39 in (0.98 cm). The screen measures 6.98 inches diagonally.',
+      },
+      {
+        question: 'How thick is the wall-mounted Apple HomeView?',
+        answer:
+          'Apple lists the wall-mounted model as 5.73 in (14.55 cm), 5.73 in (14.55 cm) and 0.39 in (0.98 cm). Apple does not label the three dimensions, but the 0.39 in (0.98 cm) figure is the panel’s thickness.',
       },
       {
         question: 'How much does Apple HomeView weigh?',

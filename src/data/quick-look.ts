@@ -3550,9 +3550,9 @@ export const QUICK_LOOK: Record<string, QuickLookEntry> = {
       url: 'https://www.apple.com/shop/buy-home/apple-homeview',
       note: 'Opens Apple’s US store in a new tab.',
     },
-    metaTitle: 'Apple HomeView Specs, Dimensions & Buying Guide',
+    metaTitle: 'Apple HomeView Dimensions, Specs & Buying Guide',
     metaDescription:
-      'Apple HomeView spec sheet: the 7-inch Liquid Retina display, A18 chip, Siri AI, audio system, colors, both models and what a wall mount needs.',
+      'Apple HomeView spec sheet: the 7-inch Liquid Retina display, A18 chip, Siri AI, colors, dimensions and what the wall-mounted model needs.',
     // Position-matched to `images` below, and written while looking at each
     // file. They are renders — Apple has published no photographs these could
     // copy — so the wording says "render" and names only what the picture shows.

@@ -951,7 +951,7 @@ export const POSTS: BlogPost[] = [
         },
       },
     ],
-    metaTitle: 'Apple HomeView: $299 Price, Specs & Features',
+    metaTitle: 'Apple HomeView Price, Release Date, Specs & Size (2026)',
     metaDescription:
       'Apple HomeView is a $299 smart display with a 7-inch screen and Siri AI, available since November 13. See specs, colors, wall mounts and who should buy.',
     // The markup headline states the price, which the H1 deliberately leaves
@@ -994,11 +994,6 @@ export const POSTS: BlogPost[] = [
         question: 'Do I need an iPhone to use Siri AI on HomeView?',
         answer:
           'To get personal context you need an iPhone or iPad that supports Apple Intelligence. Without one, Siri AI is limited to world knowledge and music discovery.',
-      },
-      {
-        question: 'How big is Apple HomeView?',
-        answer:
-          'Apple lists three dimensions for each model and does not label them as width, height or depth. For the tabletop model it gives 5.73 in (14.55 cm), 5.38–6.82 in (13.67–17.32 cm) and 3.78–5.13 in (9.60–13.02 cm), with a weight of 2.1 lb (952 g). The wall-mounted model is 5.73 in (14.55 cm), 5.73 in (14.55 cm) and 0.39 in (0.98 cm), at 0.63 lb (286 g). The screen measures 6.98 inches diagonally.',
       },
       {
         question: 'What is in the box with Apple HomeView?',
