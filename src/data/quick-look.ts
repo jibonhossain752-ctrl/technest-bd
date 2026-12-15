@@ -2162,8 +2162,9 @@ export const QUICK_LOOK: Record<string, QuickLookEntry> = {
     // and Apple's support guidance on dust, sweat and water resistance.
     specSource:
       "Apple's AirPods Pro 3 technical specifications page and hearing-health page, Apple's AirPods Pro 3 newsroom announcement, and Apple's published guidance on dust, sweat and water resistance — all checked against Apple's own pages in October 2026",
+    metaTitle: 'Apple AirPods Pro 3 Specs: Weight, Battery & Buying Guide',
     metaDescription:
-      "AirPods Pro 3 spec sheet: the H2 chip, Apple's noise-cancellation claims, hearing health tools, heart-rate sensing and an IP57 rating for earbuds and case.",
+      "AirPods Pro 3 spec sheet: each earbud weighs 5.55 g, plus the H2 chip, Apple's noise-cancellation claims, hearing health tools and an IP57 rating.",
     images: [
       '/product-images/apple-airpods-pro-3-earbuds-charging-case.webp',
       '/product-images/apple-airpods-pro-3-retail-box.webp',
@@ -4249,7 +4250,7 @@ export const QUICK_LOOK: Record<string, QuickLookEntry> = {
     specSource:
       "Anker's soundcore P20i product page on soundcore.com, plus the official P20i / R50i / P25i (A3949) user guide on service.soundcore.com, checked in October 2026",
     metaDescription:
-      'Soundcore R50i spec sheet: 10 mm drivers, Bluetooth 5.3, IPX5 water resistance, 10 hours per charge and 30 hours with the charging case, plus 22 EQ presets.',
+      'Soundcore R50i spec sheet: 10 mm drivers, Bluetooth 5.3, IPX5 water resistance, 10 hours per charge, 30 hours with the case and 22 EQ presets.',
     images: [
       '/product-images/soundcore-r50i-black.webp',
       '/product-images/soundcore-r50i-navy-blue.webp',
@@ -4768,7 +4769,7 @@ export const QUICK_LOOK: Record<string, QuickLookEntry> = {
       'The images above are illustrations of the Nintendo Switch 2 system, not photographs of a retail unit.',
     metaTitle: 'Nintendo Switch 2 Specs, Bundles & Buying Guide',
     metaDescription:
-      'Nintendo Switch 2 specs, screen, storage, Joy-Con 2, dock and what each bundle includes, checked against Nintendo’s own pages.',
+      'Nintendo Switch 2 spec sheet: 7.9-inch 120 Hz screen, 256 GB storage, Joy-Con 2, dock and what each bundle includes, checked against Nintendo’s pages.',
     // Position-matched to `images` below and written while looking at each file.
     // They are illustrations rather than Nintendo photographs, so the wording
     // says “render” and names only what each picture shows.

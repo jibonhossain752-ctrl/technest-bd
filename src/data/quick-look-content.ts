@@ -2115,6 +2115,11 @@ export const QUICK_LOOK_GUIDES: Record<string, QuickLookGuide> = {
         answer:
           'No. Apple states that Live Translation requires an Apple Intelligence-enabled iPhone running iOS 26 or later, and that language and region availability apply.',
       },
+      {
+        question: 'How much does one AirPods Pro 3 earbud weigh?',
+        answer:
+          'One earbud weighs 5.55 g (0.20 oz), and the charging case weighs 43.99 g (1.55 oz), according to the specifications listed on this sheet.',
+      },
     ],
     links: [
       {
@@ -4581,9 +4586,9 @@ export const QUICK_LOOK_GUIDES: Record<string, QuickLookGuide> = {
           'Anker rates 10 hours of playback on a single charge and 30 hours in total with the charging case. A 10-minute charge in the case gives 2 hours of playback.',
       },
       {
-        question: 'Are the soundcore R50i earbuds waterproof?',
+        question: 'Is the Soundcore R50i waterproof?',
         answer:
-          'They carry an IPX5 rating, which covers water jets. That suits sweat and rain, but the X means dust protection is not rated, and the earbuds are not rated for swimming.',
+          'No — the earbuds carry an IPX5 rating, which covers water jets. That suits sweat and rain, but the X means dust protection is not rated, and the earbuds are not rated for swimming.',
       },
       {
         question: 'Which Bluetooth version do the soundcore R50i use?',
@@ -5524,6 +5529,11 @@ export const QUICK_LOOK_GUIDES: Record<string, QuickLookGuide> = {
         question: 'How much do the Nintendo Switch 2 bundles cost?',
         answer:
           'Nintendo’s US store listed them on October 28, 2026: the Mario Kart World bundle at $549.99, the Nintendo Switch Sports Resort bundle at $529.99 and the Legend of Zelda 40th Anniversary Edition at $519.99. The Choose Your Game bundle is $499.99 — its launch price, unchanged on Nintendo’s store when this page was checked — and Nintendo calls it a limited-time bundle while supplies last. None of them is different hardware; they differ by the game download, and the Zelda Edition includes no game at all.',
+      },
+      {
+        question: 'What are the Nintendo Switch 2 specs and price?',
+        answer:
+          'Nintendo lists a 7.9-inch 1920 × 1080 LCD touch screen with HDR10 and variable refresh rate up to 120 Hz, 256 GB of internal UFS storage expandable with microSD Express cards up to 2 TB, a dock that outputs up to 3840 × 2160 (4K) at 60 fps, and a 5220 mAh battery rated at approximately 2 to 6.5 hours. On price, Nintendo’s US store listed the console on its own at $499.99 when checked for this page on October 28, 2026, and the current bundles run from $499.99 to $549.99.',
       },
       {
         question: 'How big is the Nintendo Switch 2 screen?',
