@@ -96,7 +96,7 @@ export interface BlogPost {
 export const POSTS: BlogPost[] = [
   {
     slug: 'best-gaming-headset-under-100-ps5-switch-2',
-    title: 'Best Gaming Headset Under $100 for PS5 & Switch 2',
+    title: 'Best Gaming Headset Under $100 for PS5 & Switch 2 (2026)',
     excerpt:
       'Wireless dongles, Bluetooth limits, microphone types and fit decide whether a headset works on a PS5 or a Switch 2. Here is what each console accepts, and five headsets under $100 checked against their makers’ own pages.',
     category: 'Gaming Gear',
@@ -257,9 +257,9 @@ export const POSTS: BlogPost[] = [
       { link: { href: '/quick-look/nintendo-switch-2-console', label: 'full Nintendo Switch 2 specs' } },
       { link: { href: '/blog/nintendo-switch-2-vs-ps5-which-to-buy', label: 'Switch 2 vs PS5' } },
     ],
-    metaTitle: 'Best Gaming Headset Under $100 for PS5 & Switch 2',
+    metaTitle: 'Best Gaming Headset Under $100 for PS5 & Switch 2 (2026)',
     metaDescription:
-      "Best gaming headset under $100 for PS5 and Switch 2: wireless dongles, mic, battery and comfort, checked against each maker's own specs.",
+      "Best gaming headset under $100 for PS5 and Switch 2: wireless options, mic, battery and comfort, checked against each maker's own specs.",
     altText: 'Headset on a stand beside a controller in front of a TV',
     faq: [
       {
@@ -286,6 +286,11 @@ export const POSTS: BlogPost[] = [
         question: 'How long do these headset batteries last?',
         answer:
           'The makers’ figures: Logitech rates the G325 at 24+ hours, Turtle Beach rates the Stealth 500 for Switch 2 at up to 40 hours, and PowerA rates the LS500 at up to 50 hours in wireless mode and 70 over Bluetooth. The two wired sets have no battery.',
+      },
+      {
+        question: 'What is the best PS5 headset under $100?',
+        answer:
+          'This guide does not name a single winner; it shortlists five headsets under $100 by what each maker states. For a PS5, the wired Razer BlackShark V2 X and SteelSeries Arctis Nova 1 connect through the DualSense 3.5 mm jack, the wireless PowerA LucidSound LS500 uses its USB adapter, and Logitech’s G325 LIGHTSPEED lists PS5 support — it is also the only pick whose maker states both PS5 and Switch 2. Turtle Beach makes no PS5 claim for the Stealth 500 for Switch 2.',
       },
     ],
     primaryKeyword: 'best gaming headset under $100',
@@ -476,7 +481,7 @@ export const POSTS: BlogPost[] = [
       { link: { href: '/quick-look/nintendo-switch-2-console', label: 'full Nintendo Switch 2 specs' } },
       { link: { href: '/blog/nintendo-switch-2-vs-ps5-which-to-buy', label: 'Switch 2 vs PS5' } },
     ],
-    metaTitle: 'Best TV for Gaming: PS5, Switch 2 & Esports',
+    metaTitle: 'Best TV for Gaming in 2026: PS5, Switch 2 & Esports',
     metaDescription:
       'Choosing the best TV for gaming? See what matters for PS5, Switch 2 and esports: refresh rate, input lag, HDMI 2.1, panel type and size.',
     altText:
@@ -522,6 +527,16 @@ export const POSTS: BlogPost[] = [
         answer:
           'LG, Sony and TCL list it: the LG C6 lists “Dolby Vision / HDR10 / HLG”, the Sony BRAVIA 8 II lists “HDR10, HLG, Dolby Vision”, and the TCL QM7L lists “Dolby Vision IQ / HDR10 / HDR 10+ / HLG”. Samsung’s S95H lists “HDR 10+ Yes (Adaptive / Gaming / Advanced)” and no Dolby Vision, and RTINGS also records Dolby Vision as “No” for it. Hisense’s product page for the U7SG lists no HDR formats at all; RTINGS reports Dolby Vision and HDR10+ support.',
       },
+      {
+        question: 'Which TV is best for PS5 and Switch 2?',
+        answer:
+          'This guide compares five sets on their makers’ own specs rather than naming one winner. Choose the Samsung S95H if the room is bright and you want every HDMI input to carry 4K at 120 Hz or more. Choose the LG C6 if you want OLED in a smaller size (it is the only set here from 42 inches), the lowest measured input lag of the group and Dolby Vision. Choose the Sony BRAVIA 8 II if a PlayStation 5 is the main console and you want Sony’s Auto HDR Tone Mapping and Auto Genre Picture Mode. Choose the Hisense U7SG if the screen has to be very large and the room is bright. Choose the TCL QM7L if you want four HDMI 2.1 sockets and Dolby Vision at the value end.',
+      },
+      {
+        question: 'What do esports players look for in a gaming TV?',
+        answer:
+          'For console esports, the practical ceiling is a 120 Hz TV with VRR and low input lag: Sony caps the PS5 at 120 Hz output and Nintendo caps the Switch 2 at 120 fps. Size decides the rest — a 55-inch TV is usually watched from six to nine feet away and fills your view, while a 27-inch monitor sits an arm’s length away and keeps the whole frame in focus. If you play competitively on a PC, a monitor is better; if the same screen has to serve films, sport and a console in the living room, a 120 Hz TV is the better single purchase.',
+      },
     ],
     primaryKeyword: 'best TV for gaming',
     secondaryKeywords: [
@@ -536,6 +551,10 @@ export const POSTS: BlogPost[] = [
         label: 'Nintendo Switch 2 vs PS5: which to buy in 2026',
       },
       {
+        href: '/blog/best-gaming-headset-under-100-ps5-switch-2',
+        label: 'Best gaming headset under $100 for PS5 & Switch 2',
+      },
+      {
         href: '/blog/best-mechanical-keyboards-2026',
         label: '6 best mechanical keyboards for gaming (2026)',
       },
@@ -547,7 +566,7 @@ export const POSTS: BlogPost[] = [
   },
   {
     slug: 'nintendo-switch-2-vs-ps5-which-to-buy',
-    title: 'Nintendo Switch 2 vs PS5: Which to Buy in 2026?',
+    title: 'PS5 vs Switch 2: Which Console Should You Buy in 2026?',
     excerpt:
       'One is a handheld that docks to a TV for $499.99, the other a $649 disc console with a 1 TB SSD: what each costs at the makers’ own prices, and which one led US sales each month of 2026 that we could confirm.',
     category: 'Gaming Gear',
@@ -686,7 +705,7 @@ export const POSTS: BlogPost[] = [
       'That is not a clean sweep for either console. Nintendo’s led five of the six months we could confirm and Circana’s August report also had it as the best-selling console of 2026 so far, but the PS5 took September in both measures and led July on dollars. The market itself is contracting: Circana reported the average price paid for a new console in August at $541, a record for the month, which is why dollar rankings and unit rankings can point in different directions.',
       'To be clear about what the table is not: it carries no unit totals for either console, only which one Circana ranked first and on which measure, and a single month says nothing about lifetime sales. Months we could not confirm from Circana-sourced reporting, April among them, are left out rather than estimated.',
       { heading: 'Who Should Choose Which' },
-      'A short version, based only on the differences above:',
+      'Should you get a Switch 2 or a PS5? A short version, based only on the differences above:',
       {
         list: [
           'Choose the Nintendo Switch 2 if you want one device for the train and the television, you play Nintendo’s games, and $499.99 including the dock, both controllers and both cables is the budget you had in mind.',
@@ -708,9 +727,9 @@ export const POSTS: BlogPost[] = [
       'Four gaps are worth naming. Nintendo publishes no RAM capacity, core count or clock speed — its technical specifications say only “Custom processor made by NVIDIA” — so this comparison makes no performance claim in either direction. Nintendo’s store does not publish a price history, so the Switch 2’s original launch price cannot be confirmed from Nintendo’s own pages and is not stated here. Sony’s PlayStation Plus page lists its three plans without showing prices, so no subscription figure is quoted for the PS5. And the Legend of Zelda 40th Anniversary Edition carries no release date here because the dates we read for it did not agree; check Nintendo’s listing.',
       { link: { href: '/quick-look/playstation-5-disc-console-slim', label: 'full PS5 Slim specs' } },
     ],
-    metaTitle: 'Nintendo Switch 2 vs PS5: Which to Buy in 2026?',
+    metaTitle: 'PS5 vs Switch 2: Which Console Should You Buy in 2026?',
     metaDescription:
-      'Nintendo Switch 2 vs PS5 in 2026: price, portability, games and US sales compared, using Circana data and each maker’s own specs.',
+      'PS5 vs Switch 2 in 2026: price, portability, games and US sales compared, using Circana data and each maker’s own specs.',
     altText:
       'Render of a handheld console and a PlayStation 5 with DualSense controller',
     faq: [
@@ -749,8 +768,18 @@ export const POSTS: BlogPost[] = [
         answer:
           'No. It is the same Nintendo Switch 2 with a themed dock and green and gold Joy-Con 2, and Nintendo states that no game is included. It is a limited edition, so Nintendo’s store listing is the only reliable place to check availability, and this page does not state a release date for it because the dates we read did not agree.',
       },
+      {
+        question: 'Is the Switch 2 or PS5 cheaper in 2026?',
+        answer:
+          'The Switch 2 is cheaper. At Nintendo’s own US price on October 28, 2026 it was $499.99, against $649 for the PS5 with a disc drive and 1 TB of storage and $599 for the PS5 Digital Edition with 825 GB at PlayStation Direct on the same date. Those prices do not include a game, and tax and shipping are extra.',
+      },
+      {
+        question: 'Switch 2 vs PS5: which should you buy?',
+        answer:
+          'It depends on where you play and which games you want. Choose the Nintendo Switch 2 if you want one device for handheld and TV play, you play Nintendo’s games, and $499.99 including the dock and both controllers fits your budget. Choose the PlayStation 5 if your gaming happens on a TV, you want a 1 TB SSD and a disc drive, and the PS4 and PS5 library is the draw — Sony puts backwards compatibility at more than 8,500 PS4 games.',
+      },
     ],
-    primaryKeyword: 'Nintendo Switch 2 vs PS5',
+    primaryKeyword: 'PS5 vs Switch 2',
     secondaryKeywords: [
       'Switch 2 vs PS5 which to buy',
       'Nintendo Switch 2 price US',
@@ -760,6 +789,7 @@ export const POSTS: BlogPost[] = [
     keepBrowsing: [
       { href: '/quick-look/playstation-5-disc-console-slim', label: 'PlayStation 5 Slim spec sheet' },
       { href: '/quick-look/nintendo-switch-2-console', label: 'Nintendo Switch 2 spec sheet' },
+      { href: '/blog/best-gaming-headset-under-100-ps5-switch-2', label: 'Best gaming headset under $100 for PS5 & Switch 2' },
       { href: '/blog/ps5-spider-man-edition-and-game', label: 'PS5 Spider-Man Edition and game: what’s worth buying' },
     ],
   },

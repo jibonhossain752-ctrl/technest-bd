@@ -4471,6 +4471,7 @@ export const QUICK_LOOK: Record<string, QuickLookEntry> = {
     // or power-consumption figure for either model.
     specSource:
       "Sony Interactive Entertainment's PlayStation.Blog announcement of the slimmer PS5 (10 October 2023), which carries the console's published specification list, checked in October 2026",
+    metaTitle: 'PS5 Slim Specs & Buying Guide: Disc, SSD & 4K 120Hz',
     metaDescription:
       'PS5 Slim spec sheet: a 1 TB SSD, 16 GB of GDDR6 memory, a 4K 120 Hz HDMI 2.1 output, an Ultra HD Blu-ray disc drive and a 358 mm-wide chassis.',
     images: [
