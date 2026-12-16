@@ -3620,8 +3620,9 @@ export const POSTS: BlogPost[] = [
         'Multipoint pairing: lets you stay connected to a laptop and a phone at the same time.',
       ] },
       'A short rule of thumb: spend the budget on ANC quality and comfort, save on cosmetic extras. The flagship set you forget you are wearing will outlast the prettier one that ends up in a drawer.',
+      { link: { href: '/blog/bluetooth-6-explained', label: 'Bluetooth 6.0 for headphones: 4 things it changes' } },
     ],
-    metaTitle: 'Best Noise-Canceling Headphones for Every Budget',
+    metaTitle: 'Best Noise-Canceling Headphones for Every Budget (2026)',
     metaDescription:
       'The best noise-canceling headphones in 2026 — Sony WH-1000XM5 for flagship ANC and open-ear options for runners. Compare real prices and battery life.',
     altText: 'Sony WH-1000XM5 noise cancelling headphones on a desk',
@@ -4564,9 +4565,9 @@ export const POSTS: BlogPost[] = [
       { heading: 'What is the best price-to-ANC ratio right now?' },
       'And when you find a model you like, watch the price: flagships like the XM5 regularly drop from their $399.99 list price by 30% or more during sales, and the sub-$150 tier from Anker, Soundcore and JBL has closed most of the ANC gap for everyday use.',
     ],
-    metaTitle: 'NC Headphones Buying Guide: 5 Steps to the Right Pair',
+    metaTitle: 'Noise-Canceling Headphones Buying Guide: 5 Steps',
     metaDescription:
-      'Noise-canceling headphones buying guide — ANC quality tiers, call quality, battery life and multipoint explained. Best pick with real price.',
+      'Noise-canceling headphones buying guide — ANC quality tiers, call quality, battery life and multipoint explained for choosing the right pair.',
     altText: 'Sony WH-1000XM5 wireless headphones in hand',
     dealCard: {
       productSlug: 'sony-wh-1000xm5-headphones',
@@ -5421,9 +5422,9 @@ export const POSTS: BlogPost[] = [
         'Backward compatible: 6.0 buds work on 5.x phones; new features need both sides on 6.0.',
       ] },
     ],
-    metaTitle: 'Bluetooth 6.0 for Headphones: 4 Things It Changes',
+    metaTitle: 'Bluetooth 6.0 for Headphones: 4 Things It Changes (2026)',
     metaDescription:
-      'Bluetooth 6.0 explained — what changed for headphones, what did not, and why codecs still matter more than version numbers.',
+      'Bluetooth 6.0 explained: what changed for headphones, what did not, and why audio codecs still matter more than the version number.',
     altText: 'Open ear wireless headphones with Bluetooth 6.0',
     dealCard: {
       productSlug: 'narshton-open-ear-headphones',
@@ -5445,6 +5446,11 @@ export const POSTS: BlogPost[] = [
         question: 'Does Bluetooth 6.0 improve battery life?',
         answer:
           'The more efficient radio helps: headphones can deliver similar playtime from less power, which is why 24-hour claims are credible now.',
+      },
+      {
+        question: 'Is Bluetooth 6.0 backwards compatible?',
+        answer:
+          'Yes — 6.0 devices connect to Bluetooth 5.x phones, so you do not need to upgrade your phone. New features unlock only when both the phone and the headphones support them: a 6.0 earbud on a 5.3 phone behaves like a 5.3 earbud.',
       },
     ],
     lastUpdated: '2026-04-28',

@@ -625,6 +625,11 @@ export const QUICK_LOOK_GUIDES: Record<string, QuickLookGuide> = {
         href: '/quick-look/jbl-live-beam-3',
       },
       {
+        label: 'Technics EAH-AZ100',
+        description: 'Another LDAC pair, with Dolby Atmos head tracking and multipoint to three devices.',
+        href: '/quick-look/technics-eah-az100',
+      },
+      {
         label: 'Audio and wearables',
         description: 'Every headphone, earbud and wearable in the shop.',
         href: '/shop/audio-wearables',
@@ -1907,6 +1912,16 @@ export const QUICK_LOOK_GUIDES: Record<string, QuickLookGuide> = {
       },
     ],
     links: [
+      {
+        label: 'Apple AirPods Max 2',
+        description: 'Apple’s over-ear pair with an H2 chip in each ear cup and lossless audio over USB-C.',
+        href: '/quick-look/apple-airpods-max-2',
+      },
+      {
+        label: 'Sennheiser MOMENTUM 4 Wireless',
+        description: 'Sennheiser’s over-ear travel pair with adaptive ANC and up to 60 hours of playback.',
+        href: '/quick-look/sennheiser-momentum-4-wireless',
+      },
       {
         label: 'Audio & wearables',
         href: '/shop/audio-wearables',

@@ -1152,7 +1152,7 @@ export const QUICK_LOOK: Record<string, QuickLookEntry> = {
     specSource:
       "JBL's Tour Pro 3 product page on jbl.com.tw (Harman's regional JBL site; jbl.com returned a 403 to the reader), read in December 2026",
     metaDescription:
-      'JBL Tour Pro 3 specs: a 10.2 mm dynamic driver plus balanced armature, LDAC, Auracast, a touchscreen case and 44 hours of total playback with 6 microphones.',
+      'JBL Tour Pro 3 specs: a 10.2 mm dynamic driver plus balanced armature, LDAC, Auracast, a touchscreen case and 44 hours total playback with 6 microphones.',
     images: [
       '/product-images/jbl-tour-pro-3-01.webp',
       '/product-images/jbl-tour-pro-3-02.webp',
