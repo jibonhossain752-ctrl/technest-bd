@@ -8,7 +8,7 @@ import { Fragment } from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
-import { POSTS, getPostBySlug } from '@/data/posts'
+import { POSTS, getPostBySlug, type BlogPost } from '@/data/posts'
 import { PRODUCTS } from '@/data/products'
 import BlogCard from '@/components/BlogCard'
 import { toBlogCardPost } from '@/lib/blogCardPost'
@@ -185,6 +185,61 @@ function InlineDealImage({
   )
 }
 
+const RELATED_FORMAT_CATEGORIES = new Set([
+  'Roundup',
+  'Buying Guide',
+  'Explainer',
+  'Tips & Tricks',
+  'Review',
+])
+
+const RELATED_STOPWORDS = new Set([
+  'the', 'and', 'for', 'with', 'that', 'this', 'from', 'your', 'you', 'are',
+  'not', 'but', 'how', 'why', 'what', 'best', 'guide', 'review', 'under',
+  'vs', 'can', 'has', 'have', 'its', 'into', 'than', 'them', 'they', 'was',
+  'were', 'will', 'when', 'who', 'all', 'more', 'most', 'one', 'out', 'use',
+  'using', 'about', 'does', 'really', 'should', 'buy', 'buying', '2025',
+  '2026', 'price', 'specs', 'worth', 'get', 'need', 'needs', 'top', 'new',
+])
+
+function relatedPostsFor(post: BlogPost, all: BlogPost[]): BlogPost[] {
+  const words = (text: string) =>
+    new Set(
+      text
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, ' ')
+        .split(' ')
+        .filter((w) => w.length > 2 && !RELATED_STOPWORDS.has(w)),
+    )
+  const keywordWords = (p: BlogPost) =>
+    words([p.primaryKeyword ?? '', ...(p.secondaryKeywords ?? [])].join(' '))
+  const titleWords = (p: BlogPost) =>
+    words([p.title, p.slug.replace(/-/g, ' ')].join(' '))
+  const overlap = (a: Set<string>, b: Set<string>) => {
+    let n = 0
+    for (const w of a) if (b.has(w)) n += 1
+    return n
+  }
+
+  const postKeywords = keywordWords(post)
+  const postTitle = titleWords(post)
+  return all
+    .filter((p) => p.slug !== post.slug)
+    .map((p) => {
+      const keywordScore = overlap(postKeywords, keywordWords(p))
+      const titleScore = overlap(postTitle, titleWords(p))
+      const sameTopicCategory =
+        p.category === post.category &&
+        !RELATED_FORMAT_CATEGORIES.has(p.category)
+          ? 2
+          : 0
+      return { p, score: keywordScore * 3 + titleScore * 2 + sameTopicCategory }
+    })
+    .sort((a, b) => b.score - a.score || b.p.date.localeCompare(a.p.date))
+    .slice(0, 3)
+    .map(({ p }) => p)
+}
+
 export default async function BlogPostPage({ params }: BlogPostPageProps) {
   const { slug } = await params
   const post = getPostBySlug(slug)
@@ -194,7 +249,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
   // pictures never share one description (see src/lib/imageAlt.ts).
   const imageAlts = blogImageAlts(post)
 
-  const related = POSTS.filter((p) => p.slug !== post.slug).slice(0, 3)
+  const related = relatedPostsFor(post, POSTS)
   const deal = post.dealCard
   const product = deal
     ? PRODUCTS.find((p) => p.slug === deal.productSlug)
