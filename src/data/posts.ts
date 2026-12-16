@@ -1275,7 +1275,7 @@ export const POSTS: BlogPost[] = [
     ],
     metaTitle: 'iPhone Telephoto Lens & Camera Grip Kit: PGYTECH RetroVa',
     metaDescription:
-      'This iPhone telephoto lens and camera grip kit for iPhone 17 Pro Max adds a 2.35x lens, shutter and zoom controls, Bluetooth pairing and a MagSafe-ready case.',
+      'PGYTECH RetroVa iPhone 17 Pro Max kit: 2.35x telephoto camera lens, shutter and zoom controls, Bluetooth pairing and a MagSafe-ready case.',
     altText:
       'PGYTECH camera grip kit with its accessories',
     faq: [
@@ -2128,9 +2128,9 @@ export const POSTS: BlogPost[] = [
       { subheading: 'Is the Chessnut Evo Worth It?' },
       'For players who actually want to step away from a phone or laptop screen and play on a real board \u2014 against Chess.com or Lichess opponents, or against an AI that can match their actual skill level \u2014 the Evo covers that specific need well. At this price point, it\u2019s a serious-player purchase rather than an impulse buy; someone who just wants an occasional casual game may be better served by a simpler, cheaper electronic set.',
     ],
-    metaTitle: 'Best Electronic Chess Board With a Built-In AI Engine (2026)',
+    metaTitle: 'Best Electronic Chess Board With AI Engine (2026)',
     metaDescription:
-      'Chessnut Evo electronic chess board explained — built-in Maia AI engine, Stockfish analysis and full piece recognition, checked against the maker’s own specs.',
+      'Chessnut Evo electronic chess board explained — built-in Maia AI engine, Stockfish analysis and piece recognition, checked against the maker’s specs.',
     altText: 'Chessnut Evo electronic chess board with AI engine and physical chess pieces',
     faq: [
       {
@@ -2156,6 +2156,11 @@ export const POSTS: BlogPost[] = [
       {
         question: 'How long does the battery last?',
         answer: 'Up to 10 hours per charge.',
+      },
+      {
+        question: 'What is the best electronic chess board with AI?',
+        answer:
+          'The board covered in this guide is the Chessnut Evo: a standalone 12.3-inch electronic chess board with Maia, a human-like AI engine, and Stockfish for deep analysis built in.',
       },
     ],
     lastUpdated: '2026-10-05',
@@ -2778,9 +2783,9 @@ export const POSTS: BlogPost[] = [
       { heading: 'Which Bladeless Tower Fan Should You Buy?' },
       'If you want one fan that just works well for most rooms and has the review track record to back it up, start with the Dreo Pilot Max S. If your space is open or doesn\u2019t have a clear \u201Cfront\u201D for airflow to travel across, the Dreame MF10\u2019s wider coverage is worth the look. And if you\u2019ve always wanted the original Dyson bladeless experience and don\u2019t mind paying more for it, the Dyson Cool AM07 remains a solid, well-built choice.',
     ],
-    metaTitle: 'Bladeless Tower Fan 2026: Dreame vs Dyson vs Dreo',
+    metaTitle: 'Best Bladeless Tower Fan 2026: Dreame vs Dyson vs Dreo',
     metaDescription:
-      'We compared the Dreo Pilot Max S, Dreame MF10, and Dyson Cool AM07 on airflow, noise, smart features, and price to find the best bladeless tower fan for your room.',
+      'We compared the Dreo Pilot Max S, Dreame MF10 and Dyson Cool AM07 on airflow, noise, smart features and price to pick the best bladeless fan.',
     altText: 'Dreo, Dreame and Dyson bladeless tower fans comparison',
     faq: [
       {
@@ -2802,6 +2807,11 @@ export const POSTS: BlogPost[] = [
         question: 'Is the Dyson Cool AM07 worth the higher price?',
         answer:
           'It depends on your priorities. If build quality, brand reliability, and the smoothest possible airflow matter most to you, yes. If you\u2019re optimizing for airflow and smart features per dollar, the Dreo or Dreame options in this comparison offer more for less.',
+      },
+      {
+        question: 'Is the Dreame MF10 better than the Dyson Cool AM07?',
+        answer:
+          'It depends on what your room needs. The Dreame MF10 is built around 270° spatial airflow and temperature-adaptive output, which suits open rooms without one obvious front. The Dyson Cool AM07 focuses on build quality, smooth Air Multiplier airflow and a 2-year warranty, but the base model has no smart features and costs meaningfully more.',
       },
     ],
     lastUpdated: '2026-09-14',
@@ -3182,13 +3192,18 @@ export const POSTS: BlogPost[] = [
     ],
     metaTitle: 'Beni Camera Robot Review: The Mondo Robotics Companion',
     metaDescription:
-      'Mondo Robotics\u2019 Beni camera robot raised 24x its Kickstarter goal. Here\u2019s how the all-terrain 4K follow-robot works, pricing, and whether it\u2019s worth backing.',
+      'Mondo Robotics\u2019 Beni camera robot raised 24x its Kickstarter goal. How the all-terrain 4K follow-robot works, pricing, and whether it\u2019s worth backing.',
     altText: 'Beni all-terrain camera robot following a user outdoors',
     faq: [
       {
-        question: 'When will Beni ship?',
+        question: 'When will the Beni robot ship, and what is its release date?',
         answer:
           'Shipping is expected to begin around October 2026. Beni is still a Kickstarter product from Mondo Robotics, so treat the timeline as a target shared by a first-time hardware campaign.',
+      },
+      {
+        question: 'What is the Beni robot?',
+        answer:
+          'Beni is a 3.86-pound self-balancing, all-terrain camera robot from Mondo Robotics that follows you on grass, gravel, sidewalks and stairs while filming in 4K. It reached 17.9 mph and can jump up to 10 inches to clear curbs or short stairs.',
       },
       {
         question: 'How much does Beni cost?',
