@@ -1413,7 +1413,7 @@ export const POSTS: BlogPost[] = [
       { subheading: 'Is the LiberNovo Omni Pro Worth It?' },
       'If what you want is a chair that moves with you \u2014 a backrest that flexes instead of holding one shape, powered lumbar support you can adjust from the armrest, five locked recline positions and a seat that keeps air moving underneath you \u2014 this chair is built around exactly those ideas, and the manufacturer documents the parts in more detail than most. Seat ventilation is the feature that is hardest to find elsewhere, and the 36-hour low-speed runtime means it can run for several working days between charges. Against that: it is a premium purchase, some buyers have reported problems with the lumbar support and the armrests, and the warranty and trial terms quoted here come from the manufacturer\u2019s own store rather than Amazon. If you want a straightforward chair and would never use a fan or a powered stretch, the features you would be paying for are the ones you would leave switched off.',
     ],
-    metaTitle: 'LiberNovo Omni Pro: Ergonomic Chair With Built-In Fan',
+    metaTitle: 'LiberNovo Omni Pro Chair: Fan, Lumbar Support & Recline',
     metaDescription:
       'LiberNovo Omni Pro ergonomic chair: seat ventilation fan, motorized lumbar stretch, 5 recline positions from 105\u00b0 to 160\u00b0, and dynamic synced support.',
     altText:
@@ -1999,7 +1999,7 @@ export const POSTS: BlogPost[] = [
       'If you want information in your line of sight — translation, directions, notifications, a teleprompter — without a camera on your face and without holding a phone, the G2 is designed for exactly that, and the manufacturer\u2019s spec sheet is consistent with the pitch: a 36-gram frame, no camera, a two-day battery claim, and prescription options through its own store. It suits presenters who want a script in view, people who work across languages, and anyone who wants notifications without reaching for a screen.',
       'Think twice if you expect a color display, want to record video, or mainly want audio glasses for music and calls — the G2 is a display-first product, and the green monochrome display plus the camera-free design are core decisions, not oversights. And since the figures above are manufacturer claims rather than tested results, treat them as targets, read recent owner feedback, and check the Amazon listing carefully before you decide.',
     ],
-    metaTitle: 'Even G2 Smart Glasses With Display: Features Explained',
+    metaTitle: 'Even G2 Smart Glasses With Display: Features & Specs (2026)',
     metaDescription:
       'Even G2 smart glasses with a built-in display: real-time translation, teleprompter, AI prompts and notifications in a 36 g frame. No camera, IP65 rated.',
     altText:
@@ -2358,7 +2358,7 @@ export const POSTS: BlogPost[] = [
       { subheading: 'Is a Universal Travel Adapter Worth Buying?' },
       'If you travel to multiple regions with different plug types — not just one country repeatedly — a single rotating adapter like this is simpler than carrying separate adapters per destination, and the built-in USB ports mean you’re not also packing a separate wall charger. If you only ever travel to one region with a consistent outlet type, a simpler single-standard charger may cover your needs for less.',
     ],
-    metaTitle: 'Universal Travel Adapter: 70W GaN Pick for Every Trip',
+    metaTitle: 'Best Universal Travel Adapter: Mukiya 70W GaN Guide',
     metaDescription:
       'Mukiya 70W GaN travel adapter breakdown — 3 devices via 2 USB-C and 1 USB-A port in a compact body, with specs taken from the manufacturer’s listing.',
     altText:
@@ -4074,7 +4074,7 @@ export const POSTS: BlogPost[] = [
       ] },
       'A short rule: keep the charger away from your pillow. Magnetic chargers are cool, but keeping heat away from your battery helps it live longer.',
     ],
-    metaTitle: 'Best 3-in-1 Wireless Chargers for iPhone: 5 Picks',
+    metaTitle: 'Best 3-in-1 Wireless Charger for iPhone (2026)',
     metaDescription:
       'Best 3-in-1 wireless chargers for iPhone, AirPods and Apple Watch in 2026 — UEQ foldable MagSafe charger under $40. Real prices and tips.',
     altText: 'Foldable 3 in 1 wireless charging station with iPhone and AirPods',
@@ -4143,7 +4143,7 @@ export const POSTS: BlogPost[] = [
       ] },
       'Final gift rule: if the person does not own the thing you are giving, buy the thing that solves their biggest daily annoyance — that is the gift they will thank you for.',
     ],
-    metaTitle: 'Tech Gifts Under $50: 10 Picks People Actually Want',
+    metaTitle: 'Best Tech Gifts Under $50 (2026): 10 Picks People Want',
     metaDescription:
       'Tech gifts under $50 that people actually use — open-ear headphones, monitor light bars, USB-C chargers, water bottles and more. Real prices.',
     altText: 'Gift-wrapped tech gadgets with headphones and charger',
