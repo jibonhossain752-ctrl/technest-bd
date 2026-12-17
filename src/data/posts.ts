@@ -2575,7 +2575,7 @@ export const POSTS: BlogPost[] = [
     ],
     metaTitle: 'Beats 360 Headphones: ANC, Swappable Cushions, $349.99',
     metaDescription:
-      'Beats’ new wireless headphones, the Beats 360, cost $349.99 — 1.75x stronger ANC, swappable ear cushions, IPX4 water resistance. Everything announced today.',
+      'Beats’ wireless headphones, the Beats 360, cost $349.99 — 1.75x stronger ANC, swappable ear cushions, IPX4 water resistance. Everything announced today.',
     altText:
       'Beats 360 wireless headphones in Cloud and Midnight colorways side by side',
     faq: [
@@ -3342,7 +3342,7 @@ export const POSTS: BlogPost[] = [
     ],
     metaTitle: 'Jack and Rose K1 Travel Steamer Review: Dual-Voltage 2-in-1',
     metaDescription:
-      'Read the Jack & Rose K1 Travel Steamer review: 100-220V dual voltage, 15-second heat-up, ceramic dry ironing panel and a 1.6 lb handheld design for global travel.',
+      'Jack & Rose K1 Travel Steamer review: 100-220V dual voltage, 15-second heat-up, ceramic dry ironing panel and a 1.6 lb handheld design for global travel.',
     altText: 'Jack & Rose K1 travel steamer removing wrinkles from a blue blouse in 30 seconds',
     dealCard: {
       productSlug: 'jack-rose-k1-travel-steamer',

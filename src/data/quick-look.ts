@@ -1275,7 +1275,7 @@ export const QUICK_LOOK: Record<string, QuickLookEntry> = {
     specSource:
       "Shokz's OpenRun Pro 2 product page on shokz.com and its published specification sheet, read in December 2026",
     metaDescription:
-      'Shokz OpenRun Pro 2 specs: DualPitch bone-conduction and air-conduction drivers, 12 hours of playback, 30.3 g, IP55, Bluetooth 5.3 and no noise cancellation.',
+      'Shokz OpenRun Pro 2 specs: DualPitch bone-conduction and air-conduction drivers, 12 hours playback, 30.3 g, IP55, Bluetooth 5.3 and no noise cancellation.',
     images: [
       '/product-images/shokz-openrun-pro-2-01.webp',
       '/product-images/shokz-openrun-pro-2-02.webp',
@@ -1936,7 +1936,7 @@ export const QUICK_LOOK: Record<string, QuickLookEntry> = {
     specSource:
       "Beyerdynamic's DT 770 PRO X product page and technical-data table on beyerdynamic.com (the 100-year limited-edition page now redirects to the standard model), read in December 2026",
     metaDescription:
-      'Beyerdynamic DT 770 PRO X specs: closed-back 48 ohm studio headphones with a STELLAR.45 driver, a detachable 3 m mini-XLR cable and a 5 Hz to 40 kHz rating.',
+      'Beyerdynamic DT 770 PRO X specs: closed-back 48 ohm studio headphones with a STELLAR.45 driver, detachable 3 m mini-XLR cable and a 5 Hz to 40 kHz rating.',
     images: [
       '/product-images/beyerdynamic-dt-770-pro-x-01.webp',
       '/product-images/beyerdynamic-dt-770-pro-x-02.webp',
@@ -6878,7 +6878,7 @@ export const QUICK_LOOK: Record<string, QuickLookEntry> = {
       'Hyundai’s own 2026 Tucson and Tucson Hybrid pages and comparison tables, plus fueleconomy.gov’s 2026 Tucson records, read on November 24, 2026',
     metaTitle: '2026 Hyundai Tucson Trims, Hybrid Specs and MPG',
     metaDescription:
-      '2026 Hyundai Tucson specs: petrol and hybrid trims, output, combined mpg, front- and all-wheel drive, plus what each trim adds and where the hybrid differs.',
+      '2026 Hyundai Tucson specs: petrol and hybrid trims, output, combined mpg, front- and all-wheel drive, plus what each trim adds and how the hybrid differs.',
     images: [
       '/product-images/2026-hyundai-tucson-grey-side-profile.webp',
       '/product-images/2026-hyundai-tucson-white-rear-three-quarter.webp',
