@@ -1,6 +1,12 @@
 import type { NextConfig } from 'next'
 
 /**
+ * True only on a self-hosted Linux Node build (`SELF_HOST=1`). Vercel builds
+ * never set this variable, so the Vercel behaviour below is unchanged.
+ */
+const selfHost = process.env.SELF_HOST === '1'
+
+/**
  * Conservative security headers.
  *
  * Only headers that cannot break the site's third parties are set here: no
@@ -13,6 +19,9 @@ import type { NextConfig } from 'next'
  */
 const nextConfig: NextConfig = {
   reactStrictMode: true,
+  // Self-hosted builds emit a portable server bundle (`.next/standalone`).
+  // Not set on Vercel, where the output stays the default.
+  ...(selfHost ? { output: 'standalone' as const } : {}),
   /**
    * Image optimizer settings.
    *
@@ -44,6 +53,24 @@ const nextConfig: NextConfig = {
           { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
           { key: 'X-DNS-Prefetch-Control', value: 'on' },
         ],
+      },
+    ]
+  },
+  /**
+   * Apex -> www redirect for self-hosted deployments only.
+   *
+   * On Vercel this redirect is handled by the domain settings, so it is not
+   * emitted there. Self-hosted (SELF_HOST=1) the app answers it itself with a
+   * permanent (308) redirect that keeps the path and query string.
+   */
+  async redirects() {
+    if (!selfHost) return []
+    return [
+      {
+        source: '/:path*',
+        has: [{ type: 'host', value: 'gadgeterea.com' }],
+        destination: 'https://www.gadgeterea.com/:path*',
+        permanent: true,
       },
     ]
   },
