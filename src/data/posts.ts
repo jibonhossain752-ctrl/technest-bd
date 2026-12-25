@@ -1701,9 +1701,9 @@ export const POSTS: BlogPost[] = [
       { subheading: 'Is It Worth Buying?' },
       'If you already own a PS5 and want the game, the PS5 version is the one to buy: the adaptive triggers for web-swinging and the symbiote haptics are specific to the DualSense, and according to PlayStation they are part of how this game is meant to be played. If it is the themed hardware you are after, the 2023 Limited Edition bundle was the edition to look for, but availability is the open question there, so confirm what a listing actually contains before you pay. And if you simply want a Spider-Man game and do not care about the controller features or the console covers, those extras are not the reason to pick this one up.',
     ],
-    metaTitle: 'PS5 Spider-Man Edition & Game: What\u2019s Worth Buying',
+    metaTitle: 'Spider-Man 2 PS5 Edition: Bundle, Game or Controller?',
     metaDescription:
-      'Spider-Man 2 on PS5 uses the DualSense\u2019s adaptive triggers for web-swinging and haptics for symbiote powers. See what the Spider-Man PS5 edition offers.',
+      'Spider-Man 2 on PS5: what the Limited Edition bundle included, DualSense triggers and haptics, plus how to tell game, console and controller apart.',
     altText:
       'PlayStation 5 console with a Spider-Man cover',
     faq: [
@@ -2949,9 +2949,9 @@ export const POSTS: BlogPost[] = [
       { heading: 'Price and Release Date' },
       'The iPhone Duo starts at $1,999 for the 256GB model. Pre-orders open October 16 at 5am Pacific in the US (1pm in the UK), with the device going on sale October 23 in more than 70 countries and regions, including the US, UK, Canada, Australia, China, France, Germany, India, and Japan. A further 28 countries and regions will get it a week later, on October 30.',
     ],
-    metaTitle: 'Apple iPhone Duo Foldable: Official Details and Price',
+    metaTitle: 'iPhone Duo: Apple\u2019s First Foldable iPhone \u2014 Price & Specs',
     metaDescription:
-      'Apple just unveiled the iPhone Duo, its first foldable iPhone \u2014 7.6" inner display, A20 Pro chip, $1,999 price. Here\u2019s everything announced today.',
+      'Apple iPhone Duo: a 7.6-inch foldable display, A20 Pro chip and $1,999 price \u2014 what Apple announced, when you can buy one and how it compares.',
     altText: 'iPhone Duo foldable iPhone opened in hand showing home screen',
     faq: [
       {
@@ -3839,9 +3839,9 @@ export const POSTS: BlogPost[] = [
       ] },
       'A short decision rule: spend on switches and keycaps, save on RGB. The feel is what makes a mechanical keyboard worth owning; the lights are a bonus.',
     ],
-    metaTitle: 'Best Mechanical Keyboards for Gaming: 6 Picks',
+    metaTitle: 'Best Mechanical Keyboards for Gaming 2026: AULA F75 Pro',
     metaDescription:
-      'Best mechanical gaming keyboards in 2026 — AULA F75 Pro hot-swappable 75% board with RGB, knob and triple connectivity. Real prices and buying tips.',
+      'Best mechanical keyboards for gaming in 2026: the hot-swap AULA F75 Pro with RGB, knob and tri-mode wireless, plus the switches and specs that matter.',
     altText: 'RGB mechanical gaming keyboard with volume knob',
     dealCard: {
       productSlug: 'aula-f75-pro-wireless-keyboard',
@@ -4211,9 +4211,9 @@ export const POSTS: BlogPost[] = [
       ] },
       'You can build a complete home-office setup with the five above for under $500 total — less than one month of office commute costs in gas, parking and coffee.',
     ],
-    metaTitle: 'Best Gadgets for Remote Workers: 8 WFH Upgrades',
+    metaTitle: 'Best Gadgets for Remote Workers in 2026: WFH Setup Picks',
     metaDescription:
-      'The best gadgets for remote workers in 2026 — 4K webcams, UPS battery backups, USB-C hubs, monitor lamps and ergonomic mice. Real prices.',
+      'Best gadgets for remote workers in 2026: home-office upgrades — 4K webcam, UPS backup, USB-C hub, monitor light bar and ergonomic mouse, with prices.',
     altText: 'Home office desk setup for remote work',
     dealCard: {
       productSlug: 'quntis-computer-monitor-lamp',
@@ -4993,9 +4993,9 @@ export const POSTS: BlogPost[] = [
         'Replace, do not repair: a $60 case is cheaper than a $300 screen.',
       ] },
     ],
-    metaTitle: 'iPhone 17 Pro Case Care: 7 Ways to Keep It New',
+    metaTitle: 'How to Keep an iPhone 17 Pro Case Looking New: 7 Tips',
     metaDescription:
-      'How to keep your iPhone 17 Pro case looking new — weekly cleaning, matte finishes and kickstand care. TORRAS Ostand Q3 Air spotlight.',
+      'How to clean an iPhone 17 Pro case and keep it looking new: weekly washing, yellowing fixes, finish and kickstand care, and when to replace it.',
     altText: 'iPhone 17 Pro with magnetic kickstand case in Midnight Blue',
     dealCard: {
       productSlug: 'torras-ostand-q3-air-iphone-17-pro-case',
@@ -6015,10 +6015,9 @@ export const POSTS: BlogPost[] = [
       { heading: 'The bottom line' },
       'The CyberPower CP1500PFCLCD is the rare piece of infrastructure that just works. Pure sinewave output, AVR, 12 outlets, a real LCD, useful software, and a warranty that includes the battery. For a home office or studio, it\u2019s the one we recommend first, and the one we trust with our own gear.',
     ],
-    metaTitle:
-      'CyberPower CP1500PFCLCD Review: Pure Sinewave UPS Worth Owning',
+    metaTitle: 'CyberPower CP1500PFCLCD Review: 1500VA Sinewave UPS',
     metaDescription:
-      'A real-world look at the CyberPower CP1500PFCLCD 1500VA / 1000W pure sinewave UPS: pure sinewave output, AVR, runtime, software, and who it\u2019s for.',
+      'CyberPower CP1500PFCLCD review: what the 1500VA/1000W pure sinewave UPS offers, with 12 outlets, AVR, a color LCD and who it suits for PC backup.',
     altText:
       'CyberPower UPS tower with a lit display',
     faq: [
