@@ -775,8 +775,9 @@ export const QUICK_LOOK: Record<string, QuickLookEntry> = {
     },
     specSource:
       "Nothing's Ear product page on the official Nothing storefront (checkout-us.nothing.tech, the same specification block as nothing.tech/products/ear), read in December 2026",
+    metaTitle: 'Nothing Ear (2024) Specs: 45 dB ANC, LDAC & 40.5h Battery',
     metaDescription:
-      'Nothing Ear 2024 specs: an 11 mm ceramic-diaphragm driver, 45 dB noise cancellation, LDAC and LHDC 5.0, IP54 earbuds and 40.5 hours with the case.',
+      'Nothing Ear (2024) specs: 11 mm ceramic-diaphragm driver, up to 45 dB noise cancellation, LDAC and LHDC 5.0, IP54 earbuds and 40.5 hours with the case.',
     images: [
       '/product-images/nothing-ear-2024-01.webp',
       '/product-images/nothing-ear-2024-02.webp',
