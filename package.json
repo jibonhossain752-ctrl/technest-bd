@@ -8,7 +8,8 @@
     "postbuild": "node scripts/check-image-alt.js",
     "start": "next start",
     "lint": "oxlint",
-    "affiliate:check": "node scripts/check-affiliate-links.js"
+    "affiliate:check": "node scripts/check-affiliate-links.js",
+    "claims:check": "node scripts/check-title-claims.js"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.112.1",
