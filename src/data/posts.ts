@@ -2575,7 +2575,7 @@ export const POSTS: BlogPost[] = [
     ],
     metaTitle: 'Beats 360 Headphones: ANC, Swappable Cushions, $349.99',
     metaDescription:
-      'Beats’ wireless headphones, the Beats 360, cost $349.99 — 1.75x stronger ANC, swappable ear cushions, IPX4 water resistance. Everything announced today.',
+      'Beats’ wireless headphones, the Beats 360, cost $349.99 — 1.75x stronger ANC, swappable cushions, IPX4 water resistance. Everything announced at launch.',
     altText:
       'Beats 360 wireless headphones in Cloud and Midnight colorways side by side',
     faq: [
@@ -3038,7 +3038,7 @@ export const POSTS: BlogPost[] = [
       { heading: 'Is it worth waiting for?' },
       'If you\u2019re due for an upgrade and don\u2019t mind spending iPad-and-a-half money on a single device, the iPhone Ultra is shaping up to be a genuinely different kind of iPhone rather than a bigger version of what already exists. But it\u2019s still Apple\u2019s first attempt at a foldable, launching against a Samsung lineup with eight generations of manufacturing experience behind it \u2014 the safer bet, if you just want a great phone today, is still a standard iPhone.',
     ],
-    metaTitle: 'iPhone Ultra Foldable: Everything Apple Announced',
+    metaTitle: 'iPhone Ultra Foldable: Everything We Know',
     metaDescription:
       'Apple\u2019s foldable iPhone finally has a name. Here\u2019s everything known about the iPhone Ultra\u2019s design, specs, price, and September 2026 release date.',
     altText: 'iPhone Ultra foldable iPhone concept showing unfolded home screen',
@@ -3076,7 +3076,7 @@ export const POSTS: BlogPost[] = [
     keepBrowsing: [
       { href: '/blog/iphone-18-release-date', label: 'iPhone 18 release date: when each model ships' },
       { href: '/blog/foldable-phones-2026', label: 'Z Fold7 vs Z Flip8: which foldable fits your life' },
-      { href: '/blog/keep-iphone-17-pro-case-new', label: '7 ways to keep your iPhone case looking new' },
+      { href: '/blog/keep-iphone-17-pro-case-new', label: '6 ways to keep your iPhone case looking new' },
     ],
   },
   {
@@ -3511,7 +3511,7 @@ export const POSTS: BlogPost[] = [
   },
   {
     slug: 'usb-c-accessories-under-50',
-    title: 'Best USB Hub Under $50: 10 USB-C Accessories (2026)',
+    title: 'Best USB Hub Under $50: 4 USB-C Accessories (2026)',
     excerpt:
       'From hubs to chargers, these USB-C accessories deliver real value without breaking the bank.',
     category: 'Roundup',
@@ -3545,7 +3545,7 @@ export const POSTS: BlogPost[] = [
       ] },
       { link: { href: '/blog/how-to-choose-usb-c-hub', label: 'USB-C hub buying guide: 5 things to check →' } },
     ],
-    metaTitle: 'Best USB Hub Under $50: 10 USB-C Accessories (2026)',
+    metaTitle: 'Best USB Hub Under $50: 4 USB-C Accessories (2026)',
     metaDescription:
       'The best USB-C accessories under $50 in 2026 — hubs with 4K HDMI, GaN chargers, MagSafe power banks and 3-in-1 wireless chargers. Real picks and prices.',
     altText: 'UGREEN USB C hub, braided cable and adapters',
@@ -3588,7 +3588,7 @@ export const POSTS: BlogPost[] = [
   },
   {
     slug: 'best-noise-canceling-headphones',
-    title: '7 Best Noise-Canceling Headphones for Every Budget (2026)',
+    title: 'Best Noise-Canceling Headphones for Every Budget (2026)',
     excerpt:
       'Active noise cancellation has never been more affordable. Here are the headphones that actually quiet the world.',
     category: 'Roundup',
@@ -3624,7 +3624,7 @@ export const POSTS: BlogPost[] = [
     ],
     metaTitle: 'Best Noise-Canceling Headphones for Every Budget (2026)',
     metaDescription:
-      'The best noise-canceling headphones in 2026 — Sony WH-1000XM5 for flagship ANC and open-ear options for runners. Compare real prices and battery life.',
+      'The best noise-canceling headphones in 2026 — Sony WH-1000XM5 for flagship ANC and the Sony WF-1000XM5 for travel. Compare real prices and battery life.',
     altText: 'Sony WH-1000XM5 noise cancelling headphones on a desk',
     dealCard: {
       productSlug: 'sony-wh-1000xm5-headphones',
@@ -3654,13 +3654,13 @@ export const POSTS: BlogPost[] = [
     secondaryKeywords: ['sony wh-1000xm5 review', 'wireless noise cancelling headphones', 'best anc headphones', 'open ear headphones'],
     keepBrowsing: [
       { href: '/blog/noise-canceling-headphones-buying-guide', label: 'Noise-canceling headphones buying guide' },
-      { href: '/blog/best-4k-webcams-2026', label: '5 best 4K webcams for work from home' },
-      { href: '/blog/extend-laptop-battery-life', label: '10 ways to extend your laptop battery life' },
+      { href: '/blog/best-4k-webcams-2026', label: '3 best 4K webcams for work from home' },
+      { href: '/blog/extend-laptop-battery-life', label: '7 ways to extend your laptop battery life' },
     ],
   },
   {
     slug: 'best-4k-webcams-2026',
-    title: '5 Best 4K Webcams for Work From Home (2026)',
+    title: '3 Best 4K Webcams for Work From Home (2026)',
     excerpt:
       'Video calls are the new handshake. These 4K webcams make you look sharp without studio lighting.',
     category: 'Roundup',
@@ -3694,7 +3694,7 @@ export const POSTS: BlogPost[] = [
       'A simple decision rule: spend on autofocus and low-light quality, save on resolution beyond 4K — most video platforms cap at 1080p or 1440p anyway, so an 8K webcam gains you nothing today.',
       { link: { href: '/blog/how-to-choose-4k-webcam', label: 'How to choose a webcam: 6 things to check before buying' } },
     ],
-    metaTitle: 'Best 4K Webcam for Work From Home: 5 Picks (2026)',
+    metaTitle: 'Best 4K Webcam for Work From Home: 3 Picks (2026)',
     metaDescription:
       'Best 4K webcams in 2026 — EMEET C960 with PDAF autofocus for value, OBSBOT Tiny 2 Lite with AI tracking for creators. Real prices and buying tips.',
     altText: '4K webcam with autofocus for video meetings',
@@ -3733,13 +3733,13 @@ export const POSTS: BlogPost[] = [
       { href: '/product/emeet-c960-4k-webcam', label: 'EMEET C960 4K webcam with PDAF autofocus' },
       { href: '/product/obsbot-tiny-2-lite-webcam', label: 'OBSBOT Tiny 2 Lite 4K AI-tracking webcam' },
       { href: '/blog/ai-tracking-webcam-explained', label: 'AI tracking webcams explained — 5 features that matter' },
-      { href: '/blog/best-noise-canceling-headphones', label: '7 best noise-canceling headphones for every budget' },
-      { href: '/blog/best-gadgets-remote-workers', label: '8 best gadgets for remote workers' },
+      { href: '/blog/best-noise-canceling-headphones', label: 'best noise-canceling headphones for every budget' },
+      { href: '/blog/best-gadgets-remote-workers', label: '5 best gadgets for remote workers' },
     ],
   },
   {
     slug: 'best-carry-on-luggage-2026',
-    title: '7 Best Carry-On Luggage for Frequent Flyers (2026)',
+    title: '3 Best Carry-On Luggage for Frequent Flyers (2026)',
     excerpt:
       'The right carry-on saves you time, money and checked-bag fees. These picks actually fit overhead bins.',
     category: 'Roundup',
@@ -3769,7 +3769,7 @@ export const POSTS: BlogPost[] = [
       ] },
       'A simple decision rule: occasional travelers get a polycarbonate hard shell with spinner wheels; road warriors get a zipperless aluminum frame.',
     ],
-    metaTitle: 'Best Carry-On Luggage for Frequent Flyers: 7 Picks',
+    metaTitle: 'Best Carry-On Luggage for Frequent Flyers: 3 Picks',
     metaDescription:
       'Best carry-on luggage in 2026 — mixi carry-on with built-in charger and cup holder, LEVEL8 aluminum-frame zipperless case. Airline-approved picks.',
     altText: 'Hard shell carry-on luggage with spinner wheels',
@@ -3801,12 +3801,12 @@ export const POSTS: BlogPost[] = [
     keepBrowsing: [
       { href: '/blog/how-to-buy-carry-on-luggage', label: '5 rules for buying a carry-on that fits every airline' },
       { href: '/blog/flying-with-carry-on-only', label: '5 tips for flying with carry-on only' },
-      { href: '/blog/best-tech-gifts-under-50', label: '10 best tech gifts under $50' },
+      { href: '/blog/best-tech-gifts-under-50', label: '6 best tech gifts under $50' },
     ],
   },
   {
     slug: 'best-mechanical-keyboards-2026',
-    title: '6 Best Mechanical Keyboards for Gaming (2026)',
+    title: 'Best Mechanical Keyboards for Gaming (2026)',
     excerpt:
       'Hot-swappable switches, RGB and wireless — here are the mechanical keyboards worth your desk space.',
     category: 'Roundup',
@@ -3869,14 +3869,14 @@ export const POSTS: BlogPost[] = [
     primaryKeyword: 'best mechanical keyboard 2026',
     secondaryKeywords: ['wireless mechanical keyboard gaming', '75 percent keyboard', 'hot swappable keyboard', 'aula f75 pro review'],
     keepBrowsing: [
-      { href: '/blog/best-gadgets-remote-workers', label: '8 best gadgets for remote workers' },
-      { href: '/blog/best-4k-webcams-2026', label: '5 best 4K webcams for work from home' },
-      { href: '/blog/best-noise-canceling-headphones', label: '7 best noise-canceling headphones for every budget' },
+      { href: '/blog/best-gadgets-remote-workers', label: '5 best gadgets for remote workers' },
+      { href: '/blog/best-4k-webcams-2026', label: '3 best 4K webcams for work from home' },
+      { href: '/blog/best-noise-canceling-headphones', label: 'best noise-canceling headphones for every budget' },
     ],
   },
   {
     slug: 'ergonomic-desk-upgrades-under-100',
-    title: '6 Ergonomic Desk Upgrades Under $100 (2026)',
+    title: '5 Ergonomic Desk Upgrades Under $100 (2026)',
     excerpt:
       'You do not need a standing desk to fix your posture. These small upgrades do most of the work.',
     category: 'Roundup',
@@ -3908,7 +3908,7 @@ export const POSTS: BlogPost[] = [
         'Footrest (~$30): only worth it if your feet don\u2019t sit flat on the floor at your current chair height.',
       ] },
     ],
-    metaTitle: 'Ergonomic Desk Upgrades Under $100: 6 That Work',
+    metaTitle: 'Ergonomic Desk Upgrades Under $100: 5 That Work',
     metaDescription:
       'Cheap ergonomic desk upgrades under $100 — Logitech Lift vertical mouse, monitor light bars, cable trays and more. Real prices and quick wins.',
     altText: 'Logitech Lift vertical ergonomic mouse on a desk',
@@ -3938,15 +3938,15 @@ export const POSTS: BlogPost[] = [
     primaryKeyword: 'ergonomic desk setup under 100',
     secondaryKeywords: ['vertical ergonomic mouse', 'monitor light bar', 'under desk cable management', 'ergonomic mouse wireless'],
     keepBrowsing: [
-      { href: '/blog/best-gadgets-remote-workers', label: '8 best gadgets for remote workers' },
-      { href: '/blog/best-4k-webcams-2026', label: '5 best 4K webcams for work from home' },
+      { href: '/blog/best-gadgets-remote-workers', label: '5 best gadgets for remote workers' },
+      { href: '/blog/best-4k-webcams-2026', label: '3 best 4K webcams for work from home' },
       { href: '/blog/reduce-eye-strain-monitor-lamp', label: '5 monitor lamp tips to reduce eye strain at night' },
       { href: '/blog/ergonomic-office-chair-buying-guide', label: '7 features to look for in an ergonomic office chair' },
     ],
   },
   {
     slug: 'best-smart-speakers-2026',
-    title: '5 Best Smart Speakers for Every Room (2026)',
+    title: 'Best Smart Speakers for Every Room (2026)',
     excerpt:
       'Music, timers, lights and answers — the right smart speaker makes every room more useful.',
     category: 'Roundup',
@@ -3985,7 +3985,7 @@ export const POSTS: BlogPost[] = [
       'Yes. Every smart speaker in this guide plays music, sets timers while you cook, answers questions and controls compatible lights, thermostat and plugs by voice — useful when your hands are busy. New parents get hands-free timers and quick answers, and when children are older the Kids Echo Dot adds parental controls and Alexa Kids content. For a college student in a small bedroom or kitchen, a compact model such as the Echo Dot or Nest Mini is enough.',
       'A simple decision rule: match the speaker to the assistant ecosystem you already use, then choose the size for the room. Most people end up with an Echo Dot in the kitchen and a larger speaker in the living room.',
     ],
-    metaTitle: 'Best Smart Speakers 2026: Top 5 Picks for Every Room',
+    metaTitle: 'Best Smart Speakers 2026: Picks for Every Room',
     metaDescription:
       'Best smart speakers in 2026: compare Echo Dot, Kids Edition and more on sound, privacy, room size and setup, with plain buying tips.',
     altText: 'Smart speaker with Alexa on a shelf',
@@ -4038,12 +4038,12 @@ export const POSTS: BlogPost[] = [
     keepBrowsing: [
       { href: '/blog/kids-smart-speaker-guide', label: '4 safety checks for buying a smart speaker for kids' },
       { href: '/blog/apple-homeview-vs-echo-show-nest-hub', label: 'Apple HomeView vs Echo Show vs Nest Hub' },
-      { href: '/blog/best-gadgets-remote-workers', label: '8 best gadgets for remote workers' },
+      { href: '/blog/best-gadgets-remote-workers', label: '5 best gadgets for remote workers' },
     ],
   },
   {
     slug: 'best-3-in-1-wireless-chargers',
-    title: '5 Best 3-in-1 Wireless Chargers for iPhone (2026)',
+    title: '3 Best 3-in-1 Wireless Chargers for iPhone (2026)',
     excerpt:
       'One cable, three devices. The best 3-in-1 chargers declutter your nightstand for under $50.',
     category: 'Roundup',
@@ -4105,15 +4105,15 @@ export const POSTS: BlogPost[] = [
     secondaryKeywords: ['iphone airpods apple watch charger', 'magsafe 3 in 1 charger', 'foldable wireless charging station', 'travel wireless charger'],
     keepBrowsing: [
       { href: '/blog/magsafe-power-bank-buying-guide', label: '5 things to look for in a MagSafe power bank' },
-      { href: '/blog/best-smart-speakers-2026', label: '5 best smart speakers for every room' },
-      { href: '/blog/extend-laptop-battery-life', label: '10 ways to extend your laptop battery life' },
+      { href: '/blog/best-smart-speakers-2026', label: 'best smart speakers for every room' },
+      { href: '/blog/extend-laptop-battery-life', label: '7 ways to extend your laptop battery life' },
     ],
   },
   {
     slug: 'best-tech-gifts-under-50',
-    title: '10 Best Tech Gifts Under $50 (2026)',
+    title: '6 Best Tech Gifts Under $50 (2026)',
     excerpt:
-      'Skip the gift cards. These ten tech gifts under $50 get used daily — and none of them are socks.',
+      'Skip the gift cards. These six tech gifts under $50 get used daily — and none of them are socks.',
     category: 'Roundup',
     date: '2026-07-10',
     author: 'Sam Carter',
@@ -4143,7 +4143,7 @@ export const POSTS: BlogPost[] = [
       ] },
       'Final gift rule: if the person does not own the thing you are giving, buy the thing that solves their biggest daily annoyance — that is the gift they will thank you for.',
     ],
-    metaTitle: 'Best Tech Gifts Under $50 (2026): 10 Picks People Want',
+    metaTitle: 'Best Tech Gifts Under $50 (2026): 6 Picks People Want',
     metaDescription:
       'Tech gifts under $50 that people actually use — open-ear headphones, monitor light bars, USB-C chargers, water bottles and more. Real prices.',
     altText: 'Gift-wrapped tech gadgets with headphones and charger',
@@ -4173,14 +4173,14 @@ export const POSTS: BlogPost[] = [
     primaryKeyword: 'tech gifts under 50',
     secondaryKeywords: ['cheap tech gifts 2026', 'gift ideas gadget under 50', 'open ear headphones gift', 'tech stocking stuffers'],
     keepBrowsing: [
-      { href: '/blog/best-noise-canceling-headphones', label: '7 best noise-canceling headphones for every budget' },
-      { href: '/blog/best-3-in-1-wireless-chargers', label: '5 best 3-in-1 wireless chargers for iPhone' },
-      { href: '/blog/usb-c-accessories-under-50', label: '10 best USB-C accessories under $50' },
+      { href: '/blog/best-noise-canceling-headphones', label: 'best noise-canceling headphones for every budget' },
+      { href: '/blog/best-3-in-1-wireless-chargers', label: '3 best 3-in-1 wireless chargers for iPhone' },
+      { href: '/blog/usb-c-accessories-under-50', label: '4 best USB-C accessories under $50' },
     ],
   },
   {
     slug: 'best-gadgets-remote-workers',
-    title: '8 Best Gadgets for Remote Workers (2026)',
+    title: '5 Best Gadgets for Remote Workers (2026)',
     excerpt:
       'Your home office can beat the corporate office — with the right gadgets, for less than you think.',
     category: 'Roundup',
@@ -4241,7 +4241,7 @@ export const POSTS: BlogPost[] = [
     primaryKeyword: 'remote work gadgets 2026',
     secondaryKeywords: ['home office setup gadgets', 'best webcam for remote work', 'monitor lamp for office', 'ups for home office'],
     keepBrowsing: [
-      { href: '/blog/best-4k-webcams-2026', label: '5 best 4K webcams for work from home' },
+      { href: '/blog/best-4k-webcams-2026', label: '3 best 4K webcams for work from home' },
       { href: '/blog/how-to-choose-usb-c-hub', label: 'USB-C hub buying guide: 5 things to check before you buy' },
       { href: '/blog/cyberpower-cp1500pfclcd-ups-review', label: 'CyberPower CP1500PFCLCD review' },
     ],
@@ -4959,7 +4959,7 @@ export const POSTS: BlogPost[] = [
   },
   {
     slug: 'keep-iphone-17-pro-case-new',
-    title: '7 Ways to Keep Your iPhone 17 Pro Case Looking New (2026)',
+    title: '6 Ways to Keep Your iPhone 17 Pro Case Looking New (2026)',
     excerpt:
       'Cases take abuse by design. These habits keep yours looking fresh for years — not weeks.',
     category: 'Tips & Tricks',
@@ -4993,7 +4993,7 @@ export const POSTS: BlogPost[] = [
         'Replace, do not repair: a $60 case is cheaper than a $300 screen.',
       ] },
     ],
-    metaTitle: 'How to Keep an iPhone 17 Pro Case Looking New: 7 Tips',
+    metaTitle: 'How to Keep an iPhone 17 Pro Case Looking New: 6 Tips',
     metaDescription:
       'How to clean an iPhone 17 Pro case and keep it looking new: weekly washing, yellowing fixes, finish and kickstand care, and when to replace it.',
     altText: 'iPhone 17 Pro with magnetic kickstand case in Midnight Blue',
@@ -5024,7 +5024,7 @@ export const POSTS: BlogPost[] = [
     secondaryKeywords: ['iphone 17 pro case with kickstand', 'torras ostand q3 air', 'clean phone case tips', 'magsafe iphone 17 pro case'],
     keepBrowsing: [
       { href: '/blog/magsafe-power-bank-buying-guide', label: '5 things to look for in a MagSafe power bank' },
-      { href: '/blog/best-tech-gifts-under-50', label: '10 best tech gifts under $50' },
+      { href: '/blog/best-tech-gifts-under-50', label: '6 best tech gifts under $50' },
       { href: '/blog/iphone-duo', label: 'iPhone Duo: Apple\u2019s first foldable iPhone is official' },
     ],
   },
@@ -5244,9 +5244,9 @@ export const POSTS: BlogPost[] = [
   },
   {
     slug: 'extend-laptop-battery-life',
-    title: '10 Ways to Extend Your Laptop Battery Life (2026)',
+    title: '7 Ways to Extend Your Laptop Battery Life (2026)',
     excerpt:
-      'Battery health is a habit, not a setting. These ten practices keep your laptop alive longer.',
+      'Battery health is a habit, not a setting. These seven practices keep your laptop alive longer.',
     category: 'Tips & Tricks',
     date: '2026-05-06',
     author: 'Alex Morgan',
@@ -5280,7 +5280,7 @@ export const POSTS: BlogPost[] = [
         'Auto-stop charger: physical cut-off at full charge instead of trickle-charging.',
       ] },
     ],
-    metaTitle: 'Laptop Battery Life: 10 Ways to Make It Last',
+    metaTitle: 'Laptop Battery Life: 7 Ways to Make It Last',
     metaDescription:
       'Laptop battery tips — 20-80% charging, heat management and power settings explained. Best fast charger companion pick.',
     altText: 'Laptop computer on a desk',
@@ -5311,8 +5311,8 @@ export const POSTS: BlogPost[] = [
     secondaryKeywords: ['laptop battery health tips', 'how to save laptop battery', '140w usb c charger laptop', 'battery 80 percent rule'],
     keepBrowsing: [
       { href: '/blog/gan-charging-explained', label: '5 things to know about GaN chargers' },
-      { href: '/blog/usb-c-accessories-under-50', label: '10 best USB-C accessories under $50' },
-      { href: '/blog/best-gadgets-remote-workers', label: '8 best gadgets for remote workers' },
+      { href: '/blog/usb-c-accessories-under-50', label: '4 best USB-C accessories under $50' },
+      { href: '/blog/best-gadgets-remote-workers', label: '5 best gadgets for remote workers' },
     ],
   },
   {
@@ -5389,7 +5389,7 @@ export const POSTS: BlogPost[] = [
   },
   {
     slug: 'bluetooth-6-explained',
-    title: 'Bluetooth 6.0: 4 Things It Means for Your Headphones (2026)',
+    title: 'Bluetooth 6.0: 3 Things It Means for Your Headphones (2026)',
     excerpt:
       'A new Bluetooth generation is landing in headphones. Here is what actually changed — and what did not.',
     category: 'Explainer',
@@ -5422,7 +5422,7 @@ export const POSTS: BlogPost[] = [
         'Backward compatible: 6.0 buds work on 5.x phones; new features need both sides on 6.0.',
       ] },
     ],
-    metaTitle: 'Bluetooth 6.0 for Headphones: 4 Things It Changes (2026)',
+    metaTitle: 'Bluetooth 6.0 for Headphones: 3 Things It Changes (2026)',
     metaDescription:
       'Bluetooth 6.0 explained: what changed for headphones, what did not, and why audio codecs still matter more than the version number.',
     altText: 'Open ear wireless headphones with Bluetooth 6.0',
@@ -5457,9 +5457,9 @@ export const POSTS: BlogPost[] = [
     primaryKeyword: 'bluetooth 6.0 explained',
     secondaryKeywords: ['bluetooth 6.0 headphones', 'open ear headphones bluetooth 6', 'bluetooth version meaning', 'wireless headphones battery'],
     keepBrowsing: [
-      { href: '/blog/best-noise-canceling-headphones', label: '5 best noise-canceling headphones' },
+      { href: '/blog/best-noise-canceling-headphones', label: 'best noise-canceling headphones' },
       { href: '/blog/noise-canceling-headphones-buying-guide', label: 'Noise-canceling headphones buying guide' },
-      { href: '/blog/best-tech-gifts-under-50', label: '10 best tech gifts under $50' },
+      { href: '/blog/best-tech-gifts-under-50', label: '6 best tech gifts under $50' },
     ],
   },
   {
