@@ -1,0 +1,244 @@
+name: Deploy to ExonHost (cPanel / Passenger)
+
+# Manual only. Push to main deploys to Vercel via the existing integration,
+# so this workflow never runs on push.
+on:
+  workflow_dispatch:
+    inputs:
+      check_url:
+        description: "Base URL checked after restart"
+        required: true
+        default: "https://test.gadgeterea.com"
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-exonhost
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build standalone bundle
+        env:
+          SELF_HOST: "1"
+          NODE_ENV: production
+          NEXT_TELEMETRY_DISABLED: "1"
+        run: npm run build
+
+      - name: Assemble standalone bundle and create release.tgz
+        run: |
+          set -euo pipefail
+          cp -r public .next/standalone/public
+          mkdir -p .next/standalone/.next
+          cp -r .next/static .next/standalone/.next/static
+          cat > .next/standalone/passenger-server.js <<'PASSENGER_EOF'
+          // cPanel "Setup Node.js App" (CloudLinux / Phusion Passenger) startup wrapper.
+          //
+          // Passenger starts the app process and passes the listening socket/port in the
+          // environment. Next's generated .next standalone `server.js` reads PORT (and
+          // HOSTNAME, which some cPanel environments set to the machine hostname rather
+          // than a bind address), so this wrapper fixes HOSTNAME to 0.0.0.0 and then
+          // hands over to the unmodified Next server.
+          //
+          // Use this file as the cPanel "Startup file" (passenger-server.js), or run it
+          // directly with: node passenger-server.js
+          process.env.HOSTNAME = '0.0.0.0'
+          if (!process.env.PORT) process.env.PORT = '3000'
+
+          require('./server.js')
+          PASSENGER_EOF
+
+          # sharp binaries must be the Linux x64 ones from this Ubuntu build: no win32 packages.
+          if find .next/standalone -path '*@img*' -ipath '*win32*' -print -quit | grep -q .; then
+            echo "::error::win32 sharp packages found in the standalone bundle"
+            exit 1
+          fi
+          if ! find .next/standalone/node_modules -path '*@img*linux-x64*' -name '*.node' -print -quit | grep -q .; then
+            echo "::error::No Linux x64 sharp native binary found in standalone node_modules"
+            exit 1
+          fi
+
+          tar -czf release.tgz -C .next/standalone .
+          tar -tzf release.tgz > release.list
+          grep -Eq '^(\./)?server\.js$' release.list
+          grep -Eq '^(\./)?passenger-server\.js$' release.list
+          grep -Eq '^(\./)?package\.json$' release.list
+          ls -lh release.tgz
+
+      - name: Configure SSH
+        env:
+          SSH_HOST: ${{ secrets.SSH_HOST }}
+          SSH_PORT: ${{ secrets.SSH_PORT }}
+          SSH_KEY: ${{ secrets.SSH_KEY }}
+        run: |
+          set -euo pipefail
+          umask 077
+          KEY_FILE="$RUNNER_TEMP/exonhost_deploy_key"
+          KNOWN_HOSTS="$RUNNER_TEMP/exonhost_known_hosts"
+          printf '%s\n' "$SSH_KEY" > "$KEY_FILE"
+          chmod 600 "$KEY_FILE"
+          ssh-keyscan -p "$SSH_PORT" -T 15 "$SSH_HOST" > "$KNOWN_HOSTS" 2>/dev/null
+          if [ ! -s "$KNOWN_HOSTS" ]; then
+            echo "::error::ssh-keyscan returned no host keys for the server"
+            exit 1
+          fi
+          echo "SSH key and known_hosts prepared"
+
+      - name: Upload release.tgz to staging folder
+        env:
+          SSH_HOST: ${{ secrets.SSH_HOST }}
+          SSH_PORT: ${{ secrets.SSH_PORT }}
+          SSH_USER: ${{ secrets.SSH_USER }}
+        run: |
+          set -euo pipefail
+          KEY_FILE="$RUNNER_TEMP/exonhost_deploy_key"
+          KNOWN_HOSTS="$RUNNER_TEMP/exonhost_known_hosts"
+          ssh -i "$KEY_FILE" -p "$SSH_PORT" \
+            -o StrictHostKeyChecking=yes -o UserKnownHostsFile="$KNOWN_HOSTS" \
+            -o BatchMode=yes -o ConnectTimeout=20 \
+            "$SSH_USER@$SSH_HOST" 'mkdir -p "$HOME/deploy-staging"'
+          scp -i "$KEY_FILE" -P "$SSH_PORT" \
+            -o StrictHostKeyChecking=yes -o UserKnownHostsFile="$KNOWN_HOSTS" \
+            -o BatchMode=yes -o ConnectTimeout=20 \
+            release.tgz "$SSH_USER@$SSH_HOST:deploy-staging/release.tgz"
+          echo "Uploaded release.tgz to ~/deploy-staging/release.tgz"
+
+      - name: Deploy on server (backup, replace, restart)
+        env:
+          SSH_HOST: ${{ secrets.SSH_HOST }}
+          SSH_PORT: ${{ secrets.SSH_PORT }}
+          SSH_USER: ${{ secrets.SSH_USER }}
+          APP_DIR: ${{ secrets.APP_DIR }}
+        run: |
+          set -euo pipefail
+          KEY_FILE="$RUNNER_TEMP/exonhost_deploy_key"
+          KNOWN_HOSTS="$RUNNER_TEMP/exonhost_known_hosts"
+          ssh -i "$KEY_FILE" -p "$SSH_PORT" \
+            -o StrictHostKeyChecking=yes -o UserKnownHostsFile="$KNOWN_HOSTS" \
+            -o BatchMode=yes -o ConnectTimeout=20 \
+            "$SSH_USER@$SSH_HOST" "bash -s -- '$APP_DIR'" <<'REMOTE'
+          set -euo pipefail
+
+          APP_DIR="${1:-}"
+          STAGE_DIR="$HOME/deploy-staging"
+          BACKUP_DIR="$HOME/deploy-backups"
+          RELEASE="$STAGE_DIR/release.tgz"
+
+          if [ -z "$APP_DIR" ] || [ "$APP_DIR" = "/" ] || [ "$APP_DIR" = "$HOME" ]; then
+            echo "Refusing: invalid APP_DIR" >&2
+            exit 1
+          fi
+          if [ ! -d "$APP_DIR" ]; then
+            echo "App folder not found: $APP_DIR" >&2
+            exit 1
+          fi
+          APP_DIR="$(cd "$APP_DIR" && pwd -P)"
+          case "$APP_DIR" in
+            "/"|"$HOME") echo "Refusing unsafe APP_DIR: $APP_DIR" >&2; exit 1 ;;
+          esac
+
+          # Abort before touching anything if the upload or the tar test failed.
+          if [ ! -s "$RELEASE" ]; then
+            echo "Staged release.tgz is missing or empty - aborting, nothing changed." >&2
+            exit 1
+          fi
+          LIST="$STAGE_DIR/release.list"
+          ERR="$STAGE_DIR/release.tar.err"
+          if ! tar -tzf "$RELEASE" > "$LIST" 2> "$ERR"; then
+            echo "tar -tzf test on release.tgz failed - aborting, nothing changed." >&2
+            cat "$ERR" >&2
+            rm -f "$LIST" "$ERR"
+            exit 1
+          fi
+          for f in server.js passenger-server.js package.json .next/BUILD_ID; do
+            if ! grep -Fxq "./$f" "$LIST" && ! grep -Fxq "$f" "$LIST"; then
+              echo "release.tgz is missing $f - aborting, nothing changed." >&2
+              rm -f "$LIST" "$ERR"
+              exit 1
+            fi
+          done
+          rm -f "$LIST" "$ERR"
+
+          # 1) Backup the current app.
+          mkdir -p "$BACKUP_DIR"
+          STAMP="$(date +%Y%m%d-%H%M%S)"
+          BACKUP="$BACKUP_DIR/app-$STAMP.tgz"
+          ITEMS=()
+          for name in .next public src node_modules package.json passenger-server.js server.js; do
+            if [ -e "$APP_DIR/$name" ] || [ -L "$APP_DIR/$name" ]; then
+              ITEMS+=("$name")
+            fi
+          done
+          if [ "${#ITEMS[@]}" -eq 0 ]; then
+            echo "Nothing to back up in $APP_DIR - aborting, nothing changed." >&2
+            exit 1
+          fi
+          echo "Backing up: ${ITEMS[*]}"
+          tar -czf "$BACKUP" -C "$APP_DIR" -- "${ITEMS[@]}"
+          if [ ! -s "$BACKUP" ] || ! tar -tzf "$BACKUP" >/dev/null 2>&1; then
+            echo "Backup tarball failed verification - aborting, nothing deleted." >&2
+            rm -f "$BACKUP"
+            exit 1
+          fi
+          echo "Backup created: $BACKUP"
+          ls -1t "$BACKUP_DIR"/app-*.tgz | tail -n +3 | while IFS= read -r old; do
+            rm -f -- "$old"
+          done
+
+          # 2) Remove only the deployed app entries, then extract the release.
+          # tmp/, stderr.log, .htaccess, nodevenv and any .env file are never touched.
+          for name in .next public src node_modules server.js package.json passenger-server.js; do
+            rm -rf -- "${APP_DIR:?}/$name"
+          done
+          tar -xzf "$RELEASE" -C "$APP_DIR"
+
+          # 4) Delete the staged release.
+          rm -f -- "$RELEASE"
+
+          # 5) Trigger the Passenger restart.
+          mkdir -p "$APP_DIR/tmp"
+          touch "$APP_DIR/tmp/restart.txt"
+          echo "Deploy complete; Passenger restart triggered."
+          REMOTE
+
+      - name: Wait 20s, then check site URLs return 200
+        env:
+          CHECK_URL: ${{ inputs.check_url }}
+        run: |
+          set -euo pipefail
+          sleep 20
+          BASE="${CHECK_URL%/}"
+          FAILED=0
+          for path in "/" "/ads.txt"; do
+            URL="${BASE}${path}"
+            CODE="$(curl -sS -o /dev/null -w '%{http_code}' --max-time 30 "$URL" || echo "000")"
+            echo "$URL -> HTTP $CODE"
+            if [ "$CODE" != "200" ]; then
+              FAILED=1
+            fi
+          done
+          if [ "$FAILED" -ne 0 ]; then
+            echo "::error::Post-deploy check failed: expected HTTP 200 from ${BASE}/ and ${BASE}/ads.txt"
+            exit 1
+          fi
+
+      - name: Clean up temporary SSH files
+        if: always()
+        run: |
+          rm -f "$RUNNER_TEMP/exonhost_deploy_key" "$RUNNER_TEMP/exonhost_known_hosts"
